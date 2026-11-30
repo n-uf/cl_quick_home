@@ -124,8 +124,6 @@ macOS has its own route too. Apple's page: File ▸ Print, click the PDF button 
 
 For a short letter or a page of notes, paste. For a long report, or anything with pictures and tables, export a PDF. And when you'd rather keep the file as it is, the Claude app takes the .docx directly.
 
-{{live:/blog/can-claude-read-excel-files/}}Workbooks have their own page: [whether Claude can read Excel files](/blog/can-claude-read-excel-files/).{{/live}} {{live:/blog/can-claude-read-powerpoint/}}For slides, see [can Claude read PowerPoint](/blog/can-claude-read-powerpoint/).{{/live}}
-
 ## Why cl_quick says it can't read .docx files
 
 cl_quick is a free macOS menu bar app. A shortcut opens a chat bar over any app, and your own Claude Code answers, so chats count against that account's Claude plan limits. You give it files by dropping them from Finder on the bar or the chat window, or by copying them in Finder and pressing ⌘V.
