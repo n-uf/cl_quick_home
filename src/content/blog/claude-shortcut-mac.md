@@ -6,7 +6,7 @@ mainKeyword: "claude desktop shortcut mac"
 kind: how-to
 draft: false
 published: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-30
 author: n-uf
 takeaways:
   - "The Claude desktop shortcut that opens Claude from any app on a Mac is a double-tap of the Option key, set in Settings > Desktop app. Option + Space or a custom shortcut also works."
@@ -61,6 +61,10 @@ sources:
     url: "https://support.apple.com/guide/mac-help/create-keyboard-shortcuts-for-apps-mchlp2271/mac"
     checked: 2026-11-11
     supports: "macOS keeps keyboard shortcuts in System Settings > Keyboard > Keyboard Shortcuts."
+  - title: "Apple Support: Take a screenshot on Mac"
+    url: "https://support.apple.com/en-us/102646"
+    checked: 2026-11-30
+    supports: "with macOS 27 and Siri's AI turned on, Command-Shift-Space asks about the active window"
   - title: "cl_quick README"
     url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
     checked: 2026-11-22
@@ -174,6 +178,8 @@ macOS already uses some keys with Space. Apple's pages list these:
 - Control-Space selects the last input source you used, and Control-Option-Space selects the next one.
 
 cl_quick's Shortcut warns only about real clashes. One is a macOS shortcut that uses the key, as your Mac has them set. The other is a key another app holds, when macOS refuses to register it ("taken by another app"). Either way, a button picks a preset none of macOS's own shortcuts uses. Of Claude's three choices, only a custom one could land on an Apple key.
+
+The default ⌃⇧Space doesn't clash. On macOS 27 with Siri's AI on, ⇧⌘Space may be taken by Siri, so pick ⌃⇧Space or ⌥Space there.
 
 Between apps it's less tidy. Other apps' shortcuts can't be read, and macOS lets two apps register the same key, so cl_quick guesses at nothing else. If the key also opens something else, pick another. That includes Claude's own: Option + Space is one of quick entry's choices and also cl_quick's ⌥Space preset. If you use both on that key, change one.
 
