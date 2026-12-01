@@ -67,9 +67,9 @@ sources:
     checked: 2026-11-30
     supports: "Double-tap Option opens a text box where you type a message and start a new chat; Claude Desktop must be running."
   - title: "cl_quick README"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
-    supports: "Under the field the model (Haiku by default) and thinking (off by default); click a bar to pick, fn↑ fn↓ (thinking) and fn→ fn← (model), which are Page Up, Page Down, End and Home on a Mac keyboard; a pick holds for that chat and a new chat goes back to the defaults; the model bars are the newest Haiku, Sonnet, Opus and Fable the account has, as Claude Code lists them; a warm tint marks Fable and thinking at Extra or Max; Settings ▸ General ▸ Chat ▸ Model and Thinking for a new chat (a family the account lacks isn't offered); chats count against the account's limits. Source copy: sources/README-v26.11.1.md, the README at the v26.11.1 tag."
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
+    supports: "Under the field the model (Haiku by default) and thinking (off by default); click a bar to pick, fn↑ fn↓ (thinking) and fn→ fn← (model), which are Page Up, Page Down, End and Home on a Mac keyboard; a pick holds for that chat and a new chat goes back to the defaults; the model bars are the newest Haiku, Sonnet, Opus and Fable the account has, as Claude Code lists them; a warm tint marks Fable and thinking at Extra or Max; Settings ▸ General ▸ Chat ▸ Model and Thinking for a new chat (a family the account lacks isn't offered); chats count against the account's limits. Source copy: sources/README-v26.11.2.md, the README at the v26.11.2 tag."
 related:
   - /use-cases/claude-code-floating-window/
   - /blog/claude-quick-entry/

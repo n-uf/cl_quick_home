@@ -59,9 +59,9 @@ sources:
     checked: 2026-11-30
     supports: "Factors that affect usage limits include message length, file attachment size, conversation length, tool usage (for example Research and web search), model choice and effort level. Dated October 30, 2026."
   - title: "cl_quick README"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
-    supports: "Links and search (Settings ▸ General ▸ Chat): on by default, its line 'Claude can open links and search the web. Pages count toward your usage.'; Claude Code gets its two web tools, WebFetch and WebSearch, and nothing else; off, Claude runs with no tools and a link is only text; a change applies from the next message, which starts a new chat with the line 'New chat; nothing from the last one was carried over.'; pages count toward the account's usage; a muted line says what Claude is doing while it reads or searches; Stop works while a page is read. Source copy: sources/README-v26.11.1.md, the README at the v26.11.1 tag."
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
+    supports: "Links and search (Settings ▸ General ▸ Chat): on by default, its line 'Claude can open links and search the web. Pages count toward your usage.'; Claude Code gets its two web tools, WebFetch and WebSearch, and nothing else; off, Claude runs with no tools and a link is only text; a change applies from the next message, which starts a new chat with the line 'New chat; nothing from the last one was carried over.'; pages count toward the account's usage; a muted line says what Claude is doing while it reads or searches; Stop works while a page is read. Source copy: sources/README-v26.11.2.md, the README at the v26.11.2 tag."
 related:
   - /use-cases/claude-read-links/
   - /blog/claude-file-upload-limits/
