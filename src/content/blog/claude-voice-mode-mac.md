@@ -112,7 +112,7 @@ In the Claude Code terminal, `/voice` turns on dictation. You hold Space to spea
 
 On a Mac, the terminal app needs the same microphone permission as above. One check is specific to it: hold mode watches for key-repeat from your terminal, so if holding Space does nothing, the docs suggest `/voice tap`, which doesn't need it.
 
-Quick Entry's Caps Lock is dictation as well. It's off by default, and needs macOS 14 or later and the Speech recognition permission; the [Claude Quick Entry](/blog/claude-quick-entry/) page has its setup.
+Quick Entry's Caps Lock is dictation as well. It's off by default, and needs macOS 14 or later and the Speech recognition permission; the [Claude Quick Entry](/blog/claude-quick-entry/) page has its setup. {{live:/blog/claude-push-to-talk/}}The keys you hold to dictate are compared on the page about [Claude push to talk](/blog/claude-push-to-talk/).{{/live}}
 
 ## What cl_quick has instead of voice mode
 
