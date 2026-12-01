@@ -71,9 +71,9 @@ sources:
     checked: 2026-11-30
     supports: "Open the document, choose File > Print, click the PDF button or open the PDF pop-up menu and choose Save as PDF. The page is general and doesn't name PowerPoint."
   - title: "cl_quick README"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
-    supports: "Intro (your own Claude Code on the profile's account in use, counts against its limits; the exact incognito sentence); The chat > Files: drop files from Finder on the bar or the chat window, or copy them in Finder and press ⌘V; a PDF up to 15 MB and 100 pages shows as a chip with the name and page count; a file over a limit says by how much (\"too long: 140 pages, up to 100\"); Claude gets no access to your files or folders; Images: text on the clipboard always pastes as text; What it keeps, and what it sends: attached files go to Claude Code inside the message, kept in memory only, under the same account; Settings > General > App > Shortcut (⌃⇧Space by default on a new install); Install (Apple silicon, macOS 13 or later, Claude Code signed in); the closing line (independent, not affiliated with, endorsed by or sponsored by Anthropic). Re-fetched at the tag on 2026-11-30: identical to sources/README-v26.11.1.md."
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
+    supports: "Intro (your own Claude Code on the profile's account in use, counts against its limits; the exact incognito sentence); The chat > Files: drop files from Finder on the bar or the chat window, or copy them in Finder and press ⌘V; a PDF up to 15 MB and 100 pages shows as a card with the name and page count; a file over a limit says by how much (\"too long: 140 pages, up to 100\"); Claude gets no access to your files or folders; Images: text on the clipboard always pastes as text; What it keeps, and what it sends: attached files go to Claude Code inside the message, kept in memory only, under the same account; Settings > General > App > Shortcut (⌃⇧Space by default on a new install); Install (Apple silicon, macOS 13 or later, Claude Code signed in); the closing line (independent, not affiliated with, endorsed by or sponsored by Anthropic). Re-checked at the v26.11.2 tag on 2026-12-01 against sources/README-v26.11.2.md: the Files section differs from v26.11.1 only in cards replacing chips over the field."
     quote: "kept in memory only"
 related:
   - /blog/can-claude-read-excel-files/
@@ -133,7 +133,7 @@ Claude Code's tools reference doesn't name .pptx. It says Read refuses a file wh
 
 ## Ask about the PDF from a Mac in cl_quick
 
-cl_quick is a free macOS menu bar app. A shortcut, ⌃⇧Space on a new install, opens a chat bar over any app, and your own Claude Code answers, so each chat counts against that account's Claude plan limits. Export the deck to PDF first. Then drop the PDF on the bar from Finder, or copy it in Finder and press ⌘V: a chip shows its name and page count.
+cl_quick is a free macOS menu bar app. A shortcut, ⌃⇧Space on a new install, opens a chat bar over any app, and your own Claude Code answers, so each chat counts against that account's Claude plan limits. Export the deck to PDF first. Then drop the PDF on the bar from Finder, or copy it in Finder and press ⌘V: a large card shows its name and page count.
 
 A PDF can be up to 15 MB and 100 pages. A longer one is refused with a line that says by how much, such as "too long: 140 pages, up to 100". Slide titles or notes you copied paste into the field as text.
 
