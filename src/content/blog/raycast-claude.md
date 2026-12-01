@@ -13,7 +13,7 @@ takeaways:
   - "Raycast's manual marks Bring Your Own Subscription and Bring Your Own Key as Pro Exclusive. With your subscription, usage counts against your Claude plan's limits, not Raycast AI credits."
   - "A Quicklink to claude://claude.ai/new?q= fills the prompt and doesn't send it. Anthropic's page says you review it first. Quicklinks are on Raycast's free plan."
   - "A link to claude://code/new can carry a folder, but Claude Desktop always asks you to confirm it."
-  - "cl_quick, an independent Mac app, can be opened from Raycast with cl-quick://chat?folder=…, which only opens the bar on that folder's profile. A Quicklink to cl-quick://ask?text=… puts your text in its field as a draft, and never sends it."
+  - "cl_quick, an independent Mac app, takes a question from a Quicklink to cl-quick://ask?text=…: the text lands in its field as a draft, and you press Return yourself. Its cl-quick://chat?folder=… link only opens the bar on that folder's profile."
 faq:
   - q: "Do I need a paid Raycast plan to use Claude in Raycast?"
     a: "For Raycast AI, yes. Raycast's pricing page says AI is included in paid plans and isn't available on the Free plan. Connecting your own Claude subscription is marked Pro Exclusive and needs a paid Raycast plan plus an active Claude subscription. A Quicklink that opens Claude Desktop uses no Raycast AI, and Quicklinks are free."
@@ -158,25 +158,25 @@ The path is sample data. Only the first folder is applied, and a folder from a l
 
 ## Open a cl_quick chat from Raycast
 
-cl_quick is a free Mac menu bar app that opens a [Claude quick chat](/) over whatever app you're in, answered by your own Claude Code. It needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in. It's independent and isn't affiliated with Anthropic or Raycast.
+cl_quick is a free Mac menu bar app: a key opens a [Claude quick chat](/) over the app you're in, and your own Claude Code answers. It needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in. It's independent and isn't affiliated with Anthropic or Raycast.
 
-A Quicklink can open it. cl_quick's README says other apps can open a quick chat with `cl-quick://chat?folder=` and the percent-encoded Claude Code folder:
-
-```
-cl-quick://chat?folder=%2FUsers%2Fyou%2F.claude
-```
-
-The bar opens on the profile that uses that folder, when no chat is under way. The folder is matched by its path as written, and spaces are `%20`, not `+`. That's all `chat` does: it picks a profile and opens the bar, and never sends a message or fills the field.
-
-To hand cl_quick some text, use `cl-quick://ask?text=` with the text percent-encoded, and `&folder=…` if you like, as for `chat`. As a Quicklink:
+A Quicklink can hand it a question. cl_quick's README gives `cl-quick://ask?text=` for that, with the text percent-encoded. Build the Quicklink as you did for Claude Desktop, with this link:
 
 ```
 cl-quick://ask?text={argument name="query"}
 ```
 
-The bar opens with the text in the field as a draft, after what is already there, up to 10,000 characters in all. It never sends: you read the draft and press Return. Without `text` the link is `chat`. Spaces in `text` are `%20`, and a `+` stays a plus, so try a question with spaces and an ampersand and check that the draft arrives whole.
+Run it, type your question, and the bar opens with your words in the field as a draft, after anything already there. The link never takes the field past 10,000 characters in all. Nothing goes out until you've read the draft and pressed Return. The README wants spaces in `text` as `%20` and says "a `+` stays a plus". Raycast encodes special characters by default, as above, but try a question with spaces and an ampersand once and check that the draft arrives whole.
 
-For text you've selected in any app there's also the macOS route. Select it, then right-click ▸ Services ▸ **Ask cl_quick**. The bar opens with the selection quoted in the field, ready to edit and not sent; a selection over 20,000 characters is cut, with a line saying so. It needs no Accessibility permission, and a key for it can be set in System Settings ▸ Keyboard ▸ Keyboard Shortcuts ▸ Services.
+Add `&folder=` with the percent-encoded Claude Code folder and the bar opens on that folder's profile, matched exactly as for `chat`. That's cl_quick's other link, and it does nothing but open the bar:
+
+```
+cl-quick://chat?folder=%2FUsers%2Fyou%2F.claude
+```
+
+With no chat under way, the bar opens on the profile that uses that folder. The folder is matched by its path as written, and spaces are `%20`, not `+`. `chat` never sends a message or fills the field, and an `ask` link without `text` is the same as `chat`.
+
+Text you've already selected doesn't need a Quicklink. Select it, then right-click ▸ Services ▸ **Ask cl_quick**. The bar opens with the selection quoted in the field, ready to edit and not sent; a selection over 20,000 characters is cut, with a line saying so. It needs no Accessibility permission, and a key for it can be set in System Settings ▸ Keyboard ▸ Keyboard Shortcuts ▸ Services.
 
 The chat counts against the profile's Claude plan limits. [Quick chats are incognito](/use-cases/claude-code-incognito/): nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account. The [Claude Code floating window](/use-cases/claude-code-floating-window/) page shows the chat itself, and the [install page](/install/) has the download.
 
