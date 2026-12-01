@@ -25,7 +25,7 @@ faq:
   - q: "Is there a keyboard shortcut for Claude dictation on a Mac?"
     a: "Yes, and it depends on where you dictate. Claude Desktop's quick entry uses Caps Lock once you turn its voice shortcut on; it's off by default. In Claude Code's terminal, run /voice and hold Space. In cl_quick, ⌘D turns macOS Dictation on and off like the mic button, and Return while dictating stops it and shows the text."
   - q: "How does the mic button in cl_quick work?"
-    a: "It starts macOS Dictation into the chat's field. ⌘D does the same from the keyboard, on and off, also for a Dictation that macOS's own shortcut started. A click again, sending, a new chat or hiding the window stops it. The button says \"Starting…\" until Dictation listens. If Dictation is off in macOS, cl_quick says once where to turn it on."
+    a: "It starts macOS Dictation into the chat's field. ⌘D does the same from the keyboard, on and off, also for a Dictation macOS's own shortcut started. A click again, sending, a new chat or hiding the window stops it. The button says \"Starting…\" until Dictation listens. If Dictation is off in macOS, cl_quick says once where to turn it on."
 sources:
   - title: "Claude Help Center: Use quick entry with Claude Desktop on Mac"
     url: "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac"
