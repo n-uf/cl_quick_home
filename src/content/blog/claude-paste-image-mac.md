@@ -61,10 +61,14 @@ sources:
     checked: 2026-11-30
     supports: "Adding Control to the screenshot keys saves the screenshot to the Clipboard instead of the desktop (the page's example: Control-Shift-Command-3); on supported Macs with macOS Tahoe 26 or later the Screenshot app's Options set the capture format: HDR, which uses HEIF, or SDR, which uses PNG. Published September 14, 2026."
   - title: "cl_quick README"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
-    supports: "Images: ⌘V with a screenshot or picture on the clipboard (⌃⇧⌘4 copies one) or image files copied in Finder attaches it; so does dropping image files or a picture from a page on the bar or the chat window; a thumbnail over the field with a ✕, Delete in an empty field removes the last one; up to 5 per message and a sixth is left out with a line saying so; text on the clipboard always pastes as text; an image alone is a message; scaled down in memory to 1568 px on its long side, sent in the same connection as the text so it stays incognito: no file is made, the chat shows only a thumbnail until it ends; a dropped file is read, never copied; a picture file over 256 MB is refused unread. Files: PDFs and text files show as chips next to the thumbnails and count toward the 5 attachments. Intro and privacy: your own Claude Code on the profile's account in use, counted against its limits; quick chats incognito, nothing saved on this Mac, messages still go to Anthropic under the profile's account. Install: Apple silicon, macOS 13 or later, Claude Code signed in."
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
+    supports: "Images: ⌘V with a screenshot or picture on the clipboard (⌃⇧⌘4 copies one) or image files copied in Finder attaches it; so does dropping image files or a picture from a page on the bar or the chat window; each shows as a large card over the field with a ✕ on its corner while the pointer is over it, Delete in an empty field removes the last one; up to 5 per message and a sixth is left out with a line saying so; text on the clipboard always pastes as text; an image alone is a message; scaled down in memory to 1568 px on its long side, sent in the same connection as the text so it stays incognito: no file is made, the chat shows only a thumbnail until it ends; a dropped file is read, never copied; a picture file over 256 MB is refused unread. Files: PDFs and text files show as chips next to the thumbnails and count toward the 5 attachments. Intro and privacy: your own Claude Code on the profile's account in use, counted against its limits; quick chats incognito, nothing saved on this Mac, messages still go to Anthropic under the profile's account. Install: Apple silicon, macOS 13 or later, Claude Code signed in."
     quote: "⌘V with a screenshot or picture on the clipboard (⌃⇧⌘4 copies one)"
+  - title: "cl_quick changelog"
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/CHANGELOG.md"
+    checked: 2026-12-01
+    supports: "26.11.2: attachments over the field are large 112 pt cards with a round ✕ on the corner that shows while the pointer is over the card, and a sent message's attachments stay small; clicking a picture, over the field or above a sent message, opens it big over the chat panel, fitted; zoom 25 to 400 % (also ⌘− ⌘+, a pinch; a zoomed picture pans by dragging or scrolling) and Fit (⌘0); for a picture not sent yet a pencil with pen, highlighter, box and arrow, colour and thickness, undo (⌘Z) and Clear; the marks are drawn into the picture when it closes and it takes its place among the attachments; a sent picture is for looking only; nothing of it is written to disk."
 related:
   - /blog/claude-screenshot-shortcut-mac/
   - /blog/claude-file-upload-limits/
@@ -140,17 +144,19 @@ If none of that helps, drag the file into the window, use the + button in the Cl
 
 ## In cl_quick: ⌘V or drop
 
-cl_quick opens a floating chat over any Mac app on a shortcut, and your own Claude Code answers on the profile's account in use. Every chat counts against that account's Claude plan limits. The [Claude Code floating window](/use-cases/claude-code-floating-window/) page covers the chat itself. By its README at v26.11.1, pictures work like this:
+cl_quick opens a floating chat over any Mac app on a shortcut, and your own Claude Code answers on the profile's account in use. Every chat counts against that account's Claude plan limits. The [Claude Code floating window](/use-cases/claude-code-floating-window/) page covers the chat itself. By its README at v26.11.2, pictures work like this:
 
 - ⌘V with a screenshot or a picture on the clipboard attaches it (⌃⇧⌘4 copies one). Image files copied in Finder attach the same way, and text on the clipboard still pastes as text.
 - Dropping image files, or a picture from a web page, on the bar or the chat window attaches them too.
-- Each picture is a small thumbnail over the field, with a ✕. Delete in an empty field removes the last one.
+- Each picture is a large card over the field, with a ✕ on its corner while the pointer is over it. Delete in an empty field removes the last one.
 - A message takes up to 5 attachments, and a sixth is left out with a line saying so. PDFs and text files count toward the same 5.
 - A picture alone is a message, so you can send it with no text.
 
 ![cl_quick chat bar with a picture between two file chips](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: a picture thumbnail between Sample invoice 42.pdf (12 pages) and sample.csv (12 B), each with a ✕, and the question \"Compare the picture with the invoice.\"")
 
 A picture is scaled down in memory to 1568 pixels on its long side and sent with the text. No file is made for it, and a file you drop is read, never copied. A picture file over 256 MB is refused unread.
+
+To check a picture before you send it, click its card. It opens big over the chat panel, fitted, with zoom from 25 to 400 % and a Fit button. A picture not sent yet also has a pencil, with a pen, a highlighter, a box, an arrow, undo and Clear, and the marks are drawn into the picture that is sent. Nothing is written to disk. Once a message is sent, its pictures show as small thumbnails, and a click opens one for looking only.
 
 Quick chats are incognito: nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account, pictures included, as with any Claude Code use. For a PDF rather than a picture, the [Claude summarize PDF](/use-cases/claude-summarize-pdf/) page has the steps. cl_quick needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in.
 
