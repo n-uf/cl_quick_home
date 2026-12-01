@@ -23,8 +23,8 @@ faq:
     a: "No. Anthropic's page says the q value in a claude:// link prefills the prompt field so you can review it before sending. Claude Desktop opens with your text in the box, and you press send yourself. The same page says a folder in a Claude Code link always needs your confirmation."
   - q: "Does Raycast see my Claude login?"
     a: "Raycast's page on connecting a subscription says it never sees or stores your Claude credentials, and your prompts go straight from your Mac to Anthropic, not through Raycast's servers. With an API key it's different: Raycast's key page says requests go through its servers to unify the model APIs."
-  - q: "Can a Raycast Quicklink send text to cl_quick?"
-    a: "Yes, as a draft. cl_quick's README says cl-quick://ask?text= opens the bar with your text in the field, after what is already there, up to 10,000 characters in all. It never sends: you read the draft and press Return. The text must be percent-encoded, with spaces as %20. The older cl-quick://chat link only opens the bar."
+  - q: "What link does a Raycast Quicklink need for cl_quick?"
+    a: "Set the Quicklink's link to cl-quick://ask?text={argument name=\"query\"}. Run it by name, type your question, and cl_quick opens with the text in its field as a draft, after what's already there; you press Return to send. Raycast's page says Quicklinks percent-encode special characters by default, but test spaces and an ampersand once."
 sources:
   - title: "Claude Help Center: Open Claude Desktop with a link"
     url: "https://support.claude.com/en/articles/14729294-open-claude-desktop-with-a-link"
