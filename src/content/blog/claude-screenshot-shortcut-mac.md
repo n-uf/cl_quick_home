@@ -12,7 +12,7 @@ takeaways:
   - "In Claude Desktop, a double-tap of Option opens Quick Entry, a \"Drag to take a screenshot\" prompt appears, and the area you drag over is attached to your message. It needs the Screen recording and Accessibility permissions."
   - "macOS has its own keys: ⇧⌘4 for an area, ⇧⌘5 for the Screenshot app. Adding Control, as in ⌃⇧⌘4, copies the picture to the clipboard instead of saving a file to the desktop."
   - "Anthropic's upload page says you can copy images and paste them from your clipboard into Claude, so ⌃⇧⌘4 and then ⌘V in the chat box gets a screenshot into a Claude chat without Quick Entry."
-  - "cl_quick, an independent free Mac app, attaches a screenshot on ⌘V or a drop: up to 5 attachments per message, scaled down in memory to 1568 pixels, with no file made."
+  - "cl_quick, an independent free Mac app, attaches a screenshot on ⌘V, a drop or its camera key: up to 5 attachments per message, scaled down in memory to 1568 pixels."
 faq:
   - q: "What permission does Claude need to take a screenshot on a Mac?"
     a: "Screen recording. Anthropic's Quick Entry page says it is required to capture screenshots and to share application windows, and Quick Entry itself also needs Accessibility. You review both in System Settings > Privacy & Security. The macOS keys need nothing from Claude, because you take the picture yourself and paste it."
@@ -54,9 +54,9 @@ sources:
     supports: "Ctrl+V or Cmd+V (iTerm2) or Alt+V (Windows and WSL) pastes an image from the clipboard and inserts an [Image #N] chip at the cursor."
     quote: "Paste image from clipboard"
   - title: "cl_quick README"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
-    supports: "Images: ⌘V with a screenshot or picture on the clipboard (⌃⇧⌘4 copies one) or image files copied in Finder attaches it; so does dropping image files or a picture from a page on the bar or the chat window; a thumbnail over the field with a ✕, Delete in an empty field removes the last one; up to 5 per message, a sixth left out with a line saying so; text on the clipboard always pastes as text; an image alone is a message; scaled down in memory to 1568 px on its long side and sent in the same connection as the text, so it stays incognito: no file is made, the chat shows only a thumbnail until it ends; a dropped file is read, never copied. Files: PDFs and text files count toward the 5 attachments with the pictures. Intro: your own Claude Code answers on the profile's account in use, counted against that account's limits; quick chats are incognito, nothing is saved on this Mac, messages still go to Anthropic under the profile's account. Install: Apple silicon, macOS 13 or later, Claude Code signed in. The README describes no screen capture of cl_quick's own."
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
+    supports: "Images: ⌘V with a screenshot or picture on the clipboard (⌃⇧⌘4 copies one) or image files copied in Finder attaches it; so does dropping image files or a picture from a page on the bar or the chat window; each shows as a large card over the field with a ✕ on its corner while the pointer is over it, Delete in an empty field removes the last one; up to 5 per message, a sixth left out with a line saying so; text on the clipboard always pastes as text; an image alone is a message; scaled down in memory to 1568 px on its long side and sent in the same connection as the text, so it stays incognito: no file is made for it, the chat shows only a thumbnail until it ends; a dropped file is read, never copied. The camera key in the bar takes a screenshot: the chat steps aside, macOS's own picker comes up (drag an area, Space for a window, Esc to cancel, which attaches nothing) and the picture attaches like a paste; the first time macOS may ask for Screen Recording (System Settings > Privacy & Security > Screen Recording), and until cl_quick has a Developer ID signature the permission may have to be granted again after an update; cl_quick never uses the clipboard: screencapture writes into a private folder of its own, the picture is read into memory and the file deleted at once; holding Control while picking sends the picture to the clipboard instead, as macOS does, and then nothing is attached. Files: PDFs and text files count toward the 5 attachments with the pictures. Intro: your own Claude Code answers on the profile's account in use, counted against that account's limits; quick chats are incognito, nothing is saved on this Mac, messages still go to Anthropic under the profile's account. Install: Apple silicon, macOS 13 or later, Claude Code signed in."
     quote: "⌘V with a screenshot or picture on the clipboard (⌃⇧⌘4 copies one)"
 related:
   - /blog/claude-quick-entry/
@@ -65,7 +65,7 @@ related:
   - /faq/
 ---
 
-The Claude screenshot shortcut on a Mac depends on where you start. In Claude Desktop, you double-tap Option, drag over the part of the screen you want, and the picture is attached to a message. Anywhere else, you take the screenshot with macOS (⌃⇧⌘4 copies an area to the clipboard) and paste it into Claude. This page covers both, macOS's other screenshot keys, and what cl_quick, a free Mac app, does with a pasted screenshot. cl_quick is independent and not affiliated with Anthropic.
+The Claude screenshot shortcut on a Mac depends on where you start. In Claude Desktop, you double-tap Option, drag over the part of the screen you want, and the picture is attached to a message. Anywhere else, you take the screenshot with macOS (⌃⇧⌘4 copies an area to the clipboard) and paste it into Claude. This page covers both, macOS's other screenshot keys, and how cl_quick, a free Mac app, takes or receives one. cl_quick is independent and not affiliated with Anthropic.
 
 What's said here about Claude comes from Anthropic's pages, and the screenshot keys from Apple's, all read on 30 November 2026. Anthropic's help page calls the feature "quick entry" and was marked "Updated over 4 weeks ago" that day.
 
@@ -78,7 +78,7 @@ What's said here about Claude comes from Anthropic's pages, and the screenshot k
 | macOS, area to the clipboard | ⌃⇧⌘4, then ⌘V in the chat | Nothing from Claude | The clipboard, not the desktop |
 | macOS, area to a file | ⇧⌘4 | Nothing from Claude | A file on the desktop, by default |
 | macOS, the Screenshot app | ⇧⌘5 | Nothing from Claude | Where its Options say |
-| cl_quick | ⌘V or a drop onto the bar | cl_quick, Claude Code signed in | A thumbnail in the field, kept in memory |
+| cl_quick | Its camera key, ⌘V or a drop onto the bar | cl_quick, Claude Code signed in; the first capture may ask for Screen Recording | A card in the field, read into memory |
 
 ## Quick Entry: double-tap Option, then drag
 
@@ -121,16 +121,18 @@ Claude Code in a terminal uses a different key. Anthropic's interactive-mode pag
 
 A note on HDR, which no page here settles. Apple's page says that on supported Macs with macOS Tahoe 26 or later, the Screenshot app's Options can set the capture format to HDR, which uses HEIF, or SDR, which uses PNG. HEIF isn't on Anthropic's list, and its pages don't say what happens to one. If an HDR screenshot won't go in, switching the format to SDR and taking it again is worth a try.
 
-## In cl_quick: ⌘V or drop
+## In cl_quick: the camera key, ⌘V or drop
 
 cl_quick is a macOS menu bar app that opens a floating chat on a shortcut. Your own Claude Code answers, on the profile's account in use, so every chat counts against that account's Claude plan limits. The [Claude Code floating window](/use-cases/claude-code-floating-window/) page covers the chat itself.
 
-The screenshot comes from macOS, and cl_quick attaches it. By its README at v26.11.1, ⌘V with a screenshot or picture on the clipboard attaches it (⌃⇧⌘4 copies one), and so does dropping image files, or a picture from a web page, on the bar or the chat window. Image files copied in Finder paste the same way. Text on the clipboard still pastes as text.
+By its README at v26.11.2, cl_quick has a camera key in the bar. It hides the chat, and macOS's own picker takes the picture: drag an area, or press Space and click a window; Esc cancels and attaches nothing. The picture attaches like a paste. cl_quick never uses the clipboard for this. macOS writes the file into a private folder of cl_quick's own, it's read into memory, and the file is deleted. Holding ⌃ while you pick sends the picture to the clipboard instead, as macOS does, and then nothing is attached. The first time, macOS may ask for Screen Recording, in System Settings > Privacy & Security. Until cl_quick has a Developer ID signature, you may have to grant it again after an update.
 
-- Each picture shows as a small thumbnail over the field, with a ✕. Delete in an empty field removes the last one.
+The other ways in don't take the picture for you. ⌘V with a screenshot or picture on the clipboard attaches it (⌃⇧⌘4 copies one), and so does dropping image files, or a picture from a web page, on the bar or the chat window. Image files copied in Finder paste the same way. Text on the clipboard still pastes as text.
+
+- Each picture shows as a large card over the field, with a ✕ on its corner while the pointer is over it. Delete in an empty field removes the last one.
 - A message takes up to 5 attachments, files included. A sixth is left out, with a line saying so.
 - A picture alone is a message, so you can send it with no text.
-- It's scaled down in memory to 1568 pixels on its long side and sent with the text. No file is made for it, and a file you drop is read, never copied.
+- It's scaled down in memory to 1568 pixels on its long side and sent with the text. A pasted picture has no file made for it, and a file you drop is read, never copied.
 
 Quick chats are incognito: nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account, and a picture goes with the message it's in. cl_quick needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in.
 
@@ -161,7 +163,7 @@ If Quick Entry still won't cooperate, the macOS route needs none of this: ⌃⇧
 
 - A quick look at something on screen, in Claude Desktop: Quick Entry's double-tap and drag, once the app runs and has both permissions.
 - Any other Claude chat, or a picture you want to look at before sending: ⌃⇧⌘4 and ⌘V.
-- A question for your own Claude Code, over whatever app you're in: the screenshot into cl_quick with ⌘V.
+- A question for your own Claude Code, over whatever app you're in: cl_quick's camera key, or a screenshot pasted into it with ⌘V.
 - Claude Code in a terminal: the same clipboard, pasted with Ctrl+V (Cmd+V in iTerm2).
 
 They can all live side by side. Quick Entry's double-tap and cl_quick's shortcut are separate keys, and the [Claude desktop shortcut on Mac](/blog/claude-shortcut-mac/) page lists the clashes to avoid.
