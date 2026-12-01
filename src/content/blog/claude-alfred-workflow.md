@@ -13,7 +13,7 @@ takeaways:
   - "Anthropic's page says the q value only prefills the prompt, so you review it and press send. A Claude Code link with a folder always asks you to confirm the folder."
   - "Alfred's help says workflows are part of the Powerpack. The core of Alfred is free; workflows aren't."
   - "Alfred's Open URL action has an Encoding field for {query}, which matters because Anthropic's page says link values must be URL-encoded."
-  - "cl_quick, an independent Mac app, can be opened from an Open URL action with cl-quick://chat?folder=…, which only opens the bar on that folder's profile. An action set to cl-quick://ask?text={query} puts your text in its field as a draft, and never sends it."
+  - "An Open URL action set to cl-quick://ask?text={query} hands your words to cl_quick, an independent Mac app, as a draft in its field; it never sends them. Its cl-quick://chat?folder=… link only opens the bar on that folder's profile."
 faq:
   - q: "Does a Claude Alfred workflow need the Powerpack?"
     a: "Yes. Alfred's help says workflows are part of the Powerpack features. Its home page says the core of Alfred is free to download and use forever, and that the Powerpack adds workflows and themes. The Powerpack page lists a Single License and a Mega Supporter license, with prices in pounds. Check the page for today's."
@@ -157,25 +157,25 @@ Alfred's Powerpack page also mentions AI models through workflows from the Alfre
 
 ## Open a cl_quick chat from Alfred
 
-cl_quick is a free Mac menu bar app that opens a Claude chat bar over whatever app you're in, answered by your own Claude Code. It needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in. It's independent and isn't affiliated with Anthropic or Alfred.
+cl_quick is a free menu bar app for the Mac. It opens a Claude chat bar over the app in front, and your own Claude Code does the answering. You need an Apple silicon Mac with macOS 13 or later, and Claude Code signed in. It's independent and isn't affiliated with Anthropic or Alfred.
 
-An Open URL action can open it, since cl_quick's README says other apps can open a quick chat with `cl-quick://chat?folder=` and the percent-encoded Claude Code folder:
-
-```
-cl-quick://chat?folder=%2FUsers%2Fyou%2F.claude
-```
-
-The bar opens on the profile that uses that folder, when no chat is under way. The path is matched as written, and spaces are `%20`, not `+`. `chat` does nothing else: it never sends a message and never fills the field.
-
-To hand cl_quick some text, use `cl-quick://ask?text=` with the text percent-encoded, and `&folder=…` if you like, as for `chat`. In the Open URL action's `URL` field:
+The same two-object workflow can pass your typed words to it. Make one with a Keyword input, as before, and put cl_quick's `ask` link in the Open URL action's `URL` field:
 
 ```
 cl-quick://ask?text={query}
 ```
 
-The bar opens with the text in the field as a draft, after what is already there, up to 10,000 characters in all. It never sends: you read the draft and press Return. Without `text` the link is `chat`. Spaces in `text` are `%20`, and a `+` stays a plus, so check the `Encoding` field and try a question with spaces and an ampersand to see that the draft arrives whole.
+Type the keyword and a question in Alfred, press Return, and cl_quick's bar opens with the question in its field as a draft. It goes after anything already in the field, and the link never takes the field past 10,000 characters in all. cl_quick doesn't send it: you read it, then press Return. Its README asks for percent-encoded text, spaces as `%20`, and says a `+` stays a plus. That puts the `Encoding` field to work here too, so test with a question that has spaces and an ampersand.
 
-For text you've selected in any app there's also right-click ▸ Services ▸ **Ask cl_quick**. The selection arrives quoted in the field, ready to edit and not sent, and anything over 20,000 characters is cut. Chats count against the profile's Claude plan limits. [Quick chats are incognito](/use-cases/claude-code-incognito/): nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account. The [floating window](/use-cases/claude-code-floating-window/) page shows the chat itself, and the [install page](/install/) has the download.
+For a particular profile, add `&folder=` and the percent-encoded Claude Code folder, matched as it is for `chat`. `chat` is the link without text, and it only opens the bar:
+
+```
+cl-quick://chat?folder=%2FUsers%2Fyou%2F.claude
+```
+
+When no chat is under way, the bar opens on the profile that uses that folder. The path is matched as written, and spaces are `%20`, not `+`. `chat` never sends a message and never fills the field.
+
+Selected text has a way in with no workflow at all: right-click ▸ Services ▸ **Ask cl_quick**. The selection arrives quoted in the field, ready to edit and not sent, and anything over 20,000 characters is cut. Chats count against the profile's Claude plan limits. [Quick chats are incognito](/use-cases/claude-code-incognito/): nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account. The [floating window](/use-cases/claude-code-floating-window/) page shows the chat itself, and the [install page](/install/) has the download.
 
 ## Which route to pick
 
