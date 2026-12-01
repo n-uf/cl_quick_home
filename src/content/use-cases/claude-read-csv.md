@@ -91,7 +91,7 @@ Yes, up to 400 KB of UTF-8 text.
 3. A large card shows over the field with a symbol, the file's name and its size. Its **✕**, on the card's corner while the pointer is over it, takes it off.
 4. Ask your question and press Return.
 
-![cl_quick chat with a CSV and a PDF file attached](/img/qc-files.webp "cl_quick's chat window, drawn from sample data: sample.csv (12 B) and Sample invoice 42.pdf as chips, the question “What is in these two files? One line each.”, and a line back for each: the CSV is a table with columns a and b and two rows of numbers.")
+![cl_quick chat: a CSV and a PDF sent, notes.md as a card](/img/qc-files.webp "cl_quick's chat window, drawn from sample data: Sample invoice 42.pdf (12 pages) and sample.csv (12 B) as small chips above the question “What is in these two files? One line each.”, a line back for each (the CSV is a table with columns a and b and two rows of numbers), and notes.md (2.9 KB) as a large card in the field, not sent yet.")
 
 To skip the file, copy a few rows out of a spreadsheet and press ⌘V in the field. Text on the clipboard always pastes as text. A file alone is a message too, so you can drop it, press Return and ask in the next one. The file stays in the chat's conversation until the chat ends, so follow-ups don't need a second drop.
 

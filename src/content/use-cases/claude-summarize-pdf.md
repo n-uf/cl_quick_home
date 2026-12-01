@@ -81,7 +81,7 @@ cl_quick's limits are lower, and they come further down. {{live:/blog/claude-fil
 3. A large card shows over the field with a document symbol, the file's name and its page count. Its **✕**, on the card's corner while the pointer is over it, takes it off again.
 4. Type the question and press Return. The bar becomes the chat window, and the answer streams in.
 
-![cl_quick chat with a PDF and a CSV file attached](/img/qc-files.webp "cl_quick's chat window, drawn from sample data: Sample invoice 42.pdf (12 pages) and sample.csv as chips, the question “What is in these two files? One line each.”, a one-line answer for each, and notes.md waiting in the field.")
+![cl_quick chat: a PDF and a CSV sent, notes.md as a card](/img/qc-files.webp "cl_quick's chat window, drawn from sample data: Sample invoice 42.pdf (12 pages) and sample.csv (12 B) as small chips above the question “What is in these two files? One line each.”, a one-line answer for each, and notes.md (2.9 KB) as a large card in the field, not sent yet.")
 
 A PDF alone is a message too, so you can drop it, press Return and ask in the next message. Follow-ups go to the same running Claude Code, and the PDF stays in the chat's conversation until the chat ends. You don't drop it again for a second question. {{live:/use-cases/claude-read-csv/}}The CSV file in the picture has a page of its own, on whether [Claude can read CSV files](/use-cases/claude-read-csv/) and what to ask of one.{{/live}}
 
