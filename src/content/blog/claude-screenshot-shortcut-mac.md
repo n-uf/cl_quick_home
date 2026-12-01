@@ -145,7 +145,7 @@ A screenshot often says more than a description would. Questions that work with 
 - "Rewrite the text in this picture in plain words."
 - "Does the trend in this chart match its title?"
 
-Watch what else is in the picture. A whole-screen capture can catch other windows, a notification or an address you didn't mean to share. An area capture, from ⇧⌘4 or Quick Entry's drag, takes only the part you drag over.
+Watch what else is in the picture. A whole-screen capture can catch other windows, a notification or an address you didn't mean to share. An area capture, from ⇧⌘4, Quick Entry's drag or cl_quick's camera key, takes only the part you drag over.
 
 ## If the screenshot doesn't attach
 
