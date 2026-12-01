@@ -60,9 +60,9 @@ sources:
     supports: "If you are saving your file into a different format, in most cases, Excel converts only the active sheet; to convert the other sheets, switch to each sheet and save it separately. Comma Separated Values (.csv) exports the data on the active sheet; cell properties, formulas, graphics and other formatting are not preserved. 'CSV UTF-8 (Comma delimited) (.csv)' is listed with the label 'Excel 2016 for Mac only'. PDF exports the selected cells, the active sheet or all sheets in the workbook."
     quote: "in most cases, Excel converts only the active sheet"
   - title: "cl_quick README"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
-    supports: "Intro (your own Claude Code on the profile's account in use, counts against its limits; the exact incognito sentence); The chat > Files: drop files from Finder on the bar or the chat window, or copy them in Finder and press ⌘V; a PDF up to 15 MB and 100 pages and any text or code file (txt, Markdown, CSV and others) up to 400 KB in UTF-8 show as chips with the name and the page count or size, each with a ✕; a file it can't read (Word, Excel, zip, binaries, text that isn't UTF-8, a password-protected PDF) is refused with a muted line over the field; Claude gets no access to your files or folders; What it keeps, and what it sends: attached files go to Claude Code inside the message, kept in memory only, and Claude Code has no file tools, so it sees nothing but what you attached; Settings > General > App > Shortcut (⌃⇧Space by default on a new install); Install (Apple silicon, macOS 13 or later, Claude Code signed in); the closing line (independent, not affiliated with, endorsed by or sponsored by Anthropic). Re-fetched at the tag on 2026-11-30: identical to sources/README-v26.11.1.md."
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
+    supports: "Intro (your own Claude Code on the profile's account in use, counts against its limits; the exact incognito sentence); The chat > Files: drop files from Finder on the bar or the chat window, or copy them in Finder and press ⌘V; a PDF up to 15 MB and 100 pages and any text or code file (txt, Markdown, CSV and others) up to 400 KB in UTF-8 show as cards next to the pictures with the name and the page count or size, each with a ✕ shown while the pointer is over the card; a file it can't read (Word, Excel, zip, binaries, text that isn't UTF-8, a password-protected PDF) is refused with a muted line over the field; Claude gets no access to your files or folders; What it keeps, and what it sends: attached files go to Claude Code inside the message, kept in memory only, and Claude Code has no file tools, so it sees nothing but what you attached; Settings > General > App > Shortcut (⌃⇧Space by default on a new install); Install (Apple silicon, macOS 13 or later, Claude Code signed in); the closing line (independent, not affiliated with, endorsed by or sponsored by Anthropic). Re-checked at the v26.11.2 tag on 2026-12-01 against sources/README-v26.11.2.md: the Files section differs from v26.11.1 only in cards replacing chips over the field."
     quote: "kept in memory only"
 related:
   - /blog/can-claude-read-word-documents/
@@ -127,7 +127,7 @@ For a sheet whose layout matters, the Mac page says the PDF format can export th
 
 ## Ask about the CSV from a Mac in cl_quick
 
-cl_quick is a free macOS menu bar app. A shortcut, ⌃⇧Space on a new install, opens a chat bar over any app, and your own Claude Code answers, so each chat counts against that account's Claude plan limits. Drop the CSV on the bar from Finder, or copy it in Finder and press ⌘V. It shows as a chip with its name and size.
+cl_quick is a free macOS menu bar app. A shortcut, ⌃⇧Space on a new install, opens a chat bar over any app, and your own Claude Code answers, so each chat counts against that account's Claude plan limits. Drop the CSV on the bar from Finder, or copy it in Finder and press ⌘V. It shows as a large card with its name and size.
 
 ![cl_quick bar with a PDF, a picture and a CSV attached](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: Sample invoice 42.pdf (12 pages), a picture and sample.csv (12 B) as large cards over the question “Compare the picture with the invoice.”")
 
