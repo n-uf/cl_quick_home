@@ -168,7 +168,7 @@ cl-quick://ask?text={argument name="query"}
 
 Run it, type your question, and the bar opens with your words in the field as a draft, after anything already there. The link never takes the field past 10,000 characters in all. Nothing goes out until you've read the draft and pressed Return. The README wants spaces in `text` as `%20` and says "a `+` stays a plus". Raycast encodes special characters by default, as above, but try a question with spaces and an ampersand once and check that the draft arrives whole.
 
-Add `&folder=` with the percent-encoded Claude Code folder and the bar opens on that folder's profile, matched exactly as for `chat`. That's cl_quick's other link, and it does nothing but open the bar:
+Add `&folder=` with the percent-encoded Claude Code folder and the bar opens on that folder's profile, matched exactly as for `chat`, cl_quick's other link. `chat` takes no text and does nothing but open the bar:
 
 ```
 cl-quick://chat?folder=%2FUsers%2Fyou%2F.claude
