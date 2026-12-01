@@ -131,7 +131,7 @@ A quick chat takes a PDF or a text file, dropped from Finder or copied and paste
 | A whole chat | About 20 MB of attachments, 100 PDF pages and 400 KB of text files, counting what was sent earlier and what waits in the field |
 | A picture | Scaled down in memory to 1568 px on the long side; a picture file over 256 MB is refused unread |
 
-Each file shows as a large card with its name and its page count or size, and a ✕ on its corner, while the pointer is over the card, that takes it off again.
+Each file shows as a large card over the field with its name and its page count or size. Point at the card and a ✕ on its corner takes it off again.
 
 ![cl_quick bar with a PDF, a picture and a CSV as cards](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: a 12-page PDF, a picture and a CSV file as large cards over the question \"Compare the picture with the invoice.\"")
 
