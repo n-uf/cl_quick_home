@@ -11,7 +11,7 @@ export const pages: PageInfo[] = [
   { path: "/install/", updated: updated["/install/"], title: "Install cl_quick on a Mac: download and requirements",
     description: "Download cl_quick.dmg, open it and drag cl_quick to Applications. It needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in." },
   { path: "/faq/", updated: updated["/faq/"], title: "cl_quick FAQ: incognito, accounts, what it sends",
-    description: "What cl_quick keeps and sends, what incognito means, how accounts switch, and how the model, shortcut, voice, links and files work." },
+    description: "What cl_quick keeps and sends, what incognito means, how accounts switch, and how the model, shortcut, voice, screenshots, links and files work." },
 ];
 export const pageOf = (path: string): PageInfo => {
   const p = pages.find((x) => x.path === path);
