@@ -45,8 +45,8 @@ sources:
     checked: 2026-11-30
     supports: "Open the document, choose File > Print, click the PDF button or open the PDF pop-up menu and choose Save as PDF, then enter a name and choose a location. Security Options can require passwords for opening, copying and printing."
   - title: "cl_quick README"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
     supports: "The chat > Files: drop files from Finder on the bar or the chat window, or copy them in Finder and press ⌘V; a PDF up to 15 MB and 100 pages, text and code files up to 400 KB in UTF-8; 5 attachments a message with pictures; a file it can't read (Word, Excel, zip, binaries, text that isn't UTF-8, a password-protected PDF) is refused with a muted line over the field (\"cl_quick can't read .docx files yet.\"); Claude gets no access to files or folders. Images: text on the clipboard always pastes as text. A chat that outgrows the model (\"Prompt is too long\") ends with a line saying so, and Retry asks again in a new one. Ask about the selected text in any app: right-click > Services > Ask cl_quick, the selection in the field as a quote, not sent; over 20,000 characters is cut, with a line saying so. What it keeps, and what it sends: attached files go to Claude Code inside the message, kept in memory only, nothing copied to a temporary file, a cache or the app's folder, under the same account. Install: Apple silicon, macOS 13 or later, Claude Code signed in."
     quote: "cl_quick can't read .docx files yet."
 related:

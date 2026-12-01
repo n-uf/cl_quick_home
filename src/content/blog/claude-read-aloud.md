@@ -65,14 +65,14 @@ sources:
     url: "https://support.apple.com/guide/mac-help/if-you-cant-hear-your-mac-speak-mchlp1381/mac"
     checked: 2026-11-30
     supports: "Turn on Speak selection; the output volume up and Mute unselected (System Settings > Sound > Output); VoiceOver's state (Command-F5)."
-  - title: "cl_quick README (v26.11.1)"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
+  - title: "cl_quick README (v26.11.2)"
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
     supports: "The chat, Read aloud: the speaker button at the end of a finished answer's footer, after the retry arrow (tooltip 'Read aloud'); the Mac's own voice, on the device, the text never leaves the Mac and nothing is kept; Claude's own voice isn't available to an app that runs claude -p; the button becomes a stop glyph ('Stop reading') and a second press stops it; one answer at a time, another answer's speaker moves the reading; Esc or hiding the panel, a new chat and an answer that starts again also stop it; the answer's plain text is read, Markdown marks left out and a code block said as 'code block'; voice choice (Premium, then Enhanced including the natural Siri voices; between voices of the same quality the one chosen in Spoken Content, then the region's accent; compact voices only: the chosen voice for your language, the system default for another); Premium voices are a free download under System voice > Manage Voices...; novelty voices and a Personal Voice are never used; no key. Intro: your own Claude Code answers on the profile's account and counts against its limits; the incognito sentences. Install: Apple silicon, macOS 13 or later, Claude Code signed in."
     quote: "reads the answer with the Mac's own voice, on the device"
-  - title: "cl_quick CHANGELOG (v26.11.1)"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/CHANGELOG.md"
-    checked: 2026-11-30
+  - title: "cl_quick CHANGELOG (v26.11.2)"
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/CHANGELOG.md"
+    checked: 2026-12-01
     supports: "26.11.1: 'Read an answer aloud': the speaker button after the retry arrow; press again, hide the panel, start a new chat or ask again to stop; a Premium voice, else an Enhanced one, and only with neither the Spoken Content voice; Premium voices are a free download (Manage Voices...); nothing is sent or kept."
 related:
   - /use-cases/claude-voice-input-mac/

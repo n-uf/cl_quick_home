@@ -37,9 +37,9 @@ sources:
     checked: 2026-11-30
     supports: "Find a conversation in the left sidebar or under 'Chats and tasks'; a deleted conversation is removed from your conversation history immediately and deleted from Anthropic's back-end systems within 30 days. The page mentions no undo. Marked 'Updated over a week ago' when re-read on 2026-11-30."
   - title: "cl_quick README"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
-    supports: "Quick chats are incognito (the exact sentence); a chat lives only in the running claude and ends after 15 minutes idle, on New chat (⌘N), on another profile or account, if claude crashes, or when cl_quick quits; the window says 'This chat ended after 15 minutes idle. Nothing was saved.' and the next message starts a new chat; ⌥⇧⌘C copies the whole open chat as Markdown (**You:** and **Claude:**, [image] and [file: name]), nothing kept, to the pasteboard only; ⇧⌘C and the Copy button copy one answer. Source copy: sources/README-v26.11.1.md, the README at the v26.11.1 tag."
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
+    supports: "Quick chats are incognito (the exact sentence); a chat lives only in the running claude and ends after 15 minutes idle, on New chat (⌘N), on another profile or account, if claude crashes, or when cl_quick quits; the window says 'This chat ended after 15 minutes idle. Nothing was saved.' and the next message starts a new chat; ⌥⇧⌘C copies the whole open chat as Markdown (**You:** and **Claude:**, [image] and [file: name]), nothing kept, to the pasteboard only; ⇧⌘C and the Copy button copy one answer. Source copy: sources/README-v26.11.2.md, the README at the v26.11.2 tag."
 related:
   - /blog/claude-incognito-chats/
   - /use-cases/claude-code-incognito/
