@@ -156,7 +156,7 @@ cl_quick opens a floating chat over any Mac app on a shortcut, and your own Clau
 
 A picture is scaled down in memory to 1568 pixels on its long side and sent with the text. No file is made for it, and a file you drop is read, never copied. A picture file over 256 MB is refused unread.
 
-To check a picture before you send it, click its card. It opens big over the chat panel, fitted, with zoom from 25 to 400 % and a Fit button. A picture not sent yet also has a pencil, with a pen, a highlighter, a box, an arrow, undo and Clear, and the marks are drawn into the picture that is sent. Nothing is written to disk. Once a message is sent, its pictures show as small thumbnails, and a click opens one for looking only.
+The changelog for 26.11.2 adds a way to check a picture before you send it: click its card. It opens big over the chat panel, fitted, with zoom from 25 to 400 % and a Fit button. A picture not sent yet also has a pencil, with a pen, a highlighter, a box, an arrow, undo and Clear. When the picture closes, the marks are drawn into it, and it goes back among the attachments. Nothing of the picture or its marks is written to disk. Once a message is sent, its pictures show as small thumbnails, and a click opens one for looking only.
 
 Quick chats are incognito: nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account, pictures included, as with any Claude Code use. For a PDF rather than a picture, the [Claude summarize PDF](/use-cases/claude-summarize-pdf/) page has the steps. cl_quick needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in.
 
