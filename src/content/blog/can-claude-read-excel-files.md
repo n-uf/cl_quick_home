@@ -129,7 +129,7 @@ For a sheet whose layout matters, the Mac page says the PDF format can export th
 
 cl_quick is a free macOS menu bar app. A shortcut, ⌃⇧Space on a new install, opens a chat bar over any app, and your own Claude Code answers, so each chat counts against that account's Claude plan limits. Drop the CSV on the bar from Finder, or copy it in Finder and press ⌘V. It shows as a chip with its name and size.
 
-![cl_quick bar with a PDF, a picture and a CSV attached](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: Sample invoice 42.pdf (12 pages), a picture and sample.csv (12 B), each with a ✕, over the question “Compare the picture with the invoice.”")
+![cl_quick bar with a PDF, a picture and a CSV attached](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: Sample invoice 42.pdf (12 pages), a picture and sample.csv (12 B) as large cards over the question “Compare the picture with the invoice.”")
 
 A CSV can be up to 400 KB of UTF-8 text, and Claude reads it as text: cl_quick's Claude Code has no file tools and no code runs. A sum or an average over many rows is a reading to check, not a calculation. Use the chat to find a column, an odd row or an empty cell, and do the arithmetic in the spreadsheet. A CSV that isn't UTF-8 is refused, and so is an .xlsx: the README lists Excel among the files cl_quick can't read.
 
