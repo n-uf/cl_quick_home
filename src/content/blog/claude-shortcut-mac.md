@@ -6,7 +6,7 @@ mainKeyword: "claude desktop shortcut mac"
 kind: how-to
 draft: false
 published: 2026-11-28
-updated: 2026-11-30
+updated: 2026-12-01
 author: n-uf
 takeaways:
   - "The Claude desktop shortcut that opens Claude from any app on a Mac is a double-tap of the Option key, set in Settings > Desktop app. Option + Space or a custom shortcut also works."
