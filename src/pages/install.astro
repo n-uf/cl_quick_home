@@ -47,7 +47,7 @@ const jsonLd = [
           <li><b>A profile is a Claude Code folder.</b><span><code>~/.claude</code>, a <code>~/.claude-*</code> folder, or any folder set with <code>CLAUDE_CONFIG_DIR</code>. On its first run cl_quick takes every signed-in one it finds, named after the folder.</span></li>
           <li><b>The bar opens, and a <code>claude</code> starts.</b><span>One <code>claude</code> at a time, on the profile's account in use. It is kept while a chat is open and ended after 15 minutes idle.</span></li>
           <li><b>Your Claude Code answers.</b><span>Each chat counts against that account's limits. Claude Code runs with no MCP servers and no settings files, and with its own non-essential traffic (telemetry, error reports, update checks) off. Its only tools are the two web tools below; with Links and search off, it has none.</span></li>
-          <li><b>The limits come from the same <code>claude</code>.</b><span>It is asked for the account's 5-hour and weekly limits, which sends no message to a model, and the chat shows them in its bar and its header. Numbers older than 5 minutes show grey, as last known.</span></li>
+          <li><b>The limits come from the same <code>claude</code>.</b><span>It is asked for the account's 5-hour and weekly limits, which sends no message to a model, and the chat shows them in its bar and its header; the menu bar icon fills with the default profile's fuller limit. Numbers older than 5 minutes show grey in the menu, as "Last known 3 h ago", however old.</span></li>
         </ol>
       </div>
 
@@ -64,6 +64,7 @@ const jsonLd = [
       <div class="card">
         <h2 class="cap">After you install it</h2>
         <p class="t">The shortcut is <span class="kbd">⌃⇧Space</span> on a new install, and <b>Open at login</b> in Settings ▸ General ▸ App keeps cl_quick in the menu bar, ready for it.</p>
+        <p class="t">The first time you use the camera key in the bar, macOS may ask for Screen Recording (System Settings ▸ Privacy &amp; Security ▸ Screen Recording). Until cl_quick has a Developer ID signature, the permission may have to be granted again after an update.</p>
       </div>
 
       <div class="card">
