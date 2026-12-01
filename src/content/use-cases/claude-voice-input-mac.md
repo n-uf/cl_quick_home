@@ -25,7 +25,7 @@ faq:
   - q: "Is there a keyboard shortcut for Claude dictation on a Mac?"
     a: "Yes, and it depends on where you dictate. Claude Desktop's quick entry uses Caps Lock once you turn its voice shortcut on; it's off by default. In Claude Code's terminal, run /voice and hold Space. In cl_quick, ⌘D turns macOS Dictation on and off like the mic button, and Return while dictating stops it and shows the text."
   - q: "How does the mic button in cl_quick work?"
-    a: "It starts macOS Dictation into the chat's field. ⌘D does the same from the keyboard, on and off, also for a Dictation that macOS's own shortcut started. A click again, sending, a new chat or hiding the window stops it. If Dictation is off in macOS, cl_quick says once where to turn it on."
+    a: "It starts macOS Dictation into the chat's field. ⌘D does the same from the keyboard, on and off, also for a Dictation that macOS's own shortcut started. A click again, sending, a new chat or hiding the window stops it. The button says \"Starting…\" until Dictation listens. If Dictation is off in macOS, cl_quick says once where to turn it on."
 sources:
   - title: "Claude Help Center: Use quick entry with Claude Desktop on Mac"
     url: "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac"
@@ -59,10 +59,14 @@ sources:
     checked: 2026-11-16
     supports: "Dictation on in Keyboard settings; correct language and region; correct shortcut; an external microphone connected and selected, with enough input volume; the microphone not obstructed; speaking at a normal volume; background noise or a headset; an internet connection may be needed, and Keyboard settings say whether one is."
   - title: "cl_quick README"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-22
-    supports: "The chat (the mic button left of Send starts macOS Dictation into the field; cl_quick stays in the background and the panel takes the keyboard as it does for the shortcut, so Dictation types into the field and not the app behind; a click again, sending, a new chat or hiding stops it; with Dictation off in macOS it says once where to turn it on; ⌘D does the same as a click, on and off, also for a Dictation macOS's own shortcut started, and is in the keys button's list; Return while dictating stops it and shows the text, Return again sends it; the field grows with what you dictate; Read aloud: the speaker button at the end of a finished answer's footer reads the answer with the Mac's own voice, on the device, and nothing is kept); Settings ▸ General ▸ App ▸ Dictation (Shows text first by default, or Sends at once); Settings ▸ General ▸ App ▸ Shortcut (⌃⇧Space by default on a new install); Intro (the floating chat, your own Claude Code, quick chats are incognito, the exact sentence); Install (Apple silicon, macOS 13 or later, Claude Code signed in). Source copy: sources/README-v26.11.1.md, the README at the v26.11.1 tag."
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
+    supports: "The chat (the mic button left of Send starts macOS Dictation into the field; cl_quick stays in the background and the panel takes the keyboard as it does for the shortcut, so Dictation types into the field and not the app behind; a click again, sending, a new chat or hiding stops it; with Dictation off in macOS it says once where to turn it on; ⌘D does the same as a click, on and off, also for a Dictation macOS's own shortcut started, and is in the keys button's list; Return while dictating stops it and shows the text, Return again sends it; the field grows with what you dictate; Read aloud: the speaker button at the end of a finished answer's footer reads the answer with the Mac's own voice, on the device, and nothing is kept); Settings ▸ General ▸ App ▸ Dictation (Shows text first by default, or Sends at once); Settings ▸ General ▸ App ▸ Shortcut (⌃⇧Space by default on a new install); Intro (the floating chat, your own Claude Code, quick chats are incognito, the exact sentence); Install (Apple silicon, macOS 13 or later, Claude Code signed in). Source copy: sources/README-v26.11.2.md, the README at the v26.11.2 tag."
     quote: "With Dictation off in macOS it says once where to turn it on."
+  - title: "cl_quick CHANGELOG"
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/CHANGELOG.md"
+    checked: 2026-12-01
+    supports: "The 26.11.2 entry: the mic button follows macOS's Dictation: Starting… until it really listens, on when Dictation was started by the Dictation key or shortcut too, and a quiet line if it never starts."
 related:
   - /use-cases/claude-code-floating-window/
   - /blog/claude-quick-entry/
@@ -116,6 +120,8 @@ cl_quick is a macOS menu bar app that opens a floating chat over any app on a sh
 ![cl_quick bar while the mic button is dictating](/img/qc-dictating.webp "cl_quick's chat bar, drawn from sample data, with the mic button left of Send lit while Dictation runs.")
 
 The mic button sits at the end of the controls row, left of Send, and starts macOS Dictation into the field. cl_quick stays in the background, and its panel takes the keyboard the way it does for the shortcut. So the words go into the chat's field, not into the app behind. A second click on the mic, sending, a new chat or hiding the window stops it. **⌘D** does what a click does, on and off, from the keyboard, and it works on a Dictation that macOS's own shortcut started, too. If Dictation is off in macOS, cl_quick says once where to turn it on.
+
+The button follows macOS's Dictation. It says "Starting…" until Dictation is really listening, it is on when the Dictation key or shortcut started it rather than a click on the mic, and a quiet line tells you if Dictation never starts.
 
 What lands in the field is text you can edit before you send it. Return while dictating stops Dictation and shows the text, and Return again sends it. **Settings ▸ General ▸ App ▸ Dictation** can make the first Return send at once instead: **Shows text first** is the default, **Sends at once** the other choice. The field grows with what you dictate. The text is then your message to Claude Code. cl_quick's quick chats are incognito: nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account. How Dictation handles the audio is Apple's side, and Keyboard settings say where it's processed. For the other direction, the speaker button at the end of a finished answer reads it aloud in the Mac's own voice, on the device.
 
