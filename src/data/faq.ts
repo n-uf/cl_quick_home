@@ -55,7 +55,7 @@ export const groups: Group[] = [
     { q: "What does the header of the chat window show?",
       a: ["Only the usage meters, <b>5h</b> and <b>wk</b>, each with its bar, its share and, when there's room, when it resets. An account with a week and never a 5-hour number shows the week alone. At the right is a darker capsule with <b>+</b> (new chat) and <b>✕</b> (hide). No profile name or address is in the header."] },
     { id: "menu", q: "What does the menu bar menu show?",
-      a: ["A block for each profile: the account in use and its <b>5-hour</b> and <b>Week</b> bars. Old numbers stay grey, as \"Last known 3 h ago\". From 95% of the week, where Claude Code offers resets, <b>Use a week reset…</b> opens its <code>/limit-reset weekly</code> in Terminal. The menu bar icon fills with the fuller limit of the default profile's account in use."] },
+      a: ["A block for each profile: the account in use with <b>5-hour</b> and <b>Week</b> bars. Old numbers stay grey, as \"Last known 3 h ago\". From 95% of the week, where Claude Code offers resets, <b>Use a week reset…</b> opens its <code>/limit-reset weekly</code> in Terminal. The menu bar icon fills with the fuller limit of the default profile's account in use."] },
     { q: "What happens when a limit is full?",
       a: ["The chat's notice names the window that is full (\"Main's 5-hour limit is full, resets 23:20.\") and offers the profile with the most room: <b>Ask on Work</b> sends your question there. If the profile has a standby account, it also offers the one seen most recently, with no numbers, as a <b>Switch to</b> button with the address blurred."] },
     { q: "What if Claude Code isn't signed in, or stops mid-answer?",
