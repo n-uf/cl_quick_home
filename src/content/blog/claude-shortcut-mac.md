@@ -164,7 +164,7 @@ The right Claude desktop shortcut on a Mac depends on what you ask and where.
 
 - To capture a screenshot or a window on the spot, or to dictate with Caps Lock, use quick entry and its double-tap of Option.
 - In the Code tab of Claude Desktop, Cmd+/ and the table above speed up session handling.
-- For a Claude Code question over whatever app you're in, with nothing saved on the Mac, there's cl_quick on ⌃⇧Space, or **Ask cl_quick** in the Services menu for text you've selected.
+- For a Claude Code question over whatever app you're in, with nothing saved on the Mac, there's cl_quick on ⌃⇧Space, or **Ask cl_quick** in the Services menu for text you've selected; its camera key attaches a screenshot of an area or a window.
 - To open a new chat from a script or another tool, use the `claude://claude.ai/new` link.
 
 Quick entry and cl_quick can run side by side. They're separate apps with separate shortcuts, so the one rule is to give them different keys. Each app's Settings shows its own.
