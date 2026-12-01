@@ -47,9 +47,13 @@ sources:
     checked: 2026-11-30
     supports: "Turn Dictation on in System Settings > Keyboard > Dictation; start with the Microphone key, the Dictation keyboard shortcut or Edit > Start Dictation; press and release the Microphone key to start, press and hold it to activate Siri; stop with Escape, the Microphone key or the shortcut; stops automatically after 30 seconds without speech; on Apple silicon you can keep using the keyboard while you speak; the Shortcut pop-up menu and Customize for a key of your own; languages under Dictation, Edit next to Languages; Keyboard settings show whether general text Dictation is processed on the device."
   - title: "cl_quick README"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
-    supports: "The mic button left of Send starts macOS Dictation into the field (cl_quick stays in the background and the panel takes the keyboard, so Dictation types into the field, not the app behind); ⌘D does the same as a click, on and off, also for a Dictation macOS's own shortcut started; a click again, sending, a new chat or hiding stops it; with Dictation off in macOS it says once where to turn it on; Return while dictating stops it and shows the text, Return again sends it; Settings ▸ General ▸ App ▸ Dictation can make the first Return send at once; quick chats are incognito and messages go to Anthropic under the profile's account. Source copy: sources/README-v26.11.1.md, the README at the v26.11.1 tag."
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
+    supports: "The mic button left of Send starts macOS Dictation into the field (cl_quick stays in the background and the panel takes the keyboard, so Dictation types into the field, not the app behind); ⌘D does the same as a click, on and off, also for a Dictation macOS's own shortcut started; a click again, sending, a new chat or hiding stops it; with Dictation off in macOS it says once where to turn it on; Return while dictating stops it and shows the text, Return again sends it; Settings ▸ General ▸ App ▸ Dictation can make the first Return send at once; quick chats are incognito and messages go to Anthropic under the profile's account. Source copy: sources/README-v26.11.2.md, the README at the v26.11.2 tag."
+  - title: "cl_quick CHANGELOG"
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/CHANGELOG.md"
+    checked: 2026-12-01
+    supports: "The 26.11.2 entry: the mic button follows macOS's Dictation: Starting… until it really listens, on when Dictation was started by the Dictation key or shortcut too, and a quiet line if it never starts."
 related:
   - /use-cases/claude-voice-input-mac/
   - /blog/claude-voice-mode-mac/
@@ -112,7 +116,7 @@ cl_quick is a free macOS menu bar app by n-uf, independent and not affiliated wi
 
 ![cl_quick chat bar with the mic on while dictating](/img/qc-dictating.webp "cl_quick's chat bar, drawn from sample data: a question in the field, Haiku and thinking Off below it, and the mic button lit left of Send.")
 
-It isn't hold-to-talk. A second click, sending, a new chat or hiding the window stops it. cl_quick stays in the background and its panel takes the keyboard, so the words land in the field, not in the app behind. If Dictation is off in macOS, cl_quick says once where to turn it on. Return while dictating stops it and shows the text, and Return again sends it; **Settings ▸ General ▸ App ▸ Dictation** can make the first Return send at once. The text you send is a message to Claude Code: quick chats are incognito, so nothing is saved on this Mac, and your messages still go to Anthropic under the profile's account. The [Claude desktop shortcut Mac](/blog/claude-shortcut-mac/) page has the key that opens the chat.
+It isn't hold-to-talk. The mic follows macOS Dictation: it says "Starting…" until Dictation really listens, it's on when the Dictation key or shortcut started Dictation too, and a quiet line says so if it never starts. A second click, sending, a new chat or hiding the window stops it. cl_quick stays in the background and its panel takes the keyboard, so the words land in the field, not in the app behind. If Dictation is off in macOS, cl_quick says once where to turn it on. Return while dictating stops it and shows the text, and Return again sends it; **Settings ▸ General ▸ App ▸ Dictation** can make the first Return send at once. The text you send is a message to Claude Code: quick chats are incognito, so nothing is saved on this Mac, and your messages still go to Anthropic under the profile's account. The [Claude desktop shortcut Mac](/blog/claude-shortcut-mac/) page has the key that opens the chat.
 
 ## Which one when
 
