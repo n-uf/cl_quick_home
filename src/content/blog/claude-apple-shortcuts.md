@@ -144,25 +144,25 @@ Chatting with Claude in Spotlight itself isn't something Apple's Mac pages descr
 
 ## cl_quick from Shortcuts, and from Services
 
-cl_quick is a free Mac menu bar app that opens a Claude chat bar over whatever app you're in, answered by your own Claude Code. It needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in. It's independent and isn't affiliated with Anthropic or Apple.
+cl_quick is a free menu bar app that puts a small Claude chat bar over any app on your Mac, with your own Claude Code doing the answering. It runs on Apple silicon with macOS 13 or later, and needs Claude Code signed in. It's independent, with no affiliation to Anthropic or Apple.
 
-Open URLs takes other apps' URL schemes, so a shortcut can open cl_quick too. cl_quick's README says other apps can open a quick chat with `cl-quick://chat?folder=` and the percent-encoded Claude Code folder:
-
-```
-cl-quick://chat?folder=%2FUsers%2Fyou%2F.claude
-```
-
-The bar opens on the profile that uses that folder, when no chat is under way. `chat` never sends a message or fills the field.
-
-For text, there's `cl-quick://ask?text=` with the text percent-encoded, and `&folder=…` if you like, as for `chat`. Use the same two actions, with the Open URLs pattern from above:
+Open URLs takes other apps' URL schemes, so the shortcut you built for Claude Desktop works for cl_quick with a different link in the URL action:
 
 ```
 cl-quick://ask?text=Explain%20this%20in%20plain%20words
 ```
 
-The bar opens with the text in the field as a draft, after what is already there, up to 10,000 characters in all. It never sends: you read the draft and press Return. Without `text` the link is `chat`. Spaces in `text` are `%20`, and a `+` stays a plus. An Ask for Input answer can go after `text=` as it does for Claude Desktop's `q`, with the same catch: try a question with spaces and an ampersand and check that the draft arrives whole.
+Run it and cl_quick's bar opens with that sentence in the field as a draft, after anything already there; the link never takes the field past 10,000 characters in all. cl_quick never sends it for you. Return does, once you've read it. The README asks for the text percent-encoded, spaces as `%20`, and says a `+` stays a plus. With Ask for Input in front, the answer can go after `text=` the way it goes after `q`, and the same caveat holds: try a question with spaces and an ampersand and see whether the draft arrives whole.
 
-For text you've selected in any app there's also the Services menu: right-click ▸ Services ▸ **Ask cl_quick**. The bar opens with your selection quoted, ready to edit and not sent, and a selection over 20,000 characters is cut. You can give it a key in System Settings ▸ Keyboard ▸ Keyboard Shortcuts ▸ Services. Chats count against the profile's Claude plan limits. [Quick chats are incognito](/use-cases/claude-code-incognito/): nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account. The [install page](/install/) has the download, the [FAQ](/faq/) has the short answers, and the [Claude Quick Entry](/blog/claude-quick-entry/) page covers Anthropic's own quick entry.
+To land on a particular profile, add `&folder=` and the percent-encoded Claude Code folder. On its own, the folder goes in cl_quick's `chat` link, which opens the bar and nothing more:
+
+```
+cl-quick://chat?folder=%2FUsers%2Fyou%2F.claude
+```
+
+With no chat under way, the bar opens on the profile that uses that folder. `chat` never sends a message or fills the field.
+
+The Services menu covers text you've already selected: right-click ▸ Services ▸ **Ask cl_quick**. The bar opens with your selection quoted, ready to edit and not sent, and a selection over 20,000 characters is cut. You can give it a key in System Settings ▸ Keyboard ▸ Keyboard Shortcuts ▸ Services. Chats count against the profile's Claude plan limits. [Quick chats are incognito](/use-cases/claude-code-incognito/): nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account. The [install page](/install/) has the download, the [FAQ](/faq/) has the short answers, and the [Claude Quick Entry](/blog/claude-quick-entry/) page covers Anthropic's own quick entry.
 
 ## Keys that collide
 
