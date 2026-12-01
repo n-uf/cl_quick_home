@@ -57,11 +57,15 @@ sources:
     url: "https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac"
     checked: 2026-11-30
     supports: "Dictation enters text anywhere you can type; turn it on in System Settings > Keyboard > Dictation; start it with the Microphone key, the Dictation keyboard shortcut or Edit > Start Dictation."
-  - title: "cl_quick README (v26.11.1)"
-    url: "https://github.com/n-uf/cl_quick/blob/v26.11.1/README.md"
-    checked: 2026-11-30
+  - title: "cl_quick README (v26.11.2)"
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
+    checked: 2026-12-01
     supports: "The chat: the mic button left of Send starts macOS Dictation into the field; ⌘D does the same as a click, on and off. Read aloud: the speaker button reads a finished answer with the Mac's own voice, on the device; Claude's own voice isn't available to an app that runs claude -p. Intro: your own Claude Code answers on the profile's account and counts against its limits; the incognito sentences. Install: Apple silicon, macOS 13 or later, Claude Code signed in."
     quote: "Claude's own voice is not available to an app that runs `claude -p`"
+  - title: "cl_quick CHANGELOG"
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/CHANGELOG.md"
+    checked: 2026-12-01
+    supports: "The 26.11.2 entry: the mic button follows macOS's Dictation: Starting… until it really listens, on when Dictation was started by the Dictation key or shortcut too, and a quiet line if it never starts."
 related:
   - /use-cases/claude-voice-input-mac/
   - /blog/claude-read-aloud/
@@ -118,7 +122,7 @@ Quick Entry's Caps Lock is dictation as well. It's off by default, and needs mac
 
 cl_quick is a free macOS menu bar app that opens a floating chat over any app. Your own Claude Code answers, on the profile's account, so each chat counts against that account's limits. It's independent, not affiliated with Anthropic, and it has no spoken conversation. It has a mic and a speaker.
 
-The mic button, left of Send, starts macOS Dictation into the chat's field, and **⌘D** turns it on and off like a click. Apple's page has you turn Dictation on in System Settings > Keyboard > Dictation. What you dictate becomes a message like any other: quick chats are incognito, so nothing is saved on this Mac, and your messages still go to Anthropic under the profile's account. The [voice input page](/use-cases/claude-voice-input-mac/) covers the mic in full.
+The mic button, left of Send, starts macOS Dictation into the chat's field, and **⌘D** turns it on and off like a click. The mic follows macOS Dictation: it says "Starting…" until Dictation really listens, it's on when the Dictation key or shortcut started Dictation too, and a quiet line says so if it never starts. Apple's page has you turn Dictation on in System Settings > Keyboard > Dictation. What you dictate becomes a message like any other: quick chats are incognito, so nothing is saved on this Mac, and your messages still go to Anthropic under the profile's account. The [voice input page](/use-cases/claude-voice-input-mac/) covers the mic in full.
 
 The speaker is Read aloud, on a finished answer. It reads the answer with the Mac's own voice, on the device; the README says Claude's own voice isn't available to an app that runs `claude -p`. The [Claude read aloud](/blog/claude-read-aloud/) page has the details.
 
