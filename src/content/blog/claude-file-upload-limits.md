@@ -133,7 +133,7 @@ A quick chat takes a PDF or a text file, dropped from Finder or copied and paste
 
 Each file shows as a chip with its name and its page count or size, and a ✕ that takes it off again.
 
-![cl_quick bar with a PDF chip, a picture and a CSV chip](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: a 12-page PDF chip, a picture and a CSV chip, each with a ✕, over the question \"Compare the picture with the invoice.\"")
+![cl_quick bar with a PDF, a picture and a CSV as cards](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: a 12-page PDF, a picture and a CSV file as large cards over the question \"Compare the picture with the invoice.\"")
 
 A file cl_quick can't read is refused with a muted line over the field, such as "cl_quick can't read .docx files yet." Word, Excel, zip, binaries, text that isn't UTF-8 and password-protected PDFs all get one. A file over a limit says by how much: "too long: 140 pages, up to 100".
 

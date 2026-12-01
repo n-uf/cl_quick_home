@@ -152,7 +152,7 @@ cl_quick opens a floating chat over any Mac app on a shortcut, and your own Clau
 - A message takes up to 5 attachments, and a sixth is left out with a line saying so. PDFs and text files count toward the same 5.
 - A picture alone is a message, so you can send it with no text.
 
-![cl_quick chat bar with a picture between two file chips](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: a picture thumbnail between Sample invoice 42.pdf (12 pages) and sample.csv (12 B), each with a ✕, and the question \"Compare the picture with the invoice.\"")
+![cl_quick chat bar with a picture between two file cards](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: a picture card between Sample invoice 42.pdf (12 pages) and sample.csv (12 B), and the question \"Compare the picture with the invoice.\"")
 
 A picture is scaled down in memory to 1568 pixels on its long side and sent with the text. No file is made for it, and a file you drop is read, never copied. A picture file over 256 MB is refused unread.
 

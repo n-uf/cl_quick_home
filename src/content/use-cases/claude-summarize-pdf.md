@@ -107,7 +107,7 @@ Sometimes one passage is enough. If your PDF viewer offers selected text to the 
 
 Pictures count as attachments too. A screenshot of a bank statement line or a photo of a delivery note can go in the same message as the PDF, up to 5 attachments in all.
 
-![cl_quick bar with a PDF, a picture and a CSV file attached](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: a 12-page PDF, a picture and a CSV file, each with its ✕, and the question “Compare the picture with the invoice.”")
+![cl_quick bar with a PDF, a picture and a CSV file attached](/img/qc-files-bar.webp "cl_quick's chat bar, drawn from sample data: a 12-page PDF, a picture and a CSV file as large cards, and the question “Compare the picture with the invoice.”")
 
 ## The limits in cl_quick
 
