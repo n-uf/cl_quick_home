@@ -4,7 +4,7 @@ description: "Claude Quick Entry opens over any Mac app with a double-tap of Opt
 h1: "Claude Quick Entry on Mac: open it, change the shortcut or turn it off"
 mainKeyword: "claude quick entry"
 kind: how-to
-draft: true
+draft: false
 published: 2026-12-02
 updated: 2026-12-02
 author: n-uf
