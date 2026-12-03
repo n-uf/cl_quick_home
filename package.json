@@ -10,10 +10,14 @@
     "preview": "astro preview --port 5191",
     "test": "node --test scripts/*.test.mjs"
   },
+  "workspaces": [
+    "packages/*"
+  ],
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.7",
     "@astrojs/sitemap": "^3.7.4",
     "@vercel/analytics": "2.0.1",
-    "astro": "^7.4.2"
+    "astro": "^7.4.2",
+    "site_kit": "*"
   }
 }
