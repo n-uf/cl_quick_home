@@ -6,7 +6,7 @@ mainKeyword: "claude quick entry"
 kind: how-to
 draft: false
 published: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 author: n-uf
 takeaways:
   - "Claude Quick Entry is part of Claude Desktop on Mac. By default a double-tap of Option opens a text box over any app; Option + Space or a custom shortcut works too."
@@ -28,25 +28,33 @@ faq:
 sources:
   - title: "Claude Help Center: Use quick entry with Claude Desktop on Mac"
     url: "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac"
-    checked: 2026-11-16
-    supports: "Quick entry as a redesigned experience for Claude Desktop on Mac and its three capabilities (Instant access, Visual context, Voice input); all plans (Free, Pro, Max, Ultra, Team, Enterprise) using Claude Desktop on macOS; macOS 12 or later, 14 or later for voice dictation; Claude Desktop installed and running, possibly in the background; the setup prompts (Turn on shortcut, Continue); voice shortcut off by default because it takes over Caps Lock; Settings > Desktop app, or Settings > System under This computer in the older layout; Double-tap Option (default), Option + Space, Custom keyboard shortcut; Voice shortcut: Caps Lock, a custom shortcut, or Disable the shortcut entirely; the text box starts a new chat; New chat shows the five most recent conversations; the steps for a screenshot ('Drag to take a screenshot'), an application window and voice dictation; Screen recording, Accessibility and Speech recognition permissions in System Settings > Privacy & Security; transcribed text is sent to Claude as part of the message; not on Windows; turn off either shortcut or both; Option + Space or a custom shortcut on a conflict; the common use cases. Marked 'Updated over 2 weeks ago' when re-read on 2026-11-16; the whole page was read."
+    checked: 2026-12-03
+    supports: "Quick entry as a redesigned experience for Claude Desktop on Mac that lets you start chats and more 'without navigating away from your current task', and its three capabilities (Instant access, Visual context, Voice input); all plans (Free, Pro, Max, Ultra, Team, Enterprise) using Claude Desktop on macOS; macOS 12 or later, 14 or later for voice dictation; Claude Desktop installed and running, possibly in the background; the setup prompts (Turn on shortcut, Continue); voice shortcut off by default because it takes over Caps Lock; Settings > Desktop app, or Settings > System under This computer in the older layout; Double-tap Option (default), Option + Space, Custom keyboard shortcut; Voice shortcut: Caps Lock, a custom shortcut, or Disable the shortcut entirely; the text box starts a new chat; New chat shows the five most recent conversations; the steps for a screenshot ('Drag to take a screenshot'), an application window and voice dictation; Screen recording, Accessibility and Speech recognition permissions in System Settings > Privacy & Security; transcribed text is sent to Claude as part of the message; not on Windows; turn off either shortcut or both; Option + Space or a custom shortcut on a conflict; the common use cases; you don't need to have the Claude window visible. The page doesn't say where the new chat appears once you send, and doesn't describe follow-up messages from the box. Dated November 2, 2026 (dateModified 2026-11-02T17:43:26Z, hover title 'Updated over a month ago') when re-read on 2026-12-03, so unchanged since the 2026-11-16 read; the whole page was read and has no troubleshooting section."
     quote: "Double-tap the Option key to open Claude from any app."
   - title: "Claude Help Center: Install Claude Desktop"
     url: "https://support.claude.com/en/articles/10065433-install-claude-desktop"
-    checked: 2026-11-16
-    supports: "Claude Desktop needs macOS 13 (Ventura) or higher; available on macOS, Windows and Linux (beta); under the Linux limitations, Quick Entry, the global hotkey, works on X11 and relies on the desktop's GlobalShortcuts portal on native Wayland."
+    checked: 2026-12-03
+    supports: "Claude Desktop needs macOS 13 (Ventura) or higher; available on macOS, Windows and Linux (beta); under the Linux limitations, Quick Entry, the global hotkey, works on X11 and relies on the desktop's GlobalShortcuts portal on native Wayland. Re-read on 2026-12-03 (dateModified 2026-11-17); these lines unchanged."
     quote: "macOS: macOS 13 (Ventura) or higher"
   - title: "Apple Support: Spotlight keyboard shortcuts on Mac"
     url: "https://support.apple.com/guide/mac-help/spotlight-keyboard-shortcuts-mh26783/mac"
-    checked: 2026-11-11
+    checked: 2026-12-03
     supports: "Command-Space bar opens or closes the Spotlight window; Option-Command-Space bar opens a Finder window with the search field selected."
   - title: "Apple Support: Create keyboard shortcuts for apps on Mac"
     url: "https://support.apple.com/guide/mac-help/create-keyboard-shortcuts-for-apps-mchlp2271/mac"
-    checked: 2026-11-11
+    checked: 2026-12-03
     supports: "macOS keeps keyboard shortcuts in System Settings > Keyboard > Keyboard Shortcuts."
+  - title: "anthropics/claude-code issue #10535: Quick entry should not auto-open main Claude Desktop window"
+    url: "https://github.com/anthropics/claude-code/issues/10535"
+    checked: 2026-12-03
+    supports: "A feature request, opened 2025-10-29, that quick entry not open the main Claude Desktop window automatically; closed 2026-01-12 with state reason 'not planned' (read with gh issue view)."
+  - title: "anthropics/claude-code issue #49597: Quick Entry should support follow-up messages in the popup without opening the main window"
+    url: "https://github.com/anthropics/claude-code/issues/49597"
+    checked: 2026-12-03
+    supports: "A feature request, opened 2026-04-16, for follow-up messages in the Quick Entry popup without opening the main window; closed 2026-04-20 with state reason 'not planned' (read with gh issue view)."
   - title: "cl_quick README"
     url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
-    checked: 2026-12-01
+    checked: 2026-12-03
     supports: "Intro (a floating chat on a shortcut: the bar, then the chat window floating on every Space until Esc hides it; never brings another app forward; your own Claude Code on the profile's account in use; counts against that account's limits; quick chats are incognito, the exact sentence); Settings ▸ General ▸ App ▸ Shortcut (⌃⇧Space by default on a new install, with ⇧⌘Space and ⌥Space as the other presets, Other…, Off; a shortcut saved by an earlier version is kept; no Accessibility permission to give; other apps' shortcuts can't be read and macOS lets two apps register the same key); The chat (the mic button starts macOS Dictation into the field, ⌘D turns it on and off; Images: ⌘V or dropping image files on the bar or the chat window, large cards over the field, up to 5 to a message, scaled down in memory, no file made; the camera key in the bar takes a screenshot: the chat steps aside, macOS's own picker comes up (an area, or a window with Space; Esc cancels and attaches nothing) and the picture attaches like a paste; macOS may ask for Screen Recording the first time; Files: PDFs up to 15 MB and 100 pages and text files up to 400 KB, 5 attachments a message with pictures, kept in memory; Links and search: on by default, Claude Code's two web tools; the profile key and its menu with each profile's week, its account in use and its standby accounts); What it keeps, and what it sends (Claude Code's two web tools when Links and search is on and no tools when it is off, no MCP servers, no file tools); Install (Apple silicon, macOS 13 or later, Claude Code signed in). Source copy: sources/README-v26.11.2.md, the README at the v26.11.2 tag."
     quote: "It never brings another app forward."
   - title: "cl_quick CHANGELOG"
@@ -61,7 +69,7 @@ related:
 
 Claude Quick Entry is a small box that opens over any Mac app, so you can ask Claude something without switching to its window. By default you open it with a double-tap of the Option key; Option + Space or a shortcut of your own also works. It belongs to Claude Desktop and is on every plan. The app has to be running, though not in front. This page covers setup, use, the shortcut and its clashes, and when a floating Claude Code chat suits you better.
 
-Everything about Quick Entry here comes from [Anthropic's help page](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac) and its install page, both read on 16 November 2026. The help page writes it "quick entry" and gives no exact date.
+Everything about Quick Entry here comes from [Anthropic's help page](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac) and its install page, both read again on 3 December 2026. The help page writes it "quick entry" and is dated 2 November 2026.
 
 ## What is Claude Quick Entry?
 
@@ -107,6 +115,14 @@ Anthropic's page lists three ways to use it.
 
 Screenshots and windows need the Screen recording permission. Anthropic's examples include sending an error message or an app window for debugging, and capturing a page while you browse to ask about it.
 
+## Does Quick Entry open the main Claude window?
+
+Anthropic's help page doesn't say. It describes quick entry as a way to start chats "without navigating away from your current task", and the double-tap as opening a text box where you type a message and start a new chat. Its FAQ adds that Claude Desktop has to be running, but you don't need its window visible. What the page doesn't say, as of 3 December 2026, is where the new chat appears once you send, or whether you can send a follow-up from the box.
+
+Two feature requests on GitHub, in the anthropics/claude-code repository, deal with it. [#10535](https://github.com/anthropics/claude-code/issues/10535) asked that quick entry not open the main Claude Desktop window automatically. [#49597](https://github.com/anthropics/claude-code/issues/49597) asked for follow-up messages in the popup without opening the main window. Both are closed, with GitHub's state reason "not planned".
+
+If your questions are for Claude Code and you'd like the whole conversation to stay over the app you're in, cl_quick works that way. It's a free Mac app: a shortcut opens a bar over any app, and the first message turns it into a chat window that stays floating, on every Space, until Esc hides it. It never brings another app forward. Your own Claude Code answers, so chats count against that account's limits. The [Claude Code floating window](/use-cases/claude-code-floating-window/) page shows it.
+
 ## Voice with Caps Lock
 
 The voice shortcut is off by default because it takes over your Caps Lock key. To use it, tick **Turn on shortcut** in the voice dictation prompt and click **Continue**. Then:
@@ -140,7 +156,7 @@ For a longer list of keys, including the Code tab's, see the [Claude desktop sho
 
 ## If Quick Entry doesn't open
 
-Anthropic's Quick Entry page, as of November 2026, has no troubleshooting section. Its requirements and FAQ still give five things to check:
+Anthropic's Quick Entry page, as of December 2026, has no troubleshooting section. Its requirements and FAQ still give five things to check:
 
 1. **Is Claude Desktop running?** It has to be, even with no window showing.
 2. **Is the shortcut on?** Check Settings > Desktop app.
@@ -160,7 +176,7 @@ Quick Entry is a chat with Claude in Claude Desktop. If most of your questions a
 | What it starts | A new chat with Claude | A chat window answered by your own Claude Code |
 | Plans | Every Claude plan | Whatever account the profile's Claude Code is signed in to |
 | What it needs | Claude Desktop running; Accessibility, Screen recording and Speech recognition permissions as needed | Apple silicon, macOS 13 or later, Claude Code signed in; no Accessibility permission for the shortcut; macOS may ask for Screen Recording the first time you use the camera key |
-| Saved | Anthropic's Quick Entry page, as of November 2026, doesn't say | Nothing saved on this Mac (cl_quick's own incognito); messages still go to Anthropic |
+| Saved | Anthropic's Quick Entry page, as of December 2026, doesn't say | Nothing saved on this Mac (cl_quick's own incognito); messages still go to Anthropic |
 
 **Quick Entry fits better** when you want to dictate with Caps Lock, or keep the chat in Claude Desktop, or when you don't use Claude Code at all. If you already run Claude Desktop, it needs no extra app.
 
