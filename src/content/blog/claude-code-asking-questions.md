@@ -12,7 +12,7 @@ takeaways:
   - "When Claude Code shows you a multiple-choice question, it is calling its built-in AskUserQuestion tool. You answer by picking an option, or by typing your own text in the Other row or the notes field."
   - "For more questions, use plan mode or ask Claude to interview you. For fewer, Anthropic's pages describe auto mode and the Proactive output style. No permission mode answers a question for you."
   - "By default a question stays open until you answer it. The askUserQuestionTimeout setting, 60s, 5m or 10m, makes an unanswered one close and lets Claude go on without you."
-  - "Subagents can't ask questions, and a claude -p run offers the tool only when something can receive the question."
+  - "Subagents can't ask questions (a fork of the conversation is the one exception), and a claude -p run offers the tool only when something can receive the question."
   - "In agent view you can answer a question from the peek panel. Remote Control keeps forwarded questions open until you answer."
 faq:
   - q: "Why does Claude Code keep asking me questions?"
