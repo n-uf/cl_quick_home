@@ -43,7 +43,7 @@ const jsonLd = [
         <li aria-current="page">{d.h1}</li>
       </ol>
     </nav>
-    <p class="byline"><span class="kind">{kindLabel[d.kind]}</span> <span class="divider" aria-hidden="true"></span> Updated <time datetime={d.updated.toISOString().slice(0, 10)}>{dateText(d.updated)}</time> · by <ExtLink href="https://n-uf.com">n-uf</ExtLink>{scheduled && <><span class="divider" aria-hidden="true"></span><ScheduledBadge date={d.published} text={dateText(d.published)} /></>}</p>
+    <p class="byline"><span class="kind">{kindLabel[d.kind]}</span> <span class="divider" aria-hidden="true"></span> Updated <time datetime={d.updated.toISOString().slice(0, 10)}>{dateText(d.updated)}</time> · by <ExtLink arrow href="https://n-uf.com">n-uf</ExtLink>{scheduled && <><span class="divider" aria-hidden="true"></span><ScheduledBadge date={d.published} text={dateText(d.published)} /></>}</p>
 
     <div class="card takeaways">
       <h2 class="cap">Key takeaways</h2>
@@ -78,7 +78,7 @@ const jsonLd = [
           <div class="card sources">
             <h2 class="cap">Sources</h2>
             <ul>
-              {d.sources.map((s) => <li><ExtLink href={s.url}>{s.title}</ExtLink> <span class="chk">checked {dateText(s.checked)}</span></li>)}
+              {d.sources.map((s) => <li><ExtLink arrow href={s.url}>{s.title}</ExtLink> <span class="chk">checked {dateText(s.checked)}</span></li>)}
             </ul>
           </div>
         )}
@@ -87,7 +87,7 @@ const jsonLd = [
           <h2 class="cap">Install</h2>
           <!-- the Install page has the download and the steps -->
           <p class="t">cl_quick is a free app: download cl_quick.dmg from GitHub Releases, open it and drag cl_quick to Applications. It needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in. <a href="/install/">Download and install</a></p>
-          <p class="t">cl_quick is made by <ExtLink href="https://n-uf.com">n-uf</ExtLink> and is not affiliated with Anthropic.</p>
+          <p class="t">cl_quick is made by <ExtLink arrow href="https://n-uf.com">n-uf</ExtLink> and is not affiliated with Anthropic.</p>
         </div>
       </div>
     </div>
