@@ -1,7 +1,8 @@
-// Tests for src/data/live-blocks.mjs ({{live:/path/}}…{{/live}}) with a fake "is this path built" lookup (run: npm test).
+// Tests for content/live-blocks.mjs ({{live:/path/}}…{{/live}}) with a fake "is this path built" lookup (run: npm test).
+// They need no site, so the same file passes in every site that has the kit.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { applyLiveBlocks } from "../src/data/live-blocks.mjs";
+import { applyLiveBlocks } from "../content/live-blocks.mjs";
 
 const PAGES = {
   "/blog/live-page/": "built",
