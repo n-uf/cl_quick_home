@@ -16,7 +16,7 @@ const jsonLd = [
 ];
 ---
 <Desktop title={page.title} description={page.description} page="install" headline="Install cl_quick on a Mac" jsonLd={jsonLd} ogImage="/og/install.png">
-  <p class="readout"><span class="led lit" aria-hidden="true"></span><b>Download cl_quick for Mac.</b> The app is free, and the current release is <ExtLink href={currentReleaseUrl}>26.11.2</ExtLink>.</p>
+  <p class="readout"><span class="led lit" aria-hidden="true"></span><b>Download cl_quick for Mac.</b> The app is free, and the current release is <ExtLink arrow href={currentReleaseUrl}>26.11.2</ExtLink>.</p>
 
   <div class="cols">
     <div class="col-stack">
@@ -24,7 +24,7 @@ const jsonLd = [
         <h2 class="cap">Download and install</h2>
         <ol class="steps">
           <li><b>Check what it needs.</b><span>An Apple silicon Mac, macOS 13 or later and Claude Code, signed in. <a href="#requirements">Details below</a>.</span></li>
-          <li><b>Download <code>cl_quick.dmg</code>.</b><span><a class="key" href={release.downloadUrl} target="_blank" rel="noopener">Download cl_quick.dmg<span class="sr-only"> (opens in a new tab)</span></a> It is the disk image from the latest GitHub release. You can use <ExtLink href={zipUrl}><code>cl_quick.zip</code></ExtLink> instead: the same app.</span></li>
+          <li><b>Download <code>cl_quick.dmg</code>.</b><span><a class="key" href={release.downloadUrl} target="_blank" rel="noopener">Download cl_quick.dmg<span class="sr-only"> (opens in a new tab)</span></a> It is the disk image from the latest GitHub release. You can use <ExtLink arrow href={zipUrl}><code>cl_quick.zip</code></ExtLink> instead: the same app.</span></li>
           <li><b>Open the disk image and drag cl_quick to Applications.</b><span>cl_quick is a menu bar app with no Dock icon.</span></li>
           <li><b>The first time, macOS says it can't verify the app.</b><span>cl_quick isn't signed with an Apple Developer ID yet. Open System Settings ▸ Privacy &amp; Security and click <b>Open Anyway</b>, once.</span></li>
         </ol>
@@ -36,7 +36,7 @@ const jsonLd = [
           <li><b>An Apple silicon Mac.</b></li>
           <li><b>macOS 13 or later.</b></li>
           <li>The app is under 5 MB.</li>
-          <li><b>Claude Code, signed in.</b> cl_quick answers with your own Claude Code sign-in, so a profile needs a Claude Code folder that is signed in. Install and sign in to it first, with <ExtLink href="https://code.claude.com/docs/en/setup">Claude Code's setup guide</ExtLink>.</li>
+          <li><b>Claude Code, signed in.</b> cl_quick answers with your own Claude Code sign-in, so a profile needs a Claude Code folder that is signed in. Install and sign in to it first, with <ExtLink arrow href="https://code.claude.com/docs/en/setup">Claude Code's setup guide</ExtLink>.</li>
         </ul>
         <p class="t">The app is free. Chats count against your Claude plan's usage limits, because your own Claude Code answers them.</p>
       </div>
@@ -69,7 +69,7 @@ const jsonLd = [
 
       <div class="card">
         <h2 class="cap">Build it from source</h2>
-        <p class="t">To build it yourself instead, run <code>./build.sh</code> (it needs Xcode's command-line tools), or <code>./build.sh --no-install</code>. The steps are in the <ExtLink href={readmeUrl}>README</ExtLink>.</p>
+        <p class="t">To build it yourself instead, run <code>./build.sh</code> (it needs Xcode's command-line tools), or <code>./build.sh --no-install</code>. The steps are in the <ExtLink arrow href={readmeUrl}>README</ExtLink>.</p>
       </div>
 
       <div class="card">
@@ -80,7 +80,7 @@ const jsonLd = [
 
       <div class="card">
         <h2 class="cap">Already use cl_audit?</h2>
-        <p class="t">cl_quick is the successor of the quick chat in <ExtLink href="https://cl-audit.n-uf.com">cl_audit</ExtLink>. On its first run it copies cl_audit's old quick chat settings (the shortcut, model and thinking), if there are any. While running, the two share only a folder's sign-in lock, so they never sign one folder in at once.</p>
+        <p class="t">cl_quick is the successor of the quick chat in <ExtLink arrow href="https://cl-audit.n-uf.com">cl_audit</ExtLink>. On its first run it copies cl_audit's old quick chat settings (the shortcut, model and thinking), if there are any. While running, the two share only a folder's sign-in lock, so they never sign one folder in at once.</p>
       </div>
 
       <div class="card">
@@ -91,7 +91,7 @@ const jsonLd = [
       <div class="card">
         <h2 class="cap">More answers</h2>
         <p class="t">What cl_quick keeps and sends, what incognito means and how accounts switch are in the <a href="/faq/">FAQ</a>. The <a href="/">home page</a> shows it working, step by step.</p>
-        <p class="t">cl_quick is made by <ExtLink href="https://n-uf.com">n-uf</ExtLink> and is not affiliated with Anthropic.</p>
+        <p class="t">cl_quick is made by <ExtLink arrow href="https://n-uf.com">n-uf</ExtLink> and is not affiliated with Anthropic.</p>
       </div>
     </div>
   </div>

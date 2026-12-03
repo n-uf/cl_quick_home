@@ -1,7 +1,8 @@
 // n-uf's rule for external links (operator, 2026-11-11): a link to another host opens in a new tab, with rel="noopener"
-// (no "noreferrer": the sites we link to may see the visit came from here) and a note for screen readers.
-// External = an http(s) link to another host than this site's (n-uf.com, cl-audit.n-uf.com, Claude Code's docs).
-// Plain JS so that astro.config.mjs and scripts/links.test.mjs can load it.
+// (no "noreferrer": the sites we link to may see the visit came from here) and a note for screen readers. The small ↗
+// after the link text is a choice of each site (ExtLink's `arrow` prop), not part of the rule.
+// External = an http(s) link to another host than the site's own (GitHub, n-uf.com, Anthropic's docs).
+// Plain JS so that a site's ExtLink.astro, astro.config.mjs and scripts can load it.
 
 /** A function that is true for an http(s) link to a host other than the one of `siteUrl`. Relative links, links to the
  *  site itself and mailto: or tel: are not external. */
@@ -19,3 +20,11 @@ export function externalCheck(siteUrl) {
 
 /** Text for screen readers after an external link's own text. */
 export const newTabNote = " (opens in a new tab)";
+
+/** A link's `rel` tokens (a string or a list, as hast and Astro give them) with "noopener" added; the ones it has
+ *  already stay, in their order. */
+export function relWith(rel) {
+  const tokens = (Array.isArray(rel) ? rel : String(rel ?? "").split(/\s+/)).flatMap((t) => String(t).split(/\s+/)).filter(Boolean);
+  if (!tokens.includes("noopener")) tokens.push("noopener");
+  return tokens;
+}
