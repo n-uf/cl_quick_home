@@ -25,7 +25,8 @@ jobs:
 
       - run: npm ci
 
-      - run: node --test scripts/*.test.mjs
+      # The site's tests and site_kit's (the look/content lint included), as `npm test` runs them locally.
+      - run: npm test
 
       # A build catches a live page that links to a draft (check-links runs inside it).
       - run: npm run build
