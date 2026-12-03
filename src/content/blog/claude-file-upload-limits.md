@@ -1,6 +1,6 @@
 ---
 title: "Claude file upload limit: size, files per chat, PDF pages"
-description: "The Claude file upload limit, as Anthropic's help page reads in November 2026: 500 MB per file, 20 files a chat, 30 MB in projects, PDFs to 1,000 pages."
+description: "The Claude file upload limit, as Anthropic's help page reads in December 2026: 500 MB per file, 20 files a chat, 30 MB in projects, PDFs to 1,000 pages."
 h1: "Claude file upload limits: what Anthropic's pages say today"
 mainKeyword: "claude file upload limit"
 kind: what-is
@@ -9,27 +9,27 @@ published: 2026-12-16
 updated: 2026-12-16
 author: n-uf
 takeaways:
-  - "Anthropic's help page for the Claude app, dated 23 July 2026, lists chat uploads at 500 MB per file and up to 20 files per chat, with images up to 8000x8000 pixels and PDFs up to 1,000 pages."
+  - "Anthropic's help page for the Claude app, as it reads in December 2026, lists chat uploads at 500 MB per file and up to 20 files per chat, with images up to 8000x8000 pixels and PDFs up to 1,000 pages."
   - "Project files are capped lower, at 30 MB per file. The page sets no file-count limit for a project, but the total content has to fit Claude's context window."
   - "Claude reads text and visuals in PDFs of 100 pages or fewer, and only text for 101 to 1,000 pages. A PDF over 1,000 pages gets an \"Uploaded file is too large\" error."
   - "cl_quick, an independent free Mac app, takes less: a PDF up to 15 MB and 100 pages, a text file up to 400 KB, and 5 attachments a message."
   - "The Claude app takes more file types and bigger files than cl_quick, including Word and, with code execution and file creation enabled, Excel."
 faq:
   - q: "How many files can I upload to Claude in one chat?"
-    a: "Up to 20 files per chat, by Anthropic's \"Upload files to Claude\" page as it reads in November 2026. Each can be up to 500 MB, and a PDF up to 1,000 pages. Anthropic's Vision docs give their own image count for claude.ai: 20 per message. A project sets no file count, but its content must fit the context window."
+    a: "Up to 20 files per chat, by Anthropic's \"Upload files to Claude\" page as it reads in December 2026. Each can be up to 500 MB, and a PDF up to 1,000 pages. Anthropic's Vision docs give their own image count for claude.ai: 20 per message. A project sets no file count, but its content must fit the context window."
   - q: "Is Claude's 1,000-page PDF limit the same as the 100-page one?"
     a: "No, they are two thresholds on the same help page. Claude reads both text and visuals, such as charts and graphics, in PDFs of 100 pages or fewer. For 101 to 1,000 pages it reads text only. Past 1,000 pages the upload fails with an \"Uploaded file is too large\" error."
   - q: "Why does Claude refuse a file that is under the size limit?"
     a: "Because size isn't the only limit. Anthropic's help page says additional token limits may apply based on the length of the extracted content, and every chat has a context window. Anthropic's PDF docs for the API add that dense PDFs, with small fonts or heavy graphics, can fill the context window before the page limit."
   - q: "How big can an image be in a Claude chat?"
-    a: "Anthropic's pages give two figures. The \"Upload files to Claude\" help page allows 500 MB per file in a chat, with images up to 8000x8000 pixels. The Vision docs give a maximum of 10 MB per image and 20 images per message on claude.ai. As of November 2026, neither page mentions the other's figure."
+    a: "Anthropic's pages give two figures for the Claude image limit. The \"Upload files to Claude\" help page allows 500 MB per file in a chat, with images up to 8000x8000 pixels. The Vision docs give a maximum of 10 MB per image and 20 images per message on claude.ai. As of December 2026, neither page mentions the other's figure."
   - q: "Can I upload bigger files to a Claude project than to a chat?"
     a: "No, smaller ones. A project file is capped at 30 MB, against 500 MB per file in a chat, by Anthropic's help page. In exchange, a project has no file-count cap and its files stay for later chats. Project files are read as extracted text only, except multimodal PDFs."
 sources:
   - title: "Claude Help Center: Upload files to Claude"
     url: "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
-    checked: 2026-11-16
-    supports: "Dated July 23, 2026 (unchanged when re-read on 2026-11-16). Document types (PDF, DOCX, CSV, TXT, HTML, ODT, RTF, EPUB, JSON, XLSX; XLSX needs code execution and file creation enabled); image types (JPEG, PNG, GIF, WebP); upload from the \"+\" button, drag and drop, or paste images; files go to a chat or to a project's Files section for persistent reference across conversations; chat uploads 500MB per file, up to 20 files per chat, images up to 8000x8000 pixels, PDFs limited to 1000 pages; project files 30MB per file, unlimited number but total content must fit the context window, text extraction only except multimodal PDFs; additional token limits may apply based on the length of extracted content; PDFs of 100 pages or fewer get text and visuals, 101 to 1000 pages text only, over 1000 an \"Uploaded file is too large\" error; tips (use the PDF viewer's page numbers, divide larger files into smaller sections, non-PDF documents give text only and embedded images aren't read). The page gives no limits by plan and no separate image size. Whole page read."
+    checked: 2026-12-03
+    supports: "As the page reads in December 2026: it showed \"Updated today\" when re-read on 2026-12-03, and the figures below are unchanged from the read on 2026-11-16, when it was dated July 23, 2026. Document types (PDF, DOCX, CSV, TXT, HTML, ODT, RTF, EPUB, JSON, XLSX; XLSX needs code execution and file creation enabled); image types (JPEG, PNG, GIF, WebP); upload from the \"+\" button, drag and drop, or paste images; files go to a chat or to a project's Files section for persistent reference across conversations; chat uploads 500MB per file, up to 20 files per chat, images up to 8000x8000 pixels, PDFs limited to 1000 pages; project files 30MB per file, unlimited number but total content must fit the context window, text extraction only except multimodal PDFs; additional token limits may apply based on the length of extracted content; PDFs of 100 pages or fewer get text and visuals, 101 to 1000 pages text only, over 1000 an \"Uploaded file is too large\" error; tips (use the PDF viewer's page numbers, divide larger files into smaller sections, non-PDF documents give text only and embedded images aren't read). The page gives no limits by plan and no separate image size. Whole page read."
     quote: "Number of pages: PDFs are limited to 1000 pages"
   - title: "Claude Help Center: How do usage and length limits work?"
     url: "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work"
@@ -47,7 +47,7 @@ sources:
     supports: "Maximum file size 500 MB for each file; 1 TB storage limit for each organization."
   - title: "Claude Docs: Vision"
     url: "https://platform.claude.com/docs/en/build-with-claude/vision"
-    checked: 2026-11-16
+    checked: 2026-12-03
     supports: "Request limits: 20 images for each message on claude.ai; 100 per API request for models with a 200k-token context window, 600 for all others; maximum 8000x8000 px per image; maximum size per image 10 MB on claude.ai (10 MB base64-encoded on the Claude API, 5 MB on Amazon Bedrock). The help page gives 500 MB per chat file and no separate image size, so the article states both, each attributed."
     quote: "10 MB on claude.ai"
   - title: "Claude Code docs: Tools reference"
@@ -71,11 +71,11 @@ related:
   - /use-cases/claude-code-floating-window/
 ---
 
-The Claude file upload limit, on Anthropic's help page as it reads in November 2026, is 500 MB per file and up to 20 files per chat. Images can be up to 8000x8000 pixels and PDFs up to 1,000 pages. Files in a project have a lower cap, 30 MB each. The page is "Upload files to Claude", dated 23 July 2026. Below, those numbers sit beside what Claude Code's docs say and what cl_quick, a free Mac menu bar app, accepts. cl_quick is independent and not affiliated with Anthropic. The Claude app takes more file types and bigger files than cl_quick does.
+The Claude file upload limit, on Anthropic's help page as it reads in December 2026, is 500 MB per file and up to 20 files per chat. Images can be up to 8000x8000 pixels and PDFs up to 1,000 pages. Files in a project have a lower cap, 30 MB each. The page is "Upload files to Claude", which showed "Updated today" when read on 3 December 2026. Below, those numbers sit beside what Claude Code's docs say and what cl_quick, a free Mac menu bar app, accepts. cl_quick is independent and not affiliated with Anthropic. The Claude app takes more file types and bigger files than cl_quick does.
 
 ## Claude file upload limits at a glance
 
-Every figure in this table comes from the pages listed as sources, read on 16 November 2026. Limits change, so check the page if a number matters. Where a page gives no figure, the cell says "Not stated". The Claude upload file size limit depends on where the file goes, so each place gets a row.
+Every figure in this table comes from the pages listed as sources, read between 16 November and 3 December 2026. Limits change, so check the page if a number matters. Where a page gives no figure, the cell says "Not stated". The Claude upload file size limit depends on where the file goes, so each place gets a row.
 
 | Where | Size per file | How many | PDF pages |
 | --- | --- | --- | --- |
