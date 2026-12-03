@@ -8,7 +8,7 @@
     "dev": "astro dev --port 5191",
     "build": "astro build && node scripts/check-links.mjs",
     "preview": "astro preview --port 5191",
-    "test": "node --test scripts/*.test.mjs"
+    "test": "node --test scripts/*.test.mjs packages/site_kit/test/*.test.mjs"
   },
   "workspaces": [
     "packages/*"
