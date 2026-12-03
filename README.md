@@ -14,7 +14,7 @@ Facts on the site come only from cl_quick's `README.md` and `CHANGELOG.md`; ther
 Built with [Astro](https://astro.build), copied in machinery (not content) from cl_audit_home: the zod content schema, the draft
 rule (production hides drafts, dev and Vercel previews show them), `{{live:/path/}}…{{/live}}` blocks, the Reader layout,
 JSON-LD with the shared n-uf Organization node, per-page share images, `llms.txt`, a sitemap whose `lastmod` is a real change
-date (`src/data/dates.mjs` for the fixed pages, `updated` in front matter for the collections), and `scripts/check-links.mjs`.
+date (`src/data/dates.mjs` for the fixed pages, `updated` in front matter for the collections), and `packages/site_kit/tools/check-links.mjs`.
 Left out: cl_audit's own pages and data and its demo pages.
 Scheduled publishing is in (`scripts/publish-due.mjs`, `.github/workflows/publish.yml`): every day at 00:10 UTC the workflow flips
 `draft: true` to `false` on pages whose `published` date has come, builds, and pushes the change to main, which Vercel deploys.
@@ -24,7 +24,7 @@ The look is cl_audit's (a dark hi-fi front panel on a Mac desktop); the chat its
 ```bash
 npm install
 npm run dev      # http://localhost:5191
-npm run build    # static site in dist/, then scripts/check-links.mjs
+npm run build    # static site in dist/, then packages/site_kit/tools/check-links.mjs
 npm test         # {{live:}} blocks and the link checker
 ```
 
