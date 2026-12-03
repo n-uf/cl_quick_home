@@ -84,6 +84,8 @@ export const groups: Group[] = [
       a: ["Yes. Select text in any app, then right-click ▸ Services ▸ <b>Ask cl_quick</b>. The bar opens with the selection in the field as a quote, ready to edit and not sent; one over 20,000 characters is cut, with a line saying so. It needs no Accessibility permission, because macOS hands the selection over, and nothing about it is kept."] },
     { q: "Which keys work in the chat?",
       a: ["Return sends, even while an answer runs: the message is queued, and ⌘N drops the queue. Shift-Return adds a line, Esc or ⌘W hides the chat and ⌘D turns Dictation on and off. ⇧⌘C copies an answer, fn↑ and fn↓ step Thinking, fn→ and fn← the Model, and ⌘F finds text. The keys button lists the rest."] },
+    { id: "quick-actions", q: "Can I explain or shorten part of an answer?",
+      a: ["Yes. Select text in an answer and a small bar appears. <b>Explain</b> and <b>Shorter</b> send a follow-up with your selection quoted: at once, or queued like a sent message while an answer streams. <b>Ask about this</b> puts the quote in the field for you to finish. An answer's right-click menu has all three. Nothing is written to disk."] },
     { id: "read-aloud", q: "Can cl_quick read an answer aloud?",
       a: ["Yes. The speaker button at the end of a finished answer's footer reads it with the Mac's own voice, on the device: the text never leaves the Mac and nothing is kept. Press it again to stop. Markdown marks are left out, and a code block is read as \"code block\". Claude's own voice isn't available to cl_quick."] },
     { q: "Where do I drag the chat window to move or resize it?",
