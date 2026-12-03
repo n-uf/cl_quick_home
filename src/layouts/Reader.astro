@@ -4,7 +4,7 @@
 // server HTML from the page's front matter and markdown body.
 import Desktop from "./Desktop.astro";
 import "../styles/reader.css";
-import ExtLink from "../components/ExtLink.astro";
+import ExtLink from "site_kit/content/ExtLink.astro";
 import ScheduledBadge from "site_kit/content/ScheduledBadge.astro";
 import { sections, pathOf, dateText, pageInfo, kindLabel, isLive, showDrafts, type Entry, type Section } from "../data/content";
 import { orgNode, webPage, article, breadcrumbs, faqPage } from "../data/schema";

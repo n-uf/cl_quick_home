@@ -4,8 +4,8 @@ import sitemap from "@astrojs/sitemap";
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { updated } from "./src/data/dates.mjs";
 import { unified } from "@astrojs/markdown-remark";
-import rehypeExternalLinks from "./src/data/rehype-external-links.mjs";
-import { externalCheck, newTabNote } from "./src/data/links.mjs";
+import rehypeExternalLinks from "site_kit/content/rehype-external-links.mjs";
+import { externalCheck, newTabNote } from "site_kit/content/links.mjs";
 
 const site = "https://cl-quick.n-uf.com";
 

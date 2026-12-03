@@ -4,7 +4,7 @@
 // links stay plain <a>. Other attributes (class, title, style, data-*) go on the <a>; a rel it is given keeps its
 // tokens, with noopener added.
 // (Not for use inside a heading: the note would end up in the heading's text.)
-import { newTabNote, relWith } from "../data/links.mjs";
+import { newTabNote, relWith } from "./links.mjs";
 interface Props extends astroHTML.JSX.AnchorHTMLAttributes { href: string; /** the small ↗ after the text (default false: a site that wants it passes `arrow`) */ arrow?: boolean }
 const { href, rel, target: _target, arrow = false, ...rest } = Astro.props;
 ---
