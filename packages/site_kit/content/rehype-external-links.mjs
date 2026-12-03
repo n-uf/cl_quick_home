@@ -1,11 +1,11 @@
 // A rehype step for the articles' markdown: a link to another host opens in a new tab (operator rule for n-uf.com,
 // 2026-11-11: "All external links should open in a new window"), with rel="noopener" (no noreferrer: the sites we
 // link to may see the visit came from here), the small ↗ after the text and a note for screen readers, as the
-// ExtLink component gives the hand-written links (src/components/ExtLink.astro).
+// ExtLink component gives the hand-written links (ExtLink.astro, next to this file).
 // Inside a heading (h1-h6) the link still opens in a new tab, but gets neither the arrow nor the note: Astro makes the
 // heading's id from its text after this step, and the contents list reads the same text, so they would end up in both.
-// Plain JS with no imports, so that scripts/links.test.mjs can run it; astro.config.mjs passes in
-// `isExternal` and the note from src/data/links.mjs, the one definition of "external" for the site.
+// Plain JS with no imports, so that test/links.test.mjs can run it; a site's astro.config.mjs passes in
+// `isExternal` and the note from links.mjs (next to this file), the one definition of "external" for a site.
 
 /**
  * @param {{ isExternal: (href: string) => boolean, note: string }} options

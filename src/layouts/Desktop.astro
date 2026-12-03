@@ -4,7 +4,7 @@
 // page brings its own h1 and the stage (src/pages/index.astro).
 import Base from "./Base.astro";
 import { hasBlog, hasUseCases } from "../data/content";
-import ExtLink from "../components/ExtLink.astro";
+import ExtLink from "site_kit/content/ExtLink.astro";
 
 export type Page = "home" | "install" | "faq" | "usecases" | "blog" | "none";
 // headline: the page's h1, shown lit in the display window at the top (omit it on the home page, which has its own)
