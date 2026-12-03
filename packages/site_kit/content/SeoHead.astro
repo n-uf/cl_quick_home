@@ -6,8 +6,10 @@
 //
 // Slots (both optional):
 //   icons  the site's icon <link>s, placed after the theme colour and before the sitemap link
-//   head   the site's own head content, placed after the JSON-LD and before the analytics function; a comment about
-//          that function goes last, so it stays right above it
+//   head   the site's own head content, placed after the JSON-LD and before the analytics function and its note
+//
+// The analytics function's script is written at the indentation the sites' pages have always had, because an inline
+// script's text goes into the page as it is.
 interface Props {
   title: string;
   description: string;
@@ -24,8 +26,10 @@ interface Props {
   robotsMeta?: string;
   /** keep the canonical and og:url on a noindex page (default: a noindex page has neither) */
   canonicalOnNoindex?: boolean;
+  /** the text of an HTML comment right above the analytics function (the site's own words; it is part of the page's output); none when left out */
+  analyticsNote?: string;
 }
-const { title, description, jsonLd = [], ogImage: ogPath = "/og.png", noindex = false, siteName, themeColor, robotsMeta, canonicalOnNoindex = false } = Astro.props;
+const { title, description, jsonLd = [], ogImage: ogPath = "/og.png", noindex = false, siteName, themeColor, robotsMeta, canonicalOnNoindex = false, analyticsNote } = Astro.props;
 // the canonical is the page's own address in the sitemap's form (trailing slash)
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(ogPath, Astro.site);
@@ -57,6 +61,7 @@ const robots = noindex ? "noindex" : robotsMeta;
 
 {jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
 <slot name="head" />
+{analyticsNote && <Fragment set:html={`<!-- ${analyticsNote} -->`} />}
 <script is:inline>
       window.webAnalyticsBeforeSend = function (e) {
         try { var u = new URL(e.url); u.search = ""; return Object.assign({}, e, { url: u.toString() }); } catch (err) { return e; }

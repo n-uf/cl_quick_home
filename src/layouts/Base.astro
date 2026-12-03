@@ -16,11 +16,13 @@ interface Props {
 const { title, description, jsonLd = [], ogImage = "/og.png", noindex = false } = Astro.props;
 // The search and share head (meta, canonical, Open Graph, JSON-LD, the analytics function) is the kit's SeoHead: an
 // indexable page says "index, follow"; a draft (noindex) has no canonical and no og:url.
+const analyticsNote = `Vercel Web Analytics (cookieless). The Astro component takes no beforeSend prop, it reads window.webAnalyticsBeforeSend,
+         set here before the component's module script runs, so no event carries a query string. It skips development mode itself.`;
 ---
 <!doctype html>
 <html lang="en">
   <head>
-    <SeoHead {title} {description} {jsonLd} {ogImage} {noindex} siteName={name} themeColor="#18181a" robotsMeta="index, follow">
+    <SeoHead {title} {description} {jsonLd} {ogImage} {noindex} siteName={name} themeColor="#18181a" robotsMeta="index, follow" {analyticsNote}>
       <Fragment slot="icons">
         <!-- one vector mark, drawn by scripts/render-favicons.py; search results want a square that's a multiple of 48 px -->
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
@@ -28,10 +30,6 @@ const { title, description, jsonLd = [], ogImage = "/og.png", noindex = false } 
         <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
         <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-      </Fragment>
-      <Fragment slot="head">
-        <!-- Vercel Web Analytics (cookieless). The Astro component takes no beforeSend prop, it reads window.webAnalyticsBeforeSend,
-         set here before the component's module script runs, so no event carries a query string. It skips development mode itself. -->
       </Fragment>
     </SeoHead>
   </head>
