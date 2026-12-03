@@ -3,16 +3,25 @@
 // Why: a live page must never link to a draft, and production builds render no page for a draft, so such a link
 // shows up here as a target without a file. Runs after `astro build` (see "build" in package.json).
 //
-//   node scripts/check-links.mjs [dist-dir]     (default: dist)
+//   node packages/site_kit/tools/check-links.mjs --host <host> [dist-dir]     (dist-dir default: dist)
+//
+// <host> is the site's own host, the one in `site` of astro.config.mjs (e.g. cl-quick.n-uf.com); the site's
+// package.json passes it, so this file is the same in every site. Exit 2 when it is missing.
 //
 // Walks every .html file in the folder, collects every internal href (starting with "/", not "//", or an absolute link
-// to this site's own host, https://cl-quick.n-uf.com/..., which counts as the same path; "#..." and links to other
+// to this site's own host, https://<host>/..., which counts as the same path; "#..." and links to other
 // hosts are ignored; ?query and #hash are cut off) and checks that a file exists for it:
 // /x/ -> /x/index.html, /x -> /x.html or /x/index.html, /file.ext -> that file.
 import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import { join, resolve, relative, extname } from "node:path";
 
-const SITE_HOST = "cl-quick.n-uf.com"; // keep equal to `site` in astro.config.mjs
+const args = process.argv.slice(2);
+const at = args.indexOf("--host");
+const SITE_HOST = at >= 0 ? args.splice(at, 2)[1] : undefined;
+if (!SITE_HOST || SITE_HOST.startsWith("-")) {
+  console.error("check-links: --host <host> is required (the site's own host, e.g. cl-quick.n-uf.com)");
+  process.exit(2);
+}
 const ownHost = new RegExp(`^(?:https?:)?//${SITE_HOST.replace(/\./g, "\\.")}(?=[/?#]|$)`, "i");
 
 /** The site path of an internal href ("/x/", "/x?a#b"), or null if the href is an external link or not a path. */
@@ -25,7 +34,7 @@ function internalPath(href) {
   return href.startsWith("/") && !href.startsWith("//") ? href : null;
 }
 
-const dist = resolve(process.argv[2] ?? "dist");
+const dist = resolve(args[0] ?? "dist");
 if (!existsSync(dist)) {
   console.error(`check-links: ${dist} does not exist; run astro build first`);
   process.exit(1);
