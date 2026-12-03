@@ -1,6 +1,8 @@
 // The kit's look files come first in the layout (run: npm test): src/layouts/Base.astro imports site_kit/look/tokens.css,
-// then site_kit/look/parts.css, then this site's own look.css, so a site rule of the same weight always overrides a kit one.
-// The kit's reader.css is imported by the reader pages after the layout (Reader.astro and the two content pages).
+// then site_kit/look/parts.css, then this site's own look.css, so a site rule of the same weight in look.css overrides a kit one.
+// The reader pages import the kit's reader.css and then the site's reader.css themselves (Reader.astro and the two content
+// pages). Astro emits a page's own CSS imports ahead of the layout's, so in the built page both reader files come *before*
+// tokens, parts and look.css in the cascade; the test only checks the order of the imports in the source.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
