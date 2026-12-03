@@ -2,7 +2,7 @@
 // /path/ is built (live, or a draft in dev and previews) and removes it otherwise. The rules and the errors are in
 // live-blocks.mjs; this adds the lookup. Applied next to withImages (images.ts) wherever a body is rendered.
 // @ts-ignore: plain JS module, so the tests can run it without Astro
-import { applyLiveBlocks } from "./live-blocks.mjs";
+import { applyLiveBlocks } from "site_kit/content/live-blocks.mjs";
 import { pageStatus } from "./content";
 
 /** The rendered HTML with its live blocks resolved; `file` (the entry's file) names the page in a build error. */
