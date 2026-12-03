@@ -4,7 +4,7 @@ description: "Can Claude read Word documents? Yes: the Claude app takes .docx an
 h1: "Can Claude read Word documents? What it reads, and what Anthropic doesn't say"
 mainKeyword: "can claude read word documents"
 kind: how-to
-draft: true
+draft: false
 published: 2026-12-03
 updated: 2026-12-03
 author: n-uf
