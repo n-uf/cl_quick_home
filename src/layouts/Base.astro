@@ -15,7 +15,8 @@ interface Props {
 }
 const { title, description, jsonLd = [], ogImage = "/og.png", noindex = false } = Astro.props;
 // The search and share head (meta, canonical, Open Graph, JSON-LD, the analytics function) is the kit's SeoHead: an
-// indexable page says "index, follow"; a draft (noindex) has no canonical and no og:url.
+// indexable page says "index, follow"; a draft (noindex) has no canonical and no og:url. Astro drops an HTML comment
+// written inside a component's slot, so the icons' comment goes through set:html.
 const analyticsNote = `Vercel Web Analytics (cookieless). The Astro component takes no beforeSend prop, it reads window.webAnalyticsBeforeSend,
          set here before the component's module script runs, so no event carries a query string. It skips development mode itself.`;
 ---
@@ -24,7 +25,7 @@ const analyticsNote = `Vercel Web Analytics (cookieless). The Astro component ta
   <head>
     <SeoHead {title} {description} {jsonLd} {ogImage} {noindex} siteName={name} themeColor="#18181a" robotsMeta="index, follow" {analyticsNote}>
       <Fragment slot="icons">
-        <!-- one vector mark, drawn by scripts/render-favicons.py; search results want a square that's a multiple of 48 px -->
+        <Fragment set:html="<!-- one vector mark, drawn by scripts/render-favicons.py; search results want a square that's a multiple of 48 px -->" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
         <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
         <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
