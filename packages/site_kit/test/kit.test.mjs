@@ -161,6 +161,7 @@ const stripComments = (css) => css.replace(/\/\*[\s\S]*?\*\//g, '');
 
 test('look/tokens.css holds only custom properties in one :root block, and no --bg', () => {
   const css = stripComments(readFileSync(join(kit, 'look', 'tokens.css'), 'utf8'));
+  assert.match(css, /^\s*:root\s*\{[^{}]*\}\s*$/, 'tokens.css must be exactly one top-level :root block (no @media or @layer around it)');
   const blocks = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)];
   assert.equal(blocks.length, 1);
   assert.equal(blocks[0][1].trim(), ':root');
