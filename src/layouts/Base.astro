@@ -1,7 +1,8 @@
 ---
 import "../styles/look.css";
 import Analytics from "@vercel/analytics/astro";
-import { site, name } from "../data/site";
+import SeoHead from "site_kit/content/SeoHead.astro";
+import { name } from "../data/site";
 
 interface Props {
   title: string;
@@ -12,51 +13,27 @@ interface Props {
   /** a draft shown in dev or a preview: keep it out of search results */
   noindex?: boolean;
 }
-const { title, description, jsonLd = [], ogImage: ogPath = "/og.png", noindex = false } = Astro.props;
-// the canonical is the page's own address in the sitemap's form (trailing slash)
-const canonical = new URL(Astro.url.pathname, Astro.site);
-const ogImage = new URL(ogPath, Astro.site);
+const { title, description, jsonLd = [], ogImage = "/og.png", noindex = false } = Astro.props;
+// The search and share head (meta, canonical, Open Graph, JSON-LD, the analytics function) is the kit's SeoHead: an
+// indexable page says "index, follow"; a draft (noindex) has no canonical and no og:url.
 ---
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    <meta name="description" content={description} />
-    <meta name="robots" content={noindex ? "noindex" : "index, follow"} />
-    {!noindex && <link rel="canonical" href={canonical} />}
-    <meta name="theme-color" content="#18181a" />
-    <!-- one vector mark, drawn by scripts/render-favicons.py; search results want a square that's a multiple of 48 px -->
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
-    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
-    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="sitemap" href="/sitemap-index.xml" />
-
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={name} />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
-    {!noindex && <meta property="og:url" content={canonical} />}
-    <meta property="og:image" content={ogImage} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={ogImage} />
-
-    {jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
-
-    <!-- Vercel Web Analytics (cookieless). The Astro component takes no beforeSend prop, it reads window.webAnalyticsBeforeSend,
+    <SeoHead {title} {description} {jsonLd} {ogImage} {noindex} siteName={name} themeColor="#18181a" robotsMeta="index, follow">
+      <Fragment slot="icons">
+        <!-- one vector mark, drawn by scripts/render-favicons.py; search results want a square that's a multiple of 48 px -->
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
+        <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+        <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
+        <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+      </Fragment>
+      <Fragment slot="head">
+        <!-- Vercel Web Analytics (cookieless). The Astro component takes no beforeSend prop, it reads window.webAnalyticsBeforeSend,
          set here before the component's module script runs, so no event carries a query string. It skips development mode itself. -->
-    <script is:inline>
-      window.webAnalyticsBeforeSend = function (e) {
-        try { var u = new URL(e.url); u.search = ""; return Object.assign({}, e, { url: u.toString() }); } catch (err) { return e; }
-      };
-    </script>
+      </Fragment>
+    </SeoHead>
   </head>
   <body>
     <slot />
