@@ -1,7 +1,7 @@
 # cl_quick_home
 
-The home site of cl_quick, a floating Claude chat for the Mac (live host to be: **https://cl-quick.n-uf.com**).
-**Local only for now**: no remote, no Vercel project, no DNS. Nothing goes public before cl_quick's first release.
+The home site of cl_quick, a floating Claude chat for the Mac, live at **https://cl-quick.n-uf.com**.
+**Live**: this repo is public on GitHub as n-uf/cl_quick_home and the site deploys on Vercel. Scheduled pages go live through a daily publish workflow (`.github/workflows/publish.yml`, 00:10 UTC).
 Facts on the site come only from cl_quick's `README.md` and `CHANGELOG.md`; there is no download or release link anywhere.
 
 | Page | Address | What it shows |
