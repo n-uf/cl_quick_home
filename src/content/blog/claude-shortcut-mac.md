@@ -6,7 +6,7 @@ mainKeyword: "claude desktop shortcut mac"
 kind: how-to
 draft: false
 published: 2026-11-28
-updated: 2026-12-01
+updated: 2026-12-03
 author: n-uf
 takeaways:
   - "The Claude desktop shortcut that opens Claude from any app on a Mac is a double-tap of the Option key, set in Settings > Desktop app. Option + Space or a custom shortcut also works."
@@ -21,19 +21,19 @@ faq:
     a: "Open Claude Desktop, go to Settings > Desktop app (or Settings > System, under This computer, in the older layout), and next to Quick access shortcut pick Double-tap Option, Option + Space or a custom keyboard shortcut. The Voice shortcut menu offers Caps Lock, a custom shortcut, or disabling it entirely."
   - q: "What keyboard shortcuts does Claude Desktop have on a Mac?"
     a: "Press Cmd+/ in the Code tab to see them all, Anthropic's docs say. Among them, Cmd+N starts a new session, Cmd+W closes it, Ctrl+Tab switches between sessions, Esc stops Claude's response and Cmd+; opens a side chat. These keys apply to the Code tab; on Windows and Linux, Cmd becomes Ctrl."
-  - q: "Does the Claude shortcut clash with Spotlight?"
-    a: "Not by default. Apple's page gives Command-Space for Spotlight and Option-Command-Space for a Finder search window. Claude's choices for the quick access shortcut are a double-tap of Option, Option + Space and a custom one, so only a custom choice could land on Apple's keys."
+  - q: "Why isn't my Claude shortcut working on a Mac?"
+    a: "Something quick entry needs may be missing, or another shortcut may hold the key. Check that Claude Desktop is running (the background is fine), the shortcut is on in Settings > Desktop app, and Claude Desktop has the Accessibility permission. If a custom key collides with one like Spotlight's Command-Space, Anthropic suggests Option + Space or another custom shortcut."
   - q: "Can I open a Claude chat over any app without Claude Desktop?"
     a: "Yes, with cl_quick, if you use Claude Code. Press ⌃⇧Space (the Shortcut of a new install) and a chat bar opens over the app you're in, answered by your own Claude Code on the profile's account in use. cl_quick is independent of Anthropic and isn't Claude's quick entry. It needs an Apple silicon Mac and macOS 13 or later."
 sources:
   - title: "Claude Help Center: Use quick entry with Claude Desktop on Mac"
     url: "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac"
-    checked: 2026-11-16
-    supports: "Double-tap Option opens Claude from any app; the quick access shortcut choices (Double-tap Option as the default, Option + Space, Custom keyboard shortcut); the voice shortcut (Caps Lock, a custom shortcut, or disabled; off by default because it takes over Caps Lock); the setup prompts (Turn on shortcut, Continue); Settings > Desktop app, or Settings > System under This computer in the older layout; Claude Desktop installed and running, possibly in the background; macOS 12 or later (14 for voice); Accessibility, Screen recording and Speech recognition permissions; turn off either shortcut or both; Option + Space or a custom shortcut on a conflict; macOS only, not Windows. Marked 'Updated over 2 weeks ago' when re-read on 2026-11-16; the whole page was read and has no troubleshooting section."
+    checked: 2026-12-03
+    supports: "Double-tap Option opens Claude from any app; the quick access shortcut choices (Double-tap Option as the default, Option + Space, Custom keyboard shortcut); the voice shortcut (Caps Lock, a custom shortcut, or disabled; off by default because it takes over Caps Lock); the setup prompts (Turn on shortcut, Continue); Settings > Desktop app, or Settings > System under This computer in the older layout; Claude Desktop installed and running, possibly in the background; macOS 12 or later (14 for voice); Accessibility, Screen recording and Speech recognition permissions; turn off either shortcut or both; Option + Space or a custom shortcut on a conflict; macOS only, not Windows; Accessibility is required for quick entry functionality; on a conflict with other apps, Option + Space or a custom keyboard shortcut that doesn't conflict with them. Dated November 2, 2026 (dateModified 2026-11-02T17:43:26Z, hover title 'Updated over a month ago') when re-read on 2026-12-03, so unchanged since the 2026-11-16 read; the whole page was read and has no troubleshooting section."
     quote: "Double-tap the Option key to open Claude from any app."
   - title: "Claude Code docs: Use Claude Code Desktop (Keyboard shortcuts)"
     url: "https://code.claude.com/docs/en/desktop"
-    checked: 2026-11-16
+    checked: 2026-12-03
     supports: "Cmd+/ shows all shortcuts in the Code tab; the macOS keys table (Cmd N, Cmd W, Ctrl Tab / Ctrl Shift Tab, Esc, Cmd Shift D, Cmd Shift B, Cmd ;, Cmd Shift M, I and E); the table applies to the Code tab; Shift+Tab doesn't cycle permission modes in Desktop; on Windows and Linux Cmd becomes Ctrl, Cmd+Option becomes Alt, Cmd+Ctrl becomes Ctrl+Alt."
     quote: "Press Cmd+/ on macOS or Ctrl+/ on Windows to see all shortcuts available in the Code tab."
   - title: "Claude Code docs: Voice dictation"
@@ -46,20 +46,20 @@ sources:
     supports: "Claude Desktop responds to the claude:// URL scheme; claude://claude.ai/new opens a new chat, with q to prefill the prompt; links can be used from a website, a script or another app. Dated June 30, 2026."
   - title: "Claude Help Center: Install Claude Desktop"
     url: "https://support.claude.com/en/articles/10065433-install-claude-desktop"
-    checked: 2026-11-16
+    checked: 2026-12-03
     supports: "Claude Desktop needs macOS 13 (Ventura) or higher; available on macOS, Windows and Linux (beta); on Linux, Quick Entry, the global hotkey, works on X11 and relies on the desktop's GlobalShortcuts portal on native Wayland."
     quote: "macOS: macOS 13 (Ventura) or higher"
   - title: "Apple Support: Spotlight keyboard shortcuts on Mac"
     url: "https://support.apple.com/guide/mac-help/spotlight-keyboard-shortcuts-mh26783/mac"
-    checked: 2026-11-11
+    checked: 2026-12-03
     supports: "Command-Space bar opens or closes the Spotlight window; Option-Command-Space bar opens a Finder window with the search field selected."
   - title: "Apple Support: Write in another language on Mac"
     url: "https://support.apple.com/guide/mac-help/write-in-another-language-on-mac-mchlp1406/mac"
-    checked: 2026-11-11
+    checked: 2026-12-03
     supports: "Control-Space bar selects the last input source used; Control-Option-Space bar selects the next input source in the Input menu."
   - title: "Apple Support: Create keyboard shortcuts for apps on Mac"
     url: "https://support.apple.com/guide/mac-help/create-keyboard-shortcuts-for-apps-mchlp2271/mac"
-    checked: 2026-11-11
+    checked: 2026-12-03
     supports: "macOS keeps keyboard shortcuts in System Settings > Keyboard > Keyboard Shortcuts."
   - title: "Apple Support: Take a screenshot on Mac"
     url: "https://support.apple.com/en-us/102646"
@@ -84,7 +84,7 @@ The Claude desktop shortcut on a Mac is a double-tap of the Option key. From any
 
 ## Claude desktop shortcut Mac keys, from Anthropic's pages
 
-All of these come from Anthropic's own pages, read on 16 November 2026.
+All of these come from Anthropic's own pages, read again on 3 December 2026.
 
 | Keys | What they do | Source |
 |---|---|---|
@@ -122,7 +122,7 @@ The first time you open the updated Claude Desktop, a prompt offers the quick en
 
 ### If the key does nothing
 
-Anthropic's quick entry page, as of November 2026, has no troubleshooting section. Its requirements still give you five things to check:
+Anthropic's quick entry page, as of December 2026, has no troubleshooting section. Its requirements still give you five things to check:
 
 1. Is Claude Desktop running? It can be in the background.
 2. Is the quick access shortcut on in Settings > Desktop app?
