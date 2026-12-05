@@ -5,7 +5,7 @@ h1: "Claude voice input on a Mac: what each option does and where it fits"
 mainKeyword: "claude voice input mac"
 key: "Voice input on Mac"
 kind: use-case
-draft: true
+draft: false
 published: 2026-12-05
 updated: 2026-12-05
 author: n-uf
