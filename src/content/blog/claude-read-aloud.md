@@ -4,7 +4,7 @@ description: "How to make Claude read aloud on a Mac: Claude's own voice mode, t
 h1: "Claude read aloud on a Mac: voice mode, Speak selection and cl_quick"
 mainKeyword: "claude read aloud"
 kind: how-to
-draft: true
+draft: false
 published: 2026-12-07
 updated: 2026-12-07
 author: n-uf
