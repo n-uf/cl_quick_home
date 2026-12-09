@@ -5,7 +5,7 @@ h1: "Can Claude summarize PDFs? Drop one on a chat bar over any app"
 mainKeyword: "claude summarize pdf"
 key: "Summarize a PDF"
 kind: use-case
-draft: true
+draft: false
 published: 2026-12-09
 updated: 2026-12-09
 author: n-uf
