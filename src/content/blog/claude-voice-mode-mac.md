@@ -4,7 +4,7 @@ description: "Claude voice mode: Mac setup in Claude Desktop, how it differs fro
 h1: "Claude voice mode on a Mac: how to start it and what to check when it won't"
 mainKeyword: "claude voice mode mac"
 kind: how-to
-draft: true
+draft: false
 published: 2026-12-10
 updated: 2026-12-10
 author: n-uf
