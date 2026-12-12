@@ -5,7 +5,7 @@ h1: "Can Claude read links? Paste a URL and ask about the page"
 mainKeyword: "can claude read links"
 key: "Read links"
 kind: use-case
-draft: true
+draft: false
 published: 2026-12-12
 updated: 2026-12-12
 author: n-uf
