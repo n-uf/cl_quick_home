@@ -4,7 +4,7 @@ description: "Can Claude read Excel files? Yes: the Claude app takes .xlsx once 
 h1: "Can Claude read Excel files? What the upload page says, and a Mac route"
 mainKeyword: "can claude read excel files"
 kind: how-to
-draft: true
+draft: false
 published: 2026-12-14
 updated: 2026-12-14
 author: n-uf
