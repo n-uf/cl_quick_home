@@ -4,7 +4,7 @@ description: "The Claude file upload limit, as Anthropic's help page reads in De
 h1: "Claude file upload limits: what Anthropic's pages say today"
 mainKeyword: "claude file upload limit"
 kind: what-is
-draft: true
+draft: false
 published: 2026-12-16
 updated: 2026-12-16
 author: n-uf
