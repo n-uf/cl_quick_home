@@ -4,7 +4,7 @@ description: "The Claude screenshot shortcut on a Mac: double-tap Option and dra
 h1: "The Claude screenshot shortcut on a Mac, and the macOS keys that work anywhere"
 mainKeyword: "claude screenshot shortcut mac"
 kind: how-to
-draft: true
+draft: false
 published: 2026-12-17
 updated: 2026-12-17
 author: n-uf
