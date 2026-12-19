@@ -5,8 +5,8 @@ h1: "Can Claude read PowerPoint files? What's documented, and the PDF route"
 mainKeyword: "can claude read powerpoint"
 kind: how-to
 draft: true
-published: 2027-01-11
-updated: 2027-01-11
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "Anthropic's upload page lists PDF, DOCX, CSV, TXT, HTML, ODT, RTF, EPUB, JSON and XLSX. It doesn't list .pptx or mention PowerPoint, so uploading a .pptx to a chat isn't documented."

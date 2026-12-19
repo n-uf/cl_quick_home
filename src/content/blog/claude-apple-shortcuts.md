@@ -5,8 +5,8 @@ h1: "Claude Apple Shortcuts: a shortcut that opens Claude, and what Spotlight ad
 mainKeyword: "claude apple shortcuts"
 kind: how-to
 draft: true
-published: 2027-01-21
-updated: 2027-01-21
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "On a Mac, a shortcut that opens Claude can be two actions: a URL action holding claude://claude.ai/new and an Open URLs action. Apple's guide says Open URLs also works with other installed apps' URL schemes."

@@ -5,8 +5,8 @@ h1: "Claude web search not working: what to check in the app, Claude Code and cl
 mainKeyword: "claude web search not working"
 kind: how-to
 draft: true
-published: 2027-01-04
-updated: 2027-01-04
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "Anthropic's help page puts web search behind a toggle in the plus menu of a chat, and on Team and Enterprise an Owner has to enable it first in Organization settings > Capabilities."

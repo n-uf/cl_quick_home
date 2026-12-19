@@ -5,8 +5,8 @@ h1: "Claude paste image on a Mac: which key to press, and what to check when it 
 mainKeyword: "claude paste image mac"
 kind: how-to
 draft: true
-published: 2026-12-21
-updated: 2026-12-21
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "To paste an image into Claude on a Mac, copy it and paste it into the chat box. Anthropic's upload page says you can copy images and paste them from your clipboard into Claude, and the Mac's Paste shortcut is Command-V."

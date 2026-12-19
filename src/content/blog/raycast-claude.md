@@ -5,8 +5,8 @@ h1: "Raycast Claude on a Mac: AI, your subscription, a Quicklink and Claude Code
 mainKeyword: "raycast claude"
 kind: how-to
 draft: true
-published: 2026-12-28
-updated: 2026-12-28
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "There are four ways to use Claude from Raycast: Raycast AI on its own credits, Raycast AI on your Claude subscription, Raycast AI on an Anthropic API key, or a Quicklink that opens Claude Desktop with your question typed in."
