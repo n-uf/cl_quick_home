@@ -1,6 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
+    { "source": "/blog/claude-quick-entry/", "destination": "/blog/claude-shortcut-mac/", "permanent": true },
+    { "source": "/blog/claude-quick-entry", "destination": "/blog/claude-shortcut-mac/", "permanent": true },
+    { "source": "/blog/claude-thinking-mode-shortcut/", "destination": "/blog/claude-shortcut-mac/", "permanent": true },
+    { "source": "/blog/claude-thinking-mode-shortcut", "destination": "/blog/claude-shortcut-mac/", "permanent": true },
     { "source": "/blog/claude-code-voice-input/", "destination": "/use-cases/claude-voice-input-mac/", "permanent": true },
     { "source": "/blog/claude-code-voice-input", "destination": "/use-cases/claude-voice-input-mac/", "permanent": true },
     { "source": "/blog/claude-speech-to-text/", "destination": "/use-cases/claude-voice-input-mac/", "permanent": true },

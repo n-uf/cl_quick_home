@@ -86,7 +86,7 @@ sources:
 related:
   - /blog/claude-alfred-workflow/
   - /blog/raycast-claude/
-  - /blog/claude-quick-entry/
+  - /use-cases/claude-code-floating-window/
   - /blog/claude-shortcut-mac/
 ---
 
@@ -162,7 +162,7 @@ cl-quick://chat?folder=%2FUsers%2Fyou%2F.claude
 
 With no chat under way, the bar opens on the profile that uses that folder. `chat` never sends a message or fills the field.
 
-The Services menu covers text you've already selected: right-click ▸ Services ▸ **Ask cl_quick**. The bar opens with your selection quoted, ready to edit and not sent, and a selection over 20,000 characters is cut. You can give it a key in System Settings ▸ Keyboard ▸ Keyboard Shortcuts ▸ Services. Chats count against the profile's Claude plan limits. [Quick chats are incognito](/use-cases/claude-code-incognito/): nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account. The [install page](/install/) has the download, the [FAQ](/faq/) has the short answers, and the [Claude Quick Entry](/blog/claude-quick-entry/) page covers Anthropic's own quick entry.
+The Services menu covers text you've already selected: right-click ▸ Services ▸ **Ask cl_quick**. The bar opens with your selection quoted, ready to edit and not sent, and a selection over 20,000 characters is cut. You can give it a key in System Settings ▸ Keyboard ▸ Keyboard Shortcuts ▸ Services. Chats count against the profile's Claude plan limits. [Quick chats are incognito](/use-cases/claude-code-incognito/): nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account. The [install page](/install/) has the download, the [FAQ](/faq/) has the short answers, and the [Claude desktop shortcut on Mac](/blog/claude-shortcut-mac/) page covers Anthropic's own quick entry.
 
 ## Keys that collide
 
