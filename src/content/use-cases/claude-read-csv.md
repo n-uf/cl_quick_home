@@ -5,7 +5,7 @@ h1: "Can Claude read CSV files? A quick look at a small file, a log or code"
 mainKeyword: "can claude read csv files"
 key: "Read CSV files"
 kind: use-case
-draft: true
+draft: false
 published: 2026-12-19
 updated: 2026-12-19
 author: n-uf
