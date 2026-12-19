@@ -1,6 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
+    { "source": "/blog/claude-incognito-chats/", "destination": "/use-cases/claude-code-incognito/", "permanent": true },
+    { "source": "/blog/claude-incognito-chats", "destination": "/use-cases/claude-code-incognito/", "permanent": true },
     { "source": "/blog/can-claude-read-excel-files/", "destination": "/blog/can-claude-read-word-documents/", "permanent": true },
     { "source": "/blog/can-claude-read-excel-files", "destination": "/blog/can-claude-read-word-documents/", "permanent": true },
     { "source": "/blog/claude-quick-entry/", "destination": "/blog/claude-shortcut-mac/", "permanent": true },

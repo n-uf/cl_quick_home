@@ -7,7 +7,7 @@ key: "Read links"
 kind: use-case
 draft: false
 published: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-19
 author: n-uf
 takeaways:
   - "Claude can read a link when its web tools are on. Anthropic's help page calls this web fetch and says it works when web search is switched on in the Claude app."
@@ -32,10 +32,14 @@ sources:
     checked: 2026-11-16
     supports: "When web search is toggled on, Claude can also retrieve content directly from web pages given as specific URLs (web fetch) and analyze the full content of articles, blog posts and other pages; the \"+\" button in the lower left corner of the chat window and \"Web search\", a checkmark when on; on Team and Enterprise an Owner or Primary Owner first enables it in Organization settings > Capabilities; with the new Claude experience there is no toggle and Claude searches the web when it helps; every response includes citations; for free accounts a direct link to a long article is retrieved into the context window in full and can consume a significant portion of the usage limit (10,000-word example); limitations (search availability may vary with connectivity, website links occasionally may not function, usage of web search and web fetch counts toward usage limits). Marked 'Updated this week' when re-read on 2026-11-16; whole page read; no change from the draft's reading."
     quote: "Usage of web search and web fetch counts toward your usage limits."
+  - title: "Claude Code docs: Feature availability"
+    url: "https://code.claude.com/docs/en/feature-availability"
+    checked: 2026-11-30
+    supports: "Web search is available with a Claude subscription, the Anthropic Console, Claude Platform on AWS, Google Cloud (Anthropic managed) and Microsoft Foundry, not on Amazon Bedrock; on Bedrock, for web lookups, use the WebFetch tool with a specific URL."
   - title: "Claude Code docs: Tools reference"
     url: "https://code.claude.com/docs/en/tools-reference"
-    checked: 2026-11-16
-    supports: "WebFetch fetches content from a URL and WebSearch performs web searches; WebFetch takes a URL and a prompt describing what to extract, converts HTML to Markdown and, for most fetches, runs the prompt in a separate model call and gives Claude that result; lossy by design (a result saying a page doesn't mention something may only mean the prompt didn't ask); refuses localhost and any hostname without a dot, such as a bare intranet name, before making a request, and its error tells Claude to reach local servers with curl through Bash; reads up to 100,000 characters of a page per call; a page not downloaded within five minutes fails with a deadline error; a redirect to a different host is returned as text and Claude fetches the new URL in a second call; in Manual and acceptEdits modes WebFetch prompts before fetching, except for domains the permission rules already allow or deny and a built-in set of preapproved documentation domains; auto and bypassPermissions skip the prompt; on a Team or Enterprise claude.ai sign-in WebFetch also depends on the organization's policy; WebSearch returns result titles and URLs, doesn't fetch the result pages, and Claude follows up with WebFetch. Re-read on 2026-11-16 (the .md copy of the page)."
+    checked: 2026-11-30
+    supports: "WebSearch isn't exposed by Amazon Bedrock, where the docs suggest WebFetch with a specific URL (feature availability page); an interactive terminal session is limited to 200 WebSearch calls shared with subagents, refilling at about 100 calls an hour on v2.1.290 or later. WebFetch fetches content from a URL and WebSearch performs web searches; WebFetch takes a URL and a prompt describing what to extract, converts HTML to Markdown and, for most fetches, runs the prompt in a separate model call and gives Claude that result; lossy by design (a result saying a page doesn't mention something may only mean the prompt didn't ask); refuses localhost and any hostname without a dot, such as a bare intranet name, before making a request, and its error tells Claude to reach local servers with curl through Bash; reads up to 100,000 characters of a page per call; a page not downloaded within five minutes fails with a deadline error; a redirect to a different host is returned as text and Claude fetches the new URL in a second call; in Manual and acceptEdits modes WebFetch prompts before fetching, except for domains the permission rules already allow or deny and a built-in set of preapproved documentation domains; auto and bypassPermissions skip the prompt; on a Team or Enterprise claude.ai sign-in WebFetch also depends on the organization's policy; WebSearch returns result titles and URLs, doesn't fetch the result pages, and Claude follows up with WebFetch. Re-read on 2026-11-16 (the .md copy of the page)."
     quote: "This makes WebFetch lossy by design."
   - title: "Claude Docs: Web fetch tool (API)"
     url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool"
@@ -133,6 +137,14 @@ Pages behind a login or a paywall: Anthropic's pages above don't say how they're
 **Settings ▸ General ▸ Chat ▸ Links and search** is on by default. Its own line reads "Claude can open links and search the web. Pages count toward your usage." Switch it off and Claude runs with no tools, as before, and a link in a message is only text.
 
 A change applies from the next message, after the answer under way if one is running. The tools are fixed when `claude` starts, so that message begins a new chat, and the window says "New chat; nothing from the last one was carried over." Turn it off when you want nothing fetched, or when a limit is close and a page isn't worth it.
+
+## If a quick chat doesn't read or search
+
+Check three things, in this order:
+
+1. **Is the switch on?** Off, Claude runs with no tools, and a link in a message is only text.
+2. **Did you just change it?** A change applies from the next message, which starts a new chat, because the tools are fixed when `claude` starts. The window says "New chat; nothing from the last one was carried over."
+3. **Can Claude Code itself search?** The search is Claude Code's own WebSearch, so its limits apply. Anthropic's docs say it isn't available on Amazon Bedrock, where WebFetch with a specific URL is the substitute, and that an interactive terminal session is limited to 200 searches, refilling at about 100 an hour on version 2.1.290 or later.
 
 ## Which one to use
 

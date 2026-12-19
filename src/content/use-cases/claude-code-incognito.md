@@ -7,19 +7,19 @@ key: "Claude Code in incognito"
 kind: use-case
 draft: false
 published: 2026-11-18
-updated: 2026-12-01
+updated: 2026-12-19
 author: n-uf
 takeaways:
   - "By default Claude Code saves each session as a transcript on your Mac, in the profile's projects/ folder, and keeps it 30 days."
   - "Claude Code can run with session saving off. cl_quick runs every quick chat that way, so nothing is saved on this Mac and a chat is never resumed."
   - "cl_quick's incognito is about your Mac only. Your messages still go to Anthropic under the profile's account, like any Claude Code use."
   - "A chat ends after 15 minutes idle, on New chat (⌘N), on another profile or account, if claude crashes, or when cl_quick quits."
-  - "The Claude app's incognito chats are a different feature, run by Anthropic. cl_quick is independent and not affiliated with Anthropic."
+  - "The Claude app's incognito chats are a different feature, run by Anthropic: out of history, memory and training, yet kept 30 days by default and, on Team and Enterprise, in organization exports. cl_quick is independent and not affiliated with Anthropic."
 faq:
   - q: "Is there an incognito mode in Claude Code?"
     a: "Not by that name. Claude Code's docs, as of November 2026, don't use the word incognito. They describe two ways to turn session saving off: the --no-session-persistence flag and the CLAUDE_CODE_SKIP_PROMPT_HISTORY environment variable. cl_quick runs every quick chat with --no-session-persistence and calls those chats incognito."
-  - q: "Does a cl_quick incognito chat still go to Anthropic?"
-    a: "Yes. Quick chats are incognito: nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account, as any Claude Code use does, and Anthropic's retention and training rules for that account apply. cl_quick's own update check goes to GitHub, not Anthropic: about once a day, anonymous, and the Updates setting turns it off."
+  - q: "Can I get an ended cl_quick incognito chat back?"
+    a: "No. A chat lives only in the running claude, so once it ends, after 15 minutes idle, on New chat or when cl_quick quits, it can't be reopened and nothing was saved to bring it back. Copy it while it's open: ⌥⇧⌘C copies the whole chat as Markdown, and the copy goes only to the pasteboard."
   - q: "Is a cl_quick chat saved anywhere on my Mac?"
     a: "No. A chat lives only in the running claude and ends with it, and Claude Code writes no transcript for it. Images and attached files stay in memory, and a file you drop is read, never copied. Any claude start may still refresh a timestamp in the profile's .claude.json and back that file up. That is Claude Code's housekeeping."
   - q: "Are the pages and files I give cl_quick stored?"
@@ -30,7 +30,7 @@ sources:
   - title: "cl_quick README"
     url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
     checked: 2026-12-01
-    supports: "Intro (quick chats are incognito, the exact sentence, how a chat ends, the idle message); Profiles (a profile is a Claude Code folder, Work is ~/.claude-work); The chat (Copy, Stop, Retry, the pickers change the running claude; Images: scaled down in memory, no file is made, a dropped file is read and never copied, a thumbnail until the chat ends; the camera key: macOS's own picker writes the file into a private folder of cl_quick's own, the picture is read into memory and the file deleted at once, a crash's leftover goes at the next launch, never the clipboard; Files: PDFs and text files, kept in memory only, never written to a temporary file, cache or the app's folder; Links and search: on by default, Claude Code's two web tools); Settings ▸ General ▸ App ▸ Updates (about once a day, GitHub Releases, anonymous, off means no request) and ▸ Chat ▸ Links and search; What it keeps, and what it sends (--no-session-persistence, the update check: api.github.com, User-Agent cl_quick, updates.json, the check on a signed-in folder with Claude Code 2.1.318, AGENTS.md plugin and auto memory turned off, the .claude.json timestamp and backup, Links and search: the pages are fetched by Claude Code for that answer only, the text goes to the model as part of the chat, under your account, and cl_quick stores none of it, attached files go inside the message, stay in the chat's conversation under the same account and are kept in memory only (nothing copied to a temporary file, a cache or the app's folder), Claude Code has no file tools, no tools but the two web tools when Links and search is on, no MCP servers, no settings files, Remove… in Settings ▸ General). Source copy: sources/README-v26.11.2.md, the README at the v26.11.2 tag."
+    supports: "Intro (quick chats are incognito, the exact sentence, how a chat ends, the idle message); Copy chat as Markdown (⌥⇧⌘C copies the whole open chat, each message under You: or Claude:, a picture as [image] and a file as [file: name], made from the chat in memory and sent only to the pasteboard; ⇧⌘C or an answer's Copy button copies one answer); Profiles (a profile is a Claude Code folder, Work is ~/.claude-work); The chat (Copy, Stop, Retry, the pickers change the running claude; Images: scaled down in memory, no file is made, a dropped file is read and never copied, a thumbnail until the chat ends; the camera key: macOS's own picker writes the file into a private folder of cl_quick's own, the picture is read into memory and the file deleted at once, a crash's leftover goes at the next launch, never the clipboard; Files: PDFs and text files, kept in memory only, never written to a temporary file, cache or the app's folder; Links and search: on by default, Claude Code's two web tools); Settings ▸ General ▸ App ▸ Updates (about once a day, GitHub Releases, anonymous, off means no request) and ▸ Chat ▸ Links and search; What it keeps, and what it sends (--no-session-persistence, the update check: api.github.com, User-Agent cl_quick, updates.json, the check on a signed-in folder with Claude Code 2.1.318, AGENTS.md plugin and auto memory turned off, the .claude.json timestamp and backup, Links and search: the pages are fetched by Claude Code for that answer only, the text goes to the model as part of the chat, under your account, and cl_quick stores none of it, attached files go inside the message, stay in the chat's conversation under the same account and are kept in memory only (nothing copied to a temporary file, a cache or the app's folder), Claude Code has no file tools, no tools but the two web tools when Links and search is on, no MCP servers, no settings files, Remove… in Settings ▸ General). Source copy: sources/README-v26.11.2.md, the README at the v26.11.2 tag."
     quote: "nothing is saved on this Mac"
   - title: "cl_quick CHANGELOG"
     url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/CHANGELOG.md"
@@ -64,7 +64,21 @@ sources:
   - title: "Claude Help Center: Use incognito chats"
     url: "https://support.claude.com/en/articles/12260368-use-incognito-chats"
     checked: 2026-11-16
-    supports: "Incognito chats in the Claude app aren't saved to chat history or memory, aren't used for training, are retained 30 days by default; the ghost icon. Marked 'Updated over 2 weeks ago' when re-read on 2026-11-16."
+    supports: "All plans; incognito chats in the Claude app aren't saved to chat history or memory, aren't used for training, are retained 30 days by default or longer under an organization's custom retention (Enterprise); Claude won't pull from them when searching previous conversations; the ghost icon, outside projects; can't be converted or reopened; Team and Enterprise: organizational data exports for account Owners, Compliance API (Enterprise); Memory off in the '+' menu keeps the chat in your history. Marked 'Updated over 2 weeks ago' when re-read on 2026-11-16."
+    quote: "aren't saved to your chat history or to Claude’s memory"
+  - title: "Claude Privacy Center: Is my data used for model training? (consumer products, 16 March 2026)"
+    url: "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training"
+    checked: 2026-11-16
+    supports: "Incognito chats are not used to improve Claude, even with Model Improvement on; the article covers consumer products and those accounts' Claude Code use."
+    quote: "Your Incognito chats are not used to improve Claude"
+  - title: "Claude Help Center: Use Claude's chat search and memory to build on previous context"
+    url: "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context"
+    checked: 2026-11-16
+    supports: "For Team and Enterprise: incognito chats aren't visible in members' chat histories, but remain available to owners through data export and are subject to the organization's retention policies; incognito chats are included in organizational data exports."
+  - title: "Claude Help Center: Access the Compliance API"
+    url: "https://support.claude.com/en/articles/13015708-access-the-compliance-api"
+    checked: 2026-11-16
+    supports: "The Compliance API lets an organization pull activity feed events, chat data and file content; available to Enterprise plan organizations."
   - title: "Claude Help Center: Use Claude Code with your Pro, Max, or Ultra plan"
     url: "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan"
     checked: 2026-11-16
@@ -75,7 +89,7 @@ related:
   - /install/
 ---
 
-Claude Code in incognito means asking it something without the exchange landing in your session history. By default, Claude Code saves every session as a transcript on your Mac. A chat run with session saving off keeps nothing there, and cl_quick, a free macOS menu bar app, runs every quick chat that way. It runs on your own Claude Code sign-in, so every chat counts against that account's Claude plan limits. Your messages still go to Anthropic under the profile's account. cl_quick is independent and not affiliated with Anthropic.
+Claude Code in incognito means asking it something without the exchange landing in your session history. By default, Claude Code saves every session as a transcript on your Mac. A chat run with session saving off keeps nothing there, and cl_quick, a free macOS menu bar app, runs every quick chat that way. Your messages still go to Anthropic under the profile's account. cl_quick is independent and not affiliated with Anthropic.
 
 ## Why Claude Code keeps a transcript
 
@@ -104,7 +118,7 @@ A chat lives only in the running `claude`, so it ends when that does:
 - if `claude` crashes or needs a sign-in;
 - when cl_quick quits.
 
-The window then says "This chat ended after 15 minutes idle. Nothing was saved." Your next message starts a new chat.
+The window then says "This chat ended after 15 minutes idle. Nothing was saved." Your next message starts a new chat. An ended chat can't be reopened, since nothing was saved to bring back. To keep one, copy it while it's open: **⌥⇧⌘C** copies the whole chat as Markdown, each of your messages under **You:** and each answer under **Claude:**, a picture as `[image]` and a file as `[file: name]`. The copy is made from the chat in memory and goes only to the pasteboard; nothing is kept. ⇧⌘C or an answer's Copy button copies a single answer.
 
 While a chat is open, Claude remembers the earlier turns, as in any chat. **Stop** ends an answer where it is and the chat goes on. Changing Model or Thinking changes the running `claude`, so the conversation stays. If Claude Code stops mid-answer, the window keeps what arrived and says the chat ended. **Retry** asks the last question in a new chat.
 
@@ -155,7 +169,13 @@ find ~/.claude/projects -name '*.jsonl' -mmin -10
 
 ## How it differs from the Claude app's incognito chats
 
-The Claude app has incognito chats of its own, started with a ghost icon. Anthropic's page says they aren't saved to your chat history or Claude's memory, aren't used for training, and are retained for 30 days by default. That's a feature of Anthropic's service. {{live:/blog/claude-incognito-chats/}}Whether [Claude incognito chats are private](/blog/claude-incognito-chats/) has its own page, which goes through what Anthropic says, plan by plan.{{/live}}
+The Claude app has incognito chats of its own, started with a ghost icon outside a project. That's a feature of Anthropic's service, and Anthropic's pages say this about it:
+
+- It isn't saved to your chat history or Claude's memory, chat search won't find it, and it isn't used for training, even with Model Improvement on (the consumer privacy article of 16 March 2026).
+- It isn't gone at once: it's retained for 30 days by default, or longer under an organization's custom retention setting on Enterprise.
+- On Team and Enterprise plans, incognito chats are included in the organizational data exports that account Owners can run, and on Enterprise in the Compliance API. Incognito keeps a chat out of your own history, not out of your organization's exports.
+- A closed one can't be reopened or turned into a regular chat. To have Claude skip memory but keep the chat, turn off Memory in the "+" menu before your first message; that chat stays in your history.
+- Claude Code isn't covered: the ghost icon is for chats in the Claude app, and Claude Code's docs don't use the word incognito.
 
 The two work at different layers. cl_quick's incognito is Claude Code with session saving off, and it only covers what's written on your Mac. It isn't Anthropic's incognito, and neither keeps your messages from Anthropic.
 
