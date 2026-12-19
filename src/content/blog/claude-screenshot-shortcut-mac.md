@@ -182,7 +182,7 @@ Anthropic's Quick Entry page has no troubleshooting section as of 30 November 20
 
 1. Is Claude Desktop running? It can be in the background.
 2. Does it have the Screen recording permission, in System Settings > Privacy & Security?
-3. Does the double-tap open Quick Entry at all? If not, see the Quick Entry page linked above.
+3. Does the double-tap open Quick Entry at all? If not, see the Claude desktop shortcut on Mac page linked above.
 4. Does the app you're capturing block screenshots? Apple's page says some do.
 5. For a macOS capture: is the Screenshot app set to HDR? See the note above.
 
