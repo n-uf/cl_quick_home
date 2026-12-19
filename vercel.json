@@ -14,10 +14,6 @@
     { "source": "/blog/claude-speech-to-text/", "destination": "/use-cases/claude-voice-input-mac/", "permanent": true },
     { "source": "/blog/claude-speech-to-text", "destination": "/use-cases/claude-voice-input-mac/", "permanent": true },
     { "source": "/blog/claude-voice-mode-mac/", "destination": "/use-cases/claude-voice-input-mac/", "permanent": true },
-    { "source": "/blog/claude-voice-mode-mac", "destination": "/use-cases/claude-voice-input-mac/", "permanent": true },
-    { "source": "/blog/claude-code-asking-questions/", "destination": "/blog/claude-queue-messages/", "permanent": true },
-    { "source": "/blog/claude-code-asking-questions", "destination": "/blog/claude-queue-messages/", "permanent": true },
-    { "source": "/blog/claude-code-permission-request/", "destination": "/blog/claude-queue-messages/", "permanent": true },
-    { "source": "/blog/claude-code-permission-request", "destination": "/blog/claude-queue-messages/", "permanent": true }
+    { "source": "/blog/claude-voice-mode-mac", "destination": "/use-cases/claude-voice-input-mac/", "permanent": true }
   ]
 }
