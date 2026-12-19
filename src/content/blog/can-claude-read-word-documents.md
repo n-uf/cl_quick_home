@@ -6,23 +6,23 @@ mainKeyword: "can claude read word documents"
 kind: how-to
 draft: false
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-19
 author: n-uf
 takeaways:
   - "Anthropic's help page lists DOCX among the documents the Claude app accepts. From non-PDF documents Claude extracts text only, so pictures embedded in a Word file aren't read."
   - "The same page doesn't mention comments, tracked changes or formatting, so don't count on Claude seeing them."
   - "Claude Code's tools reference doesn't name .docx. Its Read tool refuses extensions it treats as binary, such as .xlsx, and the error then suggests a skill or a script that reads the format."
-  - "A PDF falls under Anthropic's PDF rules: text and visuals up to 100 pages, text only from 101 to 1,000. The pages say nothing about PDFs exported from Word in particular."
-  - "cl_quick, an independent Mac app, refuses Word files with \"cl_quick can't read .docx files yet.\" A PDF (up to 15 MB and 100 pages) or pasted text works instead."
+  - "A PDF falls under Anthropic's PDF rules: text and visuals up to 100 pages, text only from 101 to 1,000. XLSX uploads need code execution and file creation on, and the upload page lists no .pptx, so a sheet goes in as CSV and a deck as PDF."
+  - "cl_quick, an independent Mac app, refuses Word and Excel files with \"cl_quick can't read .docx files yet.\" A PDF (up to 15 MB and 100 pages), a CSV (up to 400 KB) or pasted text works instead."
 faq:
   - q: "Does Claude read comments and tracked changes in a Word file?"
     a: "Anthropic's pages don't say. The help page on uploading files lists DOCX and says Claude extracts text only from non-PDF documents, but it never mentions comments, tracked changes or formatting. So don't count on Claude seeing them. If they matter, paste the comments into your message, each with the passage it belongs to."
-  - q: "Can Claude read pictures inside a Word document?"
-    a: "No. Anthropic's help page says that from non-PDF documents Claude extracts text only, and that if they contain embedded images, Claude won't be able to read or interpret them. A chart pasted into a Word file goes unread. Attach the chart as a separate image instead, or describe it in your message."
+  - q: "Does Claude read the speaker notes in a PowerPoint file?"
+    a: "Anthropic's pages don't say. The upload page lists no .pptx, and the page for the Claude for PowerPoint add-in doesn't mention notes. To be sure Claude sees them, copy the notes into your message, or try printing the Notes layout to a PDF and check that its first page shows a slide with its notes."
   - q: "Does Claude read a Word file or a PDF better?"
     a: "Anthropic's pages don't rank them. They describe different depths: from a .docx Claude takes text only, while in a PDF of 100 pages or fewer it analyzes text and visual elements such as charts. The pages say nothing about PDFs exported from Word, so open the export and check that its pictures came through."
-  - q: "Can Claude Code read a .docx file?"
-    a: "Claude Code's docs don't say. Its tools reference names .xlsx, .parquet, .heic and .zip as extensions the Read tool treats as binary and refuses, and doesn't mention .docx. After a refusal Claude keeps working: the error suggests a skill for that file type if one is available, or else a shell command or script."
+  - q: "Does Claude read the formulas in an Excel file, or only the values?"
+    a: "Anthropic's pages don't say for an uploaded file. The upload page states only that Claude extracts text from non-PDF documents. The overview of Anthropic's Office add-ins says Claude for Excel reads and writes cells and formulas, but that is inside an open workbook. For an upload, ask Claude to quote one formula back and compare."
   - q: "Why does cl_quick refuse a Word file?"
     a: "Because it reads only PDFs, text and code files, and pictures. Its README lists Word, Excel, zip and other binaries as files it can't read; a Word file gets a muted line over the field: \"cl_quick can't read .docx files yet.\" That wording isn't a promise of Word support. Save the document as PDF, or paste its text."
 sources:
@@ -44,6 +44,38 @@ sources:
     url: "https://support.apple.com/guide/mac-help/save-a-document-as-a-pdf-on-mac-mchlp1531/mac"
     checked: 2026-11-30
     supports: "Open the document, choose File > Print, click the PDF button or open the PDF pop-up menu and choose Save as PDF, then enter a name and choose a location. Security Options can require passwords for opening, copying and printing."
+  - title: "Claude Help Center: Create and edit files with Claude"
+    url: "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+    checked: 2026-11-30
+    supports: "Code execution and file creation is available to all Claude users (Free, Pro, Max, Ultra, Team and Enterprise); enabled by default for Free, Pro, Max and Ultra, for Team organizations and for new Enterprise organizations, whose owners can disable it; under Settings > Capabilities (called Create and edit files in the updated Settings layout). Claude can create .pptx presentations when it is on. The maximum file size is 30MB per file for both uploads and downloads."
+    quote: "The maximum file size is 30MB per file for both uploads and downloads."
+  - title: "Claude docs: Use Claude for Excel"
+    url: "https://claude.com/docs/office-agents/excel"
+    checked: 2026-11-30
+    supports: "An Excel add-in for Pro, Max, Team and Enterprise plans: questions about a workbook with cell-level citations, multi-tab workbooks; runs on Excel on the web, Excel on Windows with Microsoft 365 and Excel on Mac 16.46 or later; not on Excel 2016 or 2019 perpetual or volume licence, iPad or Android; installed from Microsoft AppSource; it sends your conversations to Anthropic, including the content Claude reads from your workbook; only use it with trusted spreadsheets."
+    quote: "Only use Claude for Excel with trusted spreadsheets."
+  - title: "Claude docs: Claude for M365 overview"
+    url: "https://claude.com/docs/office-agents/overview"
+    checked: 2026-11-30
+    supports: "Claude for Excel is described as 'read and write cells, formulas, formatting, pivot tables, and charts'."
+  - title: "Microsoft Support: File formats supported in Excel for Mac"
+    url: "https://support.microsoft.com/en-us/excel/file-formats-supported-in-excel-for-mac"
+    checked: 2026-11-30
+    supports: "When saving into a different format, in most cases Excel converts only the active sheet; to convert the other sheets, save each separately. CSV exports the data on the active sheet; cell properties, formulas, graphics and other formatting are not preserved. PDF exports the selected cells, the active sheet or all sheets."
+    quote: "in most cases, Excel converts only the active sheet"
+  - title: "Claude docs: Use Claude for PowerPoint"
+    url: "https://claude.com/docs/office-agents/powerpoint"
+    checked: 2026-11-30
+    supports: "A PowerPoint add-in for Pro, Max, Team and Enterprise plans that works on the deck you have open; runs on PowerPoint on the web, Windows with Microsoft 365 and Mac 16.46 or later; not on PowerPoint 2016 or 2019 perpetual or volume licence, iPad or Android; sends your conversations to Anthropic, including what Claude reads from your presentation. The page doesn't mention speaker notes or comments."
+  - title: "Microsoft Support: Save PowerPoint presentations as PDF files"
+    url: "https://support.microsoft.com/en-us/powerpoint/training/save-powerpoint-presentations-as-pdf-files"
+    checked: 2026-11-30
+    supports: "Windows: File > Export > Create PDF/XPS Document, with a slide range and options for comments and hidden slides. macOS: File > Save As or File > Export with PDF in the File Format menu; saving notes, saving slides as handouts and including hidden slides aren't available, and hyperlinks aren't preserved."
+    quote: "Features such as saving notes, saving slides as handouts, including hidden slides in the PDF"
+  - title: "Microsoft Support: Print your PowerPoint slides, handouts, or notes"
+    url: "https://support.microsoft.com/en-us/powerpoint/training/print-your-powerpoint-slides-handouts-or-notes"
+    checked: 2026-11-30
+    supports: "On macOS: File > Print, then under PowerPoint select Slides, Notes or Outline from the Layout drop-down; the Notes layout shows the slide and its speaker notes below it. The page doesn't mention saving to PDF on a Mac."
   - title: "cl_quick README"
     url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
     checked: 2026-12-01
@@ -52,7 +84,7 @@ sources:
 related:
   - /
   - /faq/
-  - /install/
+  - /use-cases/claude-summarize-pdf/
   - /use-cases/claude-code-floating-window/
 ---
 
@@ -124,11 +156,27 @@ macOS has its own route too. Apple's page: File ▸ Print, click the PDF button 
 
 For a short letter or a page of notes, paste. For a long report, or anything with pictures and tables, export a PDF. And when you'd rather keep the file as it is, the Claude app takes the .docx directly.
 
-{{live:/blog/can-claude-read-excel-files/}}Workbooks have their own page: [whether Claude can read Excel files](/blog/can-claude-read-excel-files/).{{/live}} {{live:/blog/can-claude-read-powerpoint/}}For slides, see [can Claude read PowerPoint](/blog/can-claude-read-powerpoint/).{{/live}}
+## Can Claude read Excel files?
+
+In the Claude app, yes, with one condition. Anthropic's upload page lists XLSX among the documents Claude works with, and adds that you must enable code execution and file creation in your account to upload one. The setting is on by default for Free, Pro, Max and Ultra, and for Team and new Enterprise organizations, whose owners can turn it off; look under Settings > Capabilities (Create and edit files, in the updated layout) if an upload fails. The page doesn't say how Claude treats formulas, values, other sheets or charts. A cell can show 1,250 while it holds `=B4*C4`, so test on your own file: ask Claude to quote one formula back, to name the sheets it found, and to repeat a total you already know.
+
+Claude Code's Read tool refuses .xlsx, the tools reference says, and the error suggests a skill or a script. Claude for Excel is a separate add-in for Pro, Max, Team and Enterprise plans that works on an open workbook, on Excel for the web, Windows with Microsoft 365 or Excel for Mac 16.46 or later. It sends what it reads from the workbook to Anthropic, and Anthropic's page says to use it only with trusted spreadsheets.
+
+For a plain look at one sheet, save it as CSV, which needs no setting: File > Save As and pick a CSV format. Microsoft's page for Excel on Mac says that when you save to another format, in most cases Excel converts only the active sheet, so click the sheet you want first and repeat for others. It also says a CSV keeps no cell properties, formulas, graphics or other formatting. For a sheet whose layout matters, the same page says PDF can export the selected cells, the active sheet or all sheets.
+
+cl_quick refuses .xlsx; its README lists Excel among the files it can't read. A CSV up to 400 KB of UTF-8 text dropped on the bar is read as text, and no code runs on it, so a sum or an average over many rows is a reading to check, not a calculation. Use the chat to find a column, an odd row or an empty cell, and do the arithmetic in the spreadsheet.
+
+## Can Claude read PowerPoint files?
+
+Anthropic's pages don't say it can. The upload page lists PDF, DOCX, CSV, TXT, HTML, ODT, RTF, EPUB, JSON and XLSX, with no .pptx, and never mentions PowerPoint. Two routes are documented: a PDF of the deck, which Claude reads with its charts and pictures up to 100 pages, and Claude for PowerPoint, an add-in for Pro, Max, Team and Enterprise plans that works on a deck you have open.
+
+Microsoft's PDF page says that on Windows you use File > Export > Create PDF/XPS Document, with options for a slide range, comments and hidden slides. On a Mac it's File > Save As or File > Export with PDF in the File Format menu, and Microsoft is plain about what's missing: saving notes, saving slides as handouts and including hidden slides aren't available. For the notes, Microsoft's print page has File > Print, then Notes in the Layout drop-down, which shows each slide with its speaker notes below. Neither Microsoft page puts that together with saving a PDF on a Mac, so open the first page of the result and check that it shows a slide and its notes; if it doesn't, copy the notes into your message. Whether Claude sees speaker notes, comments or hidden slides isn't stated by Anthropic either, so count the pages of your PDF against the slides you expect.
+
+cl_quick takes a PDF up to 15 MB and 100 pages, so export the deck first. A longer one is refused with a line that says by how much, such as "too long: 140 pages, up to 100". Notes or slide titles you copy paste into the field as text.
 
 ## Why cl_quick says it can't read .docx files
 
-cl_quick is a free macOS menu bar app. A shortcut opens a chat bar over any app, and your own Claude Code answers, so chats count against that account's Claude plan limits. You give it files by dropping them from Finder on the bar or the chat window, or by copying them in Finder and pressing ⌘V.
+cl_quick takes files by dropping them from Finder on the bar or the chat window, or by copying them in Finder and pressing ⌘V.
 
 It reads a narrow set: a PDF up to 15 MB and 100 pages, and text or code files up to 400 KB in UTF-8, with at most 5 attachments a message, pictures included. Its README lists what it refuses: Word, Excel, zip, binaries, text that isn't UTF-8 and password-protected PDFs. Drop a .docx and a muted line appears over the field: "cl_quick can't read .docx files yet."
 
@@ -142,4 +190,4 @@ cl_quick needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed i
 
 ## What isn't known
 
-Anthropic's pages say plainly that the Claude app accepts .docx and reads its text. They're silent on comments, tracked changes, tables and formatting, and the Claude Code docs don't name the format at all. Pages change, so check the sources before you rely on this for work that matters, and test with a copy of your file, not the original.
+Anthropic's pages say plainly that the Claude app accepts .docx and reads its text. They're silent on comments, tracked changes, tables and formatting, and the Claude Code docs don't name the format at all. The same gaps hold for an uploaded .xlsx (formulas, extra sheets) and for .pptx (notes, comments, hidden slides). Pages change, so check the sources before you rely on this for work that matters, and test with a copy of your file, not the original.
