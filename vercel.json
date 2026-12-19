@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/blog/claude-code-asking-questions/", "destination": "/blog/claude-queue-messages/", "permanent": true },
+    { "source": "/blog/claude-code-asking-questions", "destination": "/blog/claude-queue-messages/", "permanent": true },
+    { "source": "/blog/claude-code-permission-request/", "destination": "/blog/claude-queue-messages/", "permanent": true },
+    { "source": "/blog/claude-code-permission-request", "destination": "/blog/claude-queue-messages/", "permanent": true }
+  ]
+}
