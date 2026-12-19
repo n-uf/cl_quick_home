@@ -130,7 +130,7 @@ It's in an answer's right-click menu too: **Copy chat as Markdown** sits in a gr
 
 Some things don't come through as they are:
 
-- **Pictures and files.** A picture is `[image]` and a file is `[file: name]`, after the text of its message. The content isn't copied. {{live:/blog/claude-paste-image-mac/}}Attaching them again is covered in [Claude paste image on a Mac](/blog/claude-paste-image-mac/).{{/live}}
+- **Pictures and files.** A picture is `[image]` and a file is `[file: name]`, after the text of its message. The content isn't copied. Attaching them again is covered in [Claude screenshot shortcut on a Mac](/blog/claude-screenshot-shortcut-mac/).
 - **A failed message** has no Claude part. An answer still streaming goes in with the text so far.
 - **Queued messages** are left out. {{live:/blog/claude-queue-messages/}}The page on [Claude queue messages](/blog/claude-queue-messages/) explains the queue.{{/live}}
 

@@ -86,7 +86,7 @@ sources:
 related:
   - /blog/claude-shortcut-mac/
   - /use-cases/claude-code-floating-window/
-  - /blog/claude-quick-entry/
+  - /faq/
   - /
 ---
 
@@ -192,6 +192,6 @@ Raycast AI makes more sense when you want the AI to work with your other Raycast
 
 ## Keys that collide
 
-Raycast's own hotkey defaults to ⌥Space, per its settings page. That's also one of cl_quick's presets, and [Claude Desktop's quick entry](/blog/claude-quick-entry/) offers Option + Space too. cl_quick's default on a new install is ⌃⇧Space, so a clash comes only if you pick ⌥Space for it and keep Raycast on its default. Then one of them has to move. The [Claude desktop shortcut on a Mac](/blog/claude-shortcut-mac/) page lists the keys Anthropic documents and how to spot a clash.
+Raycast's own hotkey defaults to ⌥Space, per its settings page. That's also one of cl_quick's presets, and [Claude Desktop's quick entry](/blog/claude-shortcut-mac/) offers Option + Space too. cl_quick's default on a new install is ⌃⇧Space, so a clash comes only if you pick ⌥Space for it and keep Raycast on its default. Then one of them has to move. The [Claude desktop shortcut on a Mac](/blog/claude-shortcut-mac/) page lists the keys Anthropic documents and how to spot a clash.
 
 {{live:/blog/claude-alfred-workflow/}}If you use Alfred rather than Raycast, the [Claude Alfred workflow](/blog/claude-alfred-workflow/) page does the same job with a keyword and an Open URL action.{{/live}} {{live:/blog/claude-apple-shortcuts/}}With neither, an Apple shortcut can open the same links: see [Claude Apple Shortcuts](/blog/claude-apple-shortcuts/).{{/live}}

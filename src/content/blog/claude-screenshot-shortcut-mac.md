@@ -6,20 +6,21 @@ mainKeyword: "claude screenshot shortcut mac"
 kind: how-to
 draft: false
 published: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-19
 author: n-uf
 takeaways:
   - "In Claude Desktop, a double-tap of Option opens Quick Entry, a \"Drag to take a screenshot\" prompt appears, and the area you drag over is attached to your message. It needs the Screen recording and Accessibility permissions."
   - "macOS has its own keys: ⇧⌘4 for an area, ⇧⌘5 for the Screenshot app. Adding Control, as in ⌃⇧⌘4, copies the picture to the clipboard instead of saving a file to the desktop."
   - "Anthropic's upload page says you can copy images and paste them from your clipboard into Claude, so ⌃⇧⌘4 and then ⌘V in the chat box gets a screenshot into a Claude chat without Quick Entry."
+  - "In Claude Code in a terminal an image pastes with Ctrl+V (Cmd+V in iTerm2), and an [Image #N] chip appears at the cursor."
   - "cl_quick, an independent free Mac app, attaches a screenshot on ⌘V, a drop or its camera key: up to 5 attachments per message, scaled down in memory to 1568 pixels."
 faq:
   - q: "What permission does Claude need to take a screenshot on a Mac?"
     a: "Screen recording. Anthropic's Quick Entry page says it is required to capture screenshots and to share application windows, and Quick Entry itself also needs Accessibility. You review both in System Settings > Privacy & Security. The macOS keys need nothing from Claude, because you take the picture yourself and paste it."
   - q: "How do I copy a Mac screenshot instead of saving a file?"
     a: "Hold Control as well: ⌃⇧⌘4 copies an area and ⌃⇧⌘3 the whole screen, by Apple's page. If you've already taken one, Control-click the thumbnail in the corner of the screen and choose Save to Clipboard. Then press ⌘V wherever you want the picture, such as a Claude chat."
-  - q: "Does the Quick Entry screenshot save a file on my desktop?"
-    a: "Anthropic's page doesn't say. It says the screenshot is attached to your message, and nothing about where it is kept. macOS's own keys are different, as Apple's page describes: by default they save a file to the desktop named Screen Shot, with the date and time, unless you add Control."
+  - q: "Why doesn't Cmd+V paste a screenshot into Claude Code on a Mac?"
+    a: "Because Claude Code's image paste key is Ctrl+V. Anthropic's interactive-mode page lists Ctrl+V to paste an image from the clipboard, and names Cmd+V only for iTerm2, with no other terminal. When the paste works, an [Image #1] chip appears at the cursor, so that's the sign to look for."
   - q: "Do I need Claude Desktop to send Claude a screenshot?"
     a: "No. Only Quick Entry needs Claude Desktop. Anthropic's upload page lists three ways to add an image to a chat: the + button, dragging the file into the chat window, and pasting from the clipboard. So a screenshot copied with ⌃⇧⌘4 goes in with ⌘V."
   - q: "How do I screenshot just one window on a Mac?"
@@ -53,13 +54,25 @@ sources:
     checked: 2026-11-30
     supports: "Ctrl+V or Cmd+V (iTerm2) or Alt+V (Windows and WSL) pastes an image from the clipboard and inserts an [Image #N] chip at the cursor."
     quote: "Paste image from clipboard"
+  - title: "Claude Code docs: Common workflows (Work with images)"
+    url: "https://code.claude.com/docs/en/common-workflows"
+    checked: 2026-11-30
+    supports: "Three ways to add an image: drag and drop into the Claude Code window; copy an image and paste it into the CLI with Ctrl+V (Alt+V on Windows and WSL); give an image path such as 'Analyze this image: /path/to/your/image.png'. Cmd+Click (Mac) a reference such as [Image #1] to open the image in the default viewer."
+  - title: "Claude Code docs: Configure your terminal (Paste large content)"
+    url: "https://code.claude.com/docs/en/terminal-config"
+    checked: 2026-11-30
+    supports: "Pasted text of more than 800 characters or more than three lines collapses to a placeholder such as [Pasted text #1 +120 lines], and the full content is still sent on submit."
   - title: "cl_quick README"
     url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
     checked: 2026-12-01
     supports: "Images: ⌘V with a screenshot or picture on the clipboard (⌃⇧⌘4 copies one) or image files copied in Finder attaches it; so does dropping image files or a picture from a page on the bar or the chat window; each shows as a large card over the field with a ✕ on its corner while the pointer is over it, Delete in an empty field removes the last one; up to 5 per message, a sixth left out with a line saying so; text on the clipboard always pastes as text; an image alone is a message; scaled down in memory to 1568 px on its long side and sent in the same connection as the text, so it stays incognito: no file is made for it, the chat shows only a thumbnail until it ends; a dropped file is read, never copied. The camera key in the bar takes a screenshot: the chat steps aside, macOS's own picker comes up (drag an area, Space for a window, Esc to cancel, which attaches nothing) and the picture attaches like a paste; the first time macOS may ask for Screen Recording (System Settings > Privacy & Security > Screen Recording), and until cl_quick has a Developer ID signature the permission may have to be granted again after an update; cl_quick never uses the clipboard: screencapture writes into a private folder of its own, the picture is read into memory and the file deleted at once; holding Control while picking sends the picture to the clipboard instead, as macOS does, and then nothing is attached. Files: PDFs and text files count toward the 5 attachments with the pictures. Intro: your own Claude Code answers on the profile's account in use, counted against that account's limits; quick chats are incognito, nothing is saved on this Mac, messages still go to Anthropic under the profile's account. Install: Apple silicon, macOS 13 or later, Claude Code signed in."
     quote: "⌘V with a screenshot or picture on the clipboard (⌃⇧⌘4 copies one)"
+  - title: "cl_quick CHANGELOG"
+    url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/CHANGELOG.md"
+    checked: 2026-12-01
+    supports: "26.11.2: a picture's card opens big over the chat panel, fitted, with zoom 25 to 400 % and Fit (⌘0); for a picture not sent yet a pencil with pen, highlighter, box and arrow, colour and thickness, undo (⌘Z) and Clear; the marks are drawn into the picture when it closes; a sent picture is for looking only; nothing of it is written to disk."
 related:
-  - /blog/claude-quick-entry/
+  - /blog/claude-file-upload-limits/
   - /blog/claude-shortcut-mac/
   - /use-cases/claude-code-floating-window/
   - /faq/
@@ -93,7 +106,7 @@ For a whole window, double-tap Option and click the window instead. Its contents
 
 Two permissions matter, both in System Settings > Privacy & Security. Anthropic's page says Screen recording is required to capture screenshots and share windows, and Accessibility is required for Quick Entry itself. The page doesn't say where a Quick Entry screenshot is kept, or in what format. That's a gap in the page, not a statement that nothing is kept.
 
-Turning Quick Entry on, changing its shortcut and what to do when the double-tap does nothing are on the [Claude Quick Entry](/blog/claude-quick-entry/) page.
+Turning Quick Entry on, changing its shortcut and what to do when the double-tap does nothing are on the [Claude desktop shortcut on Mac](/blog/claude-shortcut-mac/) page.
 
 ## macOS's own screenshot keys
 
@@ -117,19 +130,35 @@ Anthropic's upload page lists three ways to add an image to a chat: the + button
 
 The page names four image formats (JPEG, PNG, GIF and WebP) and allows images up to 8000x8000 pixels. Its tip is to use images of 1000x1000 pixels or larger and to avoid small or low-resolution ones where possible, so a tiny crop of one button may not be the best thing to send. Counts and sizes in full are on the [Claude file upload limits](/blog/claude-file-upload-limits/) page.
 
-Claude Code in a terminal uses a different key. Anthropic's interactive-mode page lists Ctrl+V, or Cmd+V in iTerm2, to paste an image from the clipboard. {{live:/blog/claude-paste-image-mac/}}The keys, the chip Claude Code shows and what to check when nothing pastes are on the [Claude paste image on Mac](/blog/claude-paste-image-mac/) page.{{/live}}
-
 A note on HDR, which no page here settles. Apple's page says that on supported Macs with macOS Tahoe 26 or later, the Screenshot app's Options can set the capture format to HDR, which uses HEIF, or SDR, which uses PNG. HEIF isn't on Anthropic's list, and its pages don't say what happens to one. If an HDR screenshot won't go in, switching the format to SDR and taking it again is worth a try.
+
+## Pasting into Claude Code in a terminal
+
+Claude Code uses a different key. Anthropic's interactive-mode page lists Ctrl+V, or Cmd+V in iTerm2 (Alt+V on Windows and WSL), to paste an image from the clipboard. On a Mac that means the Control key, even though Cmd+V is the usual Paste. When the paste works, Claude Code inserts an `[Image #N]` chip at the cursor, so you can point at the picture by its position:
+
+```
+What changed between [Image #1] and [Image #2]?
+```
+
+Cmd+Click a reference such as `[Image #1]` to open the picture in your default viewer. The common-workflows page lists two other ways in: drag the file into the Claude Code window, or give Claude its path, as in "Analyze this image: /path/to/your/image.png". Those are the fallbacks when a paste does nothing. Anthropic's pages have no troubleshooting section for it, but they point at four checks:
+
+1. **The key.** Ctrl+V in a terminal, not Cmd+V, unless you're in iTerm2.
+2. **Picture or text.** Claude Code folds pasted text of more than 800 characters or three lines into a placeholder such as `[Pasted text #1 +120 lines]`. If you got that, the clipboard held text: copy the picture itself, or take the screenshot again with ⌃⇧⌘4.
+3. **A file, not a picture.** Apple's page says ⌘C also works on files in the Finder. Anthropic's pages don't say what Claude Code does with a file copied that way, so drag it in or give its path.
+4. **The format.** JPEG, PNG, GIF or WebP; the HDR note above applies here too.
+
+Anthropic's pages say nothing about image paste over SSH or in terminals other than iTerm2, so there's no sourced check for those.
 
 ## In cl_quick: the camera key, ⌘V or drop
 
-cl_quick is a macOS menu bar app that opens a floating chat on a shortcut. Your own Claude Code answers, on the profile's account in use, so every chat counts against that account's Claude plan limits. The [Claude Code floating window](/use-cases/claude-code-floating-window/) page covers the chat itself.
+cl_quick is a macOS menu bar app that opens a floating chat on a shortcut, answered by your own Claude Code. The [Claude Code floating window](/use-cases/claude-code-floating-window/) page covers the chat itself.
 
 By its README at v26.11.2, cl_quick has a camera key in the bar. It hides the chat, and macOS's own picker takes the picture: drag an area, or press Space and click a window; Esc cancels and attaches nothing. The picture attaches like a paste. cl_quick never uses the clipboard for this: macOS writes the file into a private folder of cl_quick's own, and cl_quick reads the picture into memory and deletes the file at once. Holding ⌃ while you pick sends the picture to the clipboard instead, as macOS does, and then nothing is attached. The first time, macOS may ask for the Screen Recording permission (System Settings > Privacy & Security > Screen Recording). Until cl_quick has a Developer ID signature, you may have to grant it again after an update.
 
 The other two ways take a picture you already have. ⌘V with a screenshot or picture on the clipboard attaches it (⌃⇧⌘4 copies one), and so does dropping image files, or a picture from a web page, on the bar or the chat window. Image files copied in Finder paste the same way. Text on the clipboard still pastes as text.
 
 - Each picture shows as a large card over the field, with a ✕ on its corner while the pointer is over it. Delete in an empty field removes the last one.
+- Click a picture's card to look at it before you send: it opens big over the chat panel, fitted, with zoom from 25 to 400 % and Fit (⌘0). A picture not sent yet also has a pencil with a pen, highlighter, box and arrow, undo (⌘Z) and Clear. The marks are drawn into the picture when it closes, and nothing is written to disk.
 - A message takes up to 5 attachments, files included. A sixth is left out, with a line saying so.
 - A picture alone is a message, so you can send it with no text.
 - It's scaled down in memory to 1568 pixels on its long side and sent with the text. A pasted picture has no file made for it, and a file you drop is read, never copied.

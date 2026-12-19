@@ -188,6 +188,6 @@ Alfred makes more sense when you already live in its workflows and want Claude a
 
 ## Keys that collide
 
-Alfred's own hotkey defaults to ⌥Space, per its help. That's also one of cl_quick's presets, and [Claude Desktop's quick entry](/blog/claude-quick-entry/) offers Option + Space. cl_quick's default on a new install is ⌃⇧Space, so a clash comes only if you pick ⌥Space for it. If you want ⌘Space for Alfred, its help says Spotlight, input source switching and Dictation can hold that key, and shows where to free it. The [Claude desktop shortcut on a Mac](/blog/claude-shortcut-mac/) page lists the keys Anthropic documents.
+Alfred's own hotkey defaults to ⌥Space, per its help. That's also one of cl_quick's presets, and [Claude Desktop's quick entry](/blog/claude-shortcut-mac/) offers Option + Space. cl_quick's default on a new install is ⌃⇧Space, so a clash comes only if you pick ⌥Space for it. If you want ⌘Space for Alfred, its help says Spotlight, input source switching and Dictation can hold that key, and shows where to free it. The [Claude desktop shortcut on a Mac](/blog/claude-shortcut-mac/) page lists the keys Anthropic documents.
 
 If you use Raycast, the same links work in a Quicklink; the [Raycast Claude](/blog/raycast-claude/) page has the steps. {{live:/blog/claude-apple-shortcuts/}}With neither app, an Apple shortcut can open them too: see [Claude Apple Shortcuts](/blog/claude-apple-shortcuts/).{{/live}}

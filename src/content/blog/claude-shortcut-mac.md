@@ -6,12 +6,12 @@ mainKeyword: "claude desktop shortcut mac"
 kind: how-to
 draft: false
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-19
 author: n-uf
 takeaways:
   - "The Claude desktop shortcut that opens Claude from any app on a Mac is a double-tap of the Option key, set in Settings > Desktop app. Option + Space or a custom shortcut also works."
   - "A separate voice shortcut, Caps Lock by default, is off until you turn it on. Cmd+/ in the Code tab lists that tab's shortcuts."
-  - "Anthropic's pages document the quick entry shortcuts, the Code tab's keys and /voice in Claude Code's terminal."
+  - "Quick Entry can also attach a screenshot or an application window. In Claude Code in a terminal, Option+T toggles extended thinking and Option+P switches the model; cl_quick steps both with the fn arrows."
   - "cl_quick, an independent Mac app, opens a floating Claude Code chat on a shortcut, ⌃⇧Space on a new install, warns only about real clashes with macOS's shortcuts or another app's key, and needs no Accessibility permission for it. Its Services entry, Ask cl_quick, opens the same chat with the text you selected."
   - "Claude's Option + Space choice is the same key as ⌥Space, one of cl_quick's presets. cl_quick can't see other apps' shortcuts, so if you pick ⌥Space and use Claude's Option + Space, change one."
 faq:
@@ -19,8 +19,8 @@ faq:
     a: "Double-tap the Option key from any app. It opens quick entry, a text box where you type a message and start a new chat. Claude Desktop has to be running, and the shortcut has to be on in Settings > Desktop app."
   - q: "How do I change the Claude desktop shortcut on Mac?"
     a: "Open Claude Desktop, go to Settings > Desktop app (or Settings > System, under This computer, in the older layout), and next to Quick access shortcut pick Double-tap Option, Option + Space or a custom keyboard shortcut. The Voice shortcut menu offers Caps Lock, a custom shortcut, or disabling it entirely."
-  - q: "What keyboard shortcuts does Claude Desktop have on a Mac?"
-    a: "Press Cmd+/ in the Code tab to see them all, Anthropic's docs say. Among them, Cmd+N starts a new session, Cmd+W closes it, Ctrl+Tab switches between sessions, Esc stops Claude's response and Cmd+; opens a side chat. These keys apply to the Code tab; on Windows and Linux, Cmd becomes Ctrl."
+  - q: "What is the keyboard shortcut for Claude's thinking mode on a Mac?"
+    a: "In Claude Code in a terminal, Option+T toggles extended thinking without setting Option as Meta; Option+P switches the model and needs that setting. Option+T does nothing on models that always think, such as Sonnet 5.5. Anthropic's help article names no key for the Claude app's chat. In cl_quick, fn↑ and fn↓ step thinking."
   - q: "Why isn't my Claude shortcut working on a Mac?"
     a: "Something quick entry needs may be missing, or another shortcut may hold the key. Check that Claude Desktop is running (the background is fine), the shortcut is on in Settings > Desktop app, and Claude Desktop has the Accessibility permission. If a custom key collides with one like Spotlight's Command-Space, Anthropic suggests Option + Space or another custom shortcut."
   - q: "Can I open a Claude chat over any app without Claude Desktop?"
@@ -49,6 +49,34 @@ sources:
     checked: 2026-12-03
     supports: "Claude Desktop needs macOS 13 (Ventura) or higher; available on macOS, Windows and Linux (beta); on Linux, Quick Entry, the global hotkey, works on X11 and relies on the desktop's GlobalShortcuts portal on native Wayland."
     quote: "macOS: macOS 13 (Ventura) or higher"
+  - title: "Claude Code docs: Interactive mode"
+    url: "https://code.claude.com/docs/en/interactive-mode"
+    checked: 2026-12-03
+    supports: "Option+T (macOS) or Alt+T toggles extended thinking: 'Has no effect on Opus 5.5, Sonnet 5.5, Haiku 5.5, or the Fable models, which always use extended thinking. Works on macOS without configuring Option as Meta'. Option+P or Alt+P switches models without clearing your prompt. Option/Alt shortcuts (Alt+B, Alt+F, Alt+D, Alt+Y, Alt+P) need Option configured as Meta in your terminal."
+  - title: "Claude Code docs: Customize keyboard shortcuts"
+    url: "https://code.claude.com/docs/en/keybindings"
+    checked: 2026-12-03
+    supports: "/keybindings creates or opens ~/.claude/keybindings.json; chat:modelPicker (Meta+P) and chat:thinkingToggle (Meta+T); meta is the Option key on macOS; arrow keys move the effort slider in the model picker and in /effort, which needs v2.1.284 or later."
+  - title: "Claude Code docs: Model configuration"
+    url: "https://code.claude.com/docs/en/model-config"
+    checked: 2026-12-03
+    supports: "/model opens the picker, and Enter saves the model as the default while s keeps it to the session; Option+T toggles thinking for the current session, /config saves alwaysThinkingEnabled; thinking can't be turned off on Opus 5.5, Sonnet 5.5, Haiku 5.5 or the Fable models, where the effort level decides how much they think."
+  - title: "Claude Code docs: Terminal configuration"
+    url: "https://code.claude.com/docs/en/terminal-config"
+    checked: 2026-12-03
+    supports: "Most terminals don't send Option as a modifier by default, so Option shortcuts do nothing until 'Use Option as Meta Key' or its equivalent is on: Apple Terminal under Settings, Profiles, Keyboard; iTerm2 under Profiles, Keys, General with both Option keys set to Esc+; VS Code's terminal.integrated.macOptionIsMeta."
+  - title: "Claude Help Center: Change the model, effort, and thinking settings"
+    url: "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings"
+    checked: 2026-12-03
+    supports: "The model menu next to the send button controls model, effort and thinking; the page names no keyboard shortcut; the thinking toggle doesn't appear for models where thinking is always on; changes can be made at any point in a conversation and apply from Claude's next response. Updated 2 December 2026."
+  - title: "anthropics/claude-code issue #10535: Quick entry should not auto-open main Claude Desktop window"
+    url: "https://github.com/anthropics/claude-code/issues/10535"
+    checked: 2026-12-03
+    supports: "A feature request, opened 2025-10-29, that quick entry not open the main Claude Desktop window automatically; closed 2026-01-12 with state reason 'not planned'."
+  - title: "anthropics/claude-code issue #49597: Quick Entry should support follow-up messages in the popup without opening the main window"
+    url: "https://github.com/anthropics/claude-code/issues/49597"
+    checked: 2026-12-03
+    supports: "A feature request, opened 2026-04-16, for follow-up messages in the Quick Entry popup without opening the main window; closed 2026-04-20 with state reason 'not planned'."
   - title: "Apple Support: Spotlight keyboard shortcuts on Mac"
     url: "https://support.apple.com/guide/mac-help/spotlight-keyboard-shortcuts-mh26783/mac"
     checked: 2026-12-03
@@ -76,7 +104,8 @@ sources:
     supports: "The 26.11.2 entry 'cl-quick://ask?text=… for launchers' (Raycast and other apps can open the bar with their text already in the field as a draft, after what is there, up to 10 000 characters; it never sends; folder works as in chat). The 26.11.1 entry 'Other apps can open a quick chat on a profile: cl-quick://chat?folder=…' and the 26.11.1 entry 'The opener's presets are ⌃⇧Space, ⇧⌘Space and ⌥Space' (a new install opens with ⌃⇧Space; ⌥Space stays for people used to it; a shortcut you already saved is kept). The earlier entry (still in the CHANGELOG at the v26.11.2 tag): the 'Ask about the selected text in the app you're in' entry: right-click ▸ Services ▸ Ask cl_quick (also the app menu ▸ Services); a keyboard shortcut can be set in System Settings ▸ Keyboard ▸ Keyboard Shortcuts ▸ Services; the bar opens with the selection quoted in the field, ready to edit and not sent; no Accessibility permission, macOS hands the selection over; nothing about it is kept."
 related:
   - /use-cases/claude-code-floating-window/
-  - /blog/claude-incognito-chats/
+  - /blog/claude-screenshot-shortcut-mac/
+  - /use-cases/claude-voice-input-mac/
   - /
 ---
 
@@ -112,7 +141,9 @@ Quick entry is the global one. Anthropic's install page calls it "the global hot
 
 To change it, go to Settings > Desktop app (or Settings > System, under This computer, in the older layout). Next to **Quick access shortcut**, choose Double-tap Option, Option + Space or a custom keyboard shortcut. The menu next to **Voice shortcut** offers Caps Lock, a custom shortcut, or disabling it entirely. Anthropic's page says you can turn off the quick access shortcut, the voice shortcut or both, any time, in the same place.
 
-{{live:/blog/claude-quick-entry/}}Everything quick entry does, from screenshots to voice, is on the [Claude Quick Entry](/blog/claude-quick-entry/) page.{{/live}}
+Quick entry is on Free, Pro, Max, Ultra, Team and Enterprise plans. Besides the text box it attaches visual context: with the double-tap, a "Drag to take a screenshot" prompt appears by your cursor and the area you drag over is attached to your message, or you click an application window to attach its contents. Screenshots and windows need the Screen recording permission, and voice needs macOS 14 or later and the Speech recognition permission. The keys for macOS's own screenshots are on the [Claude screenshot shortcut on Mac](/blog/claude-screenshot-shortcut-mac/) page.
+
+Anthropic's page doesn't say where the new chat appears once you send, or whether you can send a follow-up from the box. Two feature requests in the anthropics/claude-code repository, one asking that quick entry not open the main Claude Desktop window and one for follow-ups in the popup, were both closed as "not planned" (GitHub, read on 3 December 2026). If you'd rather keep a whole Claude Code conversation over the app you're in, cl_quick, below, works that way.
 
 Quick entry is a Mac feature. Anthropic's quick entry page says Windows users get Claude Desktop without it. The install page, in its notes on the Linux beta, says quick entry works on X11 and relies on the desktop's GlobalShortcuts portal on native Wayland. This page sticks to the Mac.
 
@@ -137,6 +168,16 @@ For a clash, Anthropic's advice is to switch to Option + Space or a custom short
 The terminal version of Claude Code has its own dictation key. Anthropic's docs say you run `/voice` to turn it on, then hold Space to record. Or run `/voice tap`, and tap Space to start and again to send. The key is bound to `voice:pushToTalk` and can be rebound in `~/.claude/keybindings.json`. It needs a claude.ai sign-in and a microphone, and macOS asks for microphone access for your terminal app.
 
 One difference from quick entry: Caps Lock won't work here. Anthropic's docs say some keys are never delivered to terminal apps, and Caps Lock shows an error if you try to bind it. In hold mode they suggest Space or a modifier combination such as `meta+k`, which starts recording on the first keypress. {{live:/use-cases/claude-voice-input-mac/}}The page on [Claude voice input on a Mac](/use-cases/claude-voice-input-mac/) compares it with quick entry's Caps Lock and macOS Dictation.{{/live}}
+
+## Thinking and model keys
+
+In Claude Code in a terminal, Option+T turns extended thinking on or off for the session. Anthropic's keybindings page lists it as `chat:thinkingToggle`, and its interactive mode page says it works on macOS without setting Option as Meta. Option+P (`chat:modelPicker`) switches the model without clearing your prompt, and it does need Option set as Meta. Most Mac terminals don't send Option as a modifier by default, and the setting is usually called "Use Option as Meta Key": in Apple's Terminal it's under Settings → Profiles → Keyboard, and in iTerm2 both Option keys go to "Esc+" under Profiles → Keys → General. So if Option+T works and Option+P does nothing, the terminal is the reason, and `/model` opens the same picker.
+
+Option+T has no effect on Opus 5.5, Sonnet 5.5, Haiku 5.5 or the Fable models, which always think; the toggle shows "Thinking can't be turned off". On those, the effort level decides how much they think: `/effort` opens a slider that the left and right arrow keys move, in Claude Code v2.1.284 or later.
+
+In the Claude app's chat, Anthropic's help article names no thinking or model key. The model menu by the send button holds all three settings, and a change applies from Claude's next response. In the Desktop app's Code tab, Cmd+Shift+I opens the model menu and Cmd+Shift+E the effort menu, as in the table above.
+
+cl_quick puts both steps on the keyboard. fn↑ and fn↓ step thinking, through Off and the efforts the chosen model takes, and fn→ and fn← step the model through Haiku, Sonnet, Opus and Fable. On a Mac keyboard those are Page Up, Page Down, End and Home, which do the same. A pick holds for that chat, and changing it mid-chat keeps the conversation, because the pickers change the running `claude`. With ⌘, ⌥ or ⌃ held, the fn arrows aren't cl_quick's.
 
 ## A shortcut for a chat over any app: cl_quick's ⌃⇧Space
 

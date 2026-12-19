@@ -72,7 +72,7 @@ sources:
     supports: "Under the field the model (Haiku by default) and thinking (off by default); click a bar to pick, fn↑ fn↓ (thinking) and fn→ fn← (model), which are Page Up, Page Down, End and Home on a Mac keyboard; a pick holds for that chat and a new chat goes back to the defaults; the model bars are the newest Haiku, Sonnet, Opus and Fable the account has, as Claude Code lists them; a warm tint marks Fable and thinking at Extra or Max; Settings ▸ General ▸ Chat ▸ Model and Thinking for a new chat (a family the account lacks isn't offered); chats count against the account's limits. Source copy: sources/README-v26.11.2.md, the README at the v26.11.2 tag."
 related:
   - /use-cases/claude-code-floating-window/
-  - /blog/claude-quick-entry/
+  - /blog/claude-shortcut-mac/
   - /blog/claude-web-search-not-working/
   - /
 ---
@@ -134,4 +134,4 @@ Anthropic's models page describes Haiku 5.5 for high-volume, latency-sensitive t
 
 If an answer isn't good enough, step up one model for that question rather than changing your default. In cl_quick that's one click on a bar, and the next chat starts on Haiku again.
 
-If you'd rather ask from Claude Desktop, [Claude Quick Entry](/blog/claude-quick-entry/) opens a text box on a double-tap of Option. [The install page](/install/) has cl_quick's steps, and the [FAQ](/faq/) answers what it sends. The home page shows the [Claude quick chat](/) on one screen.
+If you'd rather ask from Claude Desktop, [Claude's Quick Entry](/blog/claude-shortcut-mac/) opens a text box on a double-tap of Option. [The install page](/install/) has cl_quick's steps, and the [FAQ](/faq/) answers what it sends. The home page shows the [Claude quick chat](/) on one screen.
