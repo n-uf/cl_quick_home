@@ -5,8 +5,8 @@ h1: "Claude incognito chat disappeared: why it's gone and what to save next time
 mainKeyword: "claude incognito chat disappeared"
 kind: how-to
 draft: true
-published: 2026-12-24
-updated: 2026-12-24
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "Anthropic's help page says a closed incognito chat can't be reopened, and that an incognito chat can't be converted to a regular chat or saved to your history."

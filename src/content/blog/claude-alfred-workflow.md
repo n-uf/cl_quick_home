@@ -5,8 +5,8 @@ h1: "A Claude Alfred workflow: type a keyword, get Claude Desktop with your ques
 mainKeyword: "claude alfred workflow"
 kind: how-to
 draft: true
-published: 2027-01-18
-updated: 2027-01-18
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "A Claude Alfred workflow can be two objects: a Keyword input and an Open URL action set to claude://claude.ai/new?q={query}. Claude Desktop opens with your question in the prompt box."

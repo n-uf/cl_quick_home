@@ -5,8 +5,8 @@ h1: "Claude push to talk on a Mac: which keys you hold, which you tap"
 mainKeyword: "claude push to talk"
 kind: how-to
 draft: true
-published: 2027-01-14
-updated: 2027-01-14
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "On a Mac, Claude push to talk is in Claude Code's terminal: /voice turns dictation on and you hold Space to record. Anthropic's docs call that hold mode push-to-talk; /voice tap switches to tap to start, tap to send."

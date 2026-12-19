@@ -5,8 +5,8 @@ h1: "Cheapest Claude model: what the price list says and how to switch to it"
 mainKeyword: "cheapest claude model"
 kind: what-is
 draft: true
-published: 2027-01-07
-updated: 2027-01-07
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "On Anthropic's price list as read on 30 November 2026, the lowest-priced model is Claude Haiku 5.5: $0.10 per million input tokens and $0.50 per million output tokens on prompts up to 100,000 tokens."
