@@ -1,6 +1,6 @@
 ---
 title: "Claude voice input Mac: Quick Entry, voice mode, Dictation"
-description: "Claude voice input Mac options from Anthropic and Apple: Quick Entry dictation, voice mode, macOS Dictation, cl_quick's mic button, and what to check."
+description: "Claude voice input Mac options: Quick Entry dictation, voice mode, Claude Code's /voice, macOS Dictation and cl_quick's mic, and what to check."
 h1: "Claude voice input on a Mac: what each option does and where it fits"
 mainKeyword: "claude voice input mac"
 key: "Voice input on Mac"
@@ -35,7 +35,7 @@ sources:
   - title: "Claude Help Center: Use voice mode"
     url: "https://support.claude.com/en/articles/11101966-use-voice-mode"
     checked: 2026-11-30
-    supports: "Voice mode is a spoken conversation; beta on all plans on Claude Mobile, Claude Desktop and the web, built to work best from your phone; on web and Desktop, log in, start a new chat and click the sound wave symbol in the lower right corner, and Stop leaves it; hands-free (default) and push-to-talk, with no list of which apps have push-to-talk; voice conversations count toward regular usage limits; the audio isn't kept by default, the transcript is saved in chat history; troubleshooting (microphone permissions enabled for Claude; usage limits; connection; a quieter place or push-to-talk); an Enterprise owner who wants voice mode off contacts Support; in Claude Cowork and Claude Code, dictation is available but voice mode isn't. No macOS-specific steps, and nothing on a missing sound wave symbol. Re-read on 2026-11-30."
+    supports: "Voice mode is a spoken conversation; beta on all plans on Claude Mobile, Claude Desktop and the web, built to work best from your phone; on web and Desktop, log in, start a new chat and click the sound wave symbol in the lower right corner, and Stop leaves it; hands-free (default) and push-to-talk, with no list of which apps have push-to-talk; voice conversations count toward regular usage limits; the audio isn't kept by default, the transcript is saved in chat history; troubleshooting (microphone permissions enabled for Claude; usage limits; connection; a quieter place or push-to-talk); an Enterprise owner who wants voice mode off contacts Support; in Claude Cowork and Claude Code, dictation is available but voice mode isn't. Also on the page: the plans are Free, Pro, Max, Ultra, Team and Enterprise; voice settings in Settings > Capabilities > Voice settings (or Settings > General); voice language under Settings > Capabilities > Voice > Spoken language (or Settings > General > Voice > Language), separate from the display language, languages other than English in beta; voice mode starts with the model last used in text chat, with a model selector during a conversation, and Claude Fable isn't available in it; switching between text and voice; web search and connected tools; recordings can be shared on Free, Pro, Max and Ultra; troubleshooting for recognition (a quiet place, push-to-talk, microphone permissions for Claude, a normal pace), choppy speech (connection, other apps, battery), Claude not responding (usage limits, leave and re-enter, connection) and interrupting (pause less, push-to-talk, a quieter place); 'Interrupt if needed'; dictation versus voice mode. No macOS-specific steps, and nothing on a missing sound wave symbol. Re-read on 2026-11-30."
     quote: "Voice conversations count toward your regular usage limits"
   - title: "Claude Help Center: Use dictation on Claude Mobile"
     url: "https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile"
@@ -44,11 +44,11 @@ sources:
   - title: "Claude Academy: How to choose between Claude's Voice Mode and Dictation"
     url: "https://academy.claude.com/tutorials/how-to-choose-between-voice-mode-and-dictation"
     checked: 2026-11-30
-    supports: "Dictation is the mic in the message box; in the desktop app you press the mic, speak and send; dictation is available on the web, mobile and the desktop app; dictation gets your words down and Claude replies in text, voice mode is a spoken conversation you can interrupt; push-to-talk is described for the iOS and Android apps; Claude doesn't detect your language automatically in voice mode. (Its 'At a glance' table loads in the browser only and wasn't read.)"
+    supports: "Dictation is the mic in the message box; in the desktop app you press the mic, speak and send; dictation is available on the web, mobile and the desktop app; dictation gets your words down and Claude replies in text, voice mode is a spoken conversation you can interrupt; push-to-talk is described for the iOS and Android apps; Claude doesn't detect your language automatically in voice mode; if you want text back to read and reuse, use dictation, and voice mode helps you work out what you think; on paid plans voice can run on Opus and Sonnet as well as Haiku and reach connected apps; you can mute the mic in a voice conversation; uses such as weighing a decision, preparing for an interview or negotiation, practising a language and working through a dense document; start in one and finish in the other (sum up the plan, dictate the follow-up at your desk), since voice conversations are saved like any chat; voice mode is on every plan, built first for the phone and also on the web and in the desktop app. (Its 'At a glance' table loads in the browser only and wasn't read.)"
   - title: "Claude Code docs: Voice dictation"
     url: "https://code.claude.com/docs/en/voice-dictation"
     checked: 2026-12-03
-    supports: "/voice enables dictation in the Claude Code CLI; /voice hold, /voice tap and /voice off set the mode; hold mode is the default, Space is held with a brief warmup because Claude Code detects a held key by key-repeat events (footer 'keep holding…' then 'listening…'), the transcript waits for Enter unless autoSubmit is set (three words or more); tap mode submits on the second tap when the transcript is three words or more; the key is voice:pushToTalk, rebindable in ~/.claude/keybindings.json, Caps Lock can't be bound; audio streams to Anthropic's servers for transcription and is not processed locally; needs a claude.ai account (not an Anthropic API key directly, Amazon Bedrock, Google Cloud's Agent Platform or Microsoft Foundry) and a local microphone, not cloud or SSH sessions; transcription doesn't consume Claude messages or tokens and doesn't count toward /usage; dictation uses the language setting, twenty supported languages, English when empty, with a warning and English fallback for others; the troubleshooting list (needs a Claude subscription, isn't available with a provider, Microphone access is denied, paused after repeated failures, No audio detected, Voice connection failed, WebSocket upgrade rejected, No speech detected) and the tccutil reset Microphone fix with a bundle ID (com.apple.Terminal, com.googlecode.iterm2). Folded in from the Claude Code voice input, speech to text and push to talk pages, whose notes were read on 2026-11-30 and 2026-12-03."
+    supports: "/voice enables dictation in the Claude Code CLI; /voice hold, /voice tap and /voice off set the mode; hold mode is the default, Space is held with a brief warmup because Claude Code detects a held key by key-repeat events (footer 'keep holding…' then 'listening…'), the transcript waits for Enter unless autoSubmit is set (three words or more); tap mode submits on the second tap when the transcript is three words or more; the key is voice:pushToTalk, rebindable in ~/.claude/keybindings.json, Caps Lock can't be bound; audio streams to Anthropic's servers for transcription and is not processed locally; needs a claude.ai account (not an Anthropic API key directly, Amazon Bedrock, Google Cloud's Agent Platform or Microsoft Foundry) and a local microphone, not cloud or SSH sessions; transcription doesn't consume Claude messages or tokens and doesn't count toward /usage; dictation uses the language setting, twenty supported languages, English when empty, with a warning and English fallback for others; the troubleshooting list (needs a Claude subscription, isn't available with a provider, Microphone access is denied, paused after repeated failures, No audio detected, Voice connection failed, WebSocket upgrade rejected, No speech detected) and the tccutil reset Microphone fix with a bundle ID (com.apple.Terminal, com.googlecode.iterm2). Also on the page: speech is transcribed live into the prompt so voice and typing mix in one message; the VS Code extension supports dictation with the same account requirement, not in VS Code Remote sessions (SSH, Dev Containers, Codespaces) because the microphone is local; /voice runs a microphone check that on macOS triggers the permission prompt for the terminal, and shows 'Turned on voice mode (hold). Hold space to record. Dictation language: en (/config to change).'; the setting persists across sessions or is set in the user settings file; the 'hold space to speak' footer hint for the first three sessions, not with a custom status line; tuned for coding vocabulary (regex, OAuth, JSON, localhost) with the project and git branch names as hints; tap-mode recordings that stop by themselves keep the words in the prompt unsent, with a footer message starting 'dictation stopped'; Esc or Ctrl+C cancels a dictation with no panel, question or permission prompt open, stops the microphone, discards the transcript and restores the prompt; dictation uses the language setting, English when empty, a name or BCP 47 code, set in /config, with the warning and English fallback for an unsupported language without changing text responses; the troubleshooting entries (/voice needs a Claude subscription, /voice isn't available with <provider>, Voice mode needs a Claude.ai account, disabled by your organization's policy, Microphone access is denied, Voice input is failing repeatedly and has been paused, No audio detected from microphone, Voice connection failed, Voice stream error: WebSocket upgrade rejected with HTTP <status>, No speech detected, garbled or wrong language); when the terminal isn't listed in macOS Microphone settings, tccutil reset Microphone <bundle-id> (com.apple.Terminal, com.googlecode.iterm2; osascript -e 'id of app \"AppName\"' finds an ID), the warning about running it without a bundle ID, quit with Cmd+Q and reopen, run /voice. Folded in from the Claude Code voice input, speech to text and push to talk pages, whose notes were read on 2026-11-30 and 2026-12-03."
     quote: "Voice dictation streams your recorded audio to Anthropic’s servers for transcription."
   - title: "Apple Support: Dictate messages and documents on Mac"
     url: "https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac"
@@ -114,36 +114,17 @@ Which one fits depends on two things: whether you want a conversation or a draft
 
 **Voice mode.** Anthropic describes voice mode as a full spoken conversation: you talk, Claude talks back. It's a beta feature on all plans, on Claude Mobile, Claude Desktop and the web, though Anthropic says it's built to work best from your phone. On the web and in Desktop, you start it with the sound wave symbol in the lower right corner of the chat window. It runs hands-free by default, with Claude listening and answering at natural pauses, or push-to-talk, where you hold a button. Its page says voice conversations count toward your regular usage limits.
 
-**Claude Code in a terminal.** Claude Code has its own dictation, `/voice`, covered below. Transcription doesn't consume Claude messages or tokens and doesn't count toward the limits shown in `/usage`. The voice mode page adds that in Claude Cowork and Claude Code, dictation is available but voice mode isn't.
+Voice mode starts with the model you last used in text chat, and Claude Fable isn't available in it. Anthropic's Academy guide suggests talking a problem through in voice mode, asking Claude to sum up the plan, then dictating the follow-up in the same chat at your desk, since a voice conversation is saved like any other.
 
-## Claude Code's /voice: hold or tap, language and fixes
+## Claude Code's /voice: hold or tap, and language
 
-Run `/voice` in a Claude Code session and it checks the microphone, which on a Mac brings up the permission prompt for your terminal if it was never granted. Anthropic's docs, read on 3 December 2026, show the reply "Turned on voice mode (hold). Hold space to record." `/voice hold`, `/voice tap` and `/voice off` pick the mode directly. The setting stays on across sessions, as a `voice` object in your user settings file; with `enabled` true and no `mode`, Claude Code uses hold. It needs a claude.ai sign-in and a microphone on the machine in front of you, so not a cloud or SSH session, and the audio streams to Anthropic's servers.
+Run `/voice` in a Claude Code session and it checks the microphone, which on a Mac brings up the permission prompt for your terminal if it was never granted. Anthropic's docs, read on 3 December 2026, show the reply "Turned on voice mode (hold). Hold space to record." `/voice hold`, `/voice tap` and `/voice off` pick the mode directly. The setting stays on across sessions, as a `voice` object in your user settings file; with `enabled` true and no `mode`, Claude Code uses hold. It needs a claude.ai sign-in and a microphone on the machine in front of you, so not a cloud or SSH session, and the audio streams to Anthropic's servers. Transcription doesn't consume Claude messages or tokens and doesn't count toward the limits shown in `/usage`.
 
 - **Hold** is the default. Recording runs while you hold Space and stops when you let go. Claude Code spots a held key by watching for key-repeat, so there's a brief warmup ("keep holding…", then "listening…"). The transcript lands at the cursor and waits for Enter, unless `autoSubmit` is set, which sends on release for a transcript of three words or more.
 - **Tap**: tap Space on an empty prompt to start and again to stop. Three words or more are sent; a shorter transcript is inserted but not sent.
 - The key is the `voice:pushToTalk` action in `~/.claude/keybindings.json`, and a custom key replaces Space. A modifier combination such as `meta+k` starts on the first keypress. Caps Lock shows an error if you bind it.
 
 Dictation uses the same `language` setting as Claude's replies: twenty languages, and English when it's empty. A language outside the list gets a warning and English dictation, while Claude's text answers keep the language you set. Set it in `/config`.
-
-If `/voice` won't start or record, the messages on Anthropic's troubleshooting list point at a few causes:
-
-- **No claude.ai sign-in in use** (`/voice needs a Claude subscription`, `/voice isn't available with <provider>`). An `ANTHROPIC_API_KEY`, an `apiKeyHelper` setting or a third-party provider takes precedence: remove it, restart Claude Code, run `/login`.
-- **An organization policy** that turns dictation off. Ask your administrator.
-- **`Microphone access is denied`**: System Settings → Privacy & Security → Microphone, turn on your terminal app, run `/voice` again. If the terminal isn't in that list, reset its permission with `tccutil reset Microphone <bundle-id>` (`com.apple.Terminal` or `com.googlecode.iterm2`), quit it with Cmd+Q and run `/voice` again. Without a bundle ID the command takes the microphone from every app on your Mac, Zoom and Slack included.
-- **`No audio detected`**: make the right microphone the default input in System Settings → Sound → Input and check its level.
-- **Holding Space only types spaces**: dictation is off, so run `/voice hold`. If one or two spaces appear and then nothing, hold detection can't see the key-repeat; `/voice tap` avoids that.
-
-## Claude voice mode won't start: what to check
-
-Voice mode starts in Claude Desktop from a new chat: click the sound wave symbol in the lower right corner, talk, and click **Stop** to leave. Hands-free is the default, and push-to-talk, where you hold a button, is for noisy places. Anthropic's help page, read on 30 November 2026, has no macOS-specific steps and nothing about a missing sound wave symbol. The causes it does name, cheapest first:
-
-1. **The microphone permission for Claude.** Apple puts it in System Settings > Privacy & Security > Microphone, where you turn access on or off for each app.
-2. **Where you start it.** There's no voice mode in Claude Cowork or Claude Code, only dictation.
-3. **Your organization.** The page tells an Enterprise owner who wants voice mode off to contact Support, so on a work account it may be off for everyone.
-4. **Recognition and connection.** Try a quieter place, push-to-talk and a normal pace; for choppy speech check the connection; if Claude stops answering, check whether you've reached your usage limits, then leave voice mode and go back in.
-
-Voice mode starts with the model you last used in text chat, and Claude Fable isn't available in it. Anthropic's Academy guide suggests talking a problem through in voice mode, asking Claude to sum up the plan, then dictating the follow-up in the same chat at your desk, since a voice conversation is saved like any other.
 
 ## macOS Dictation, in any app
 
@@ -166,7 +147,7 @@ None of this is specific to Claude. Dictation works anywhere you can type, so an
 - **Quick Entry and the message-box mic.** Anthropic's pages say the transcribed text goes to Claude as part of your message. They don't say whose service does the transcribing.
 - **Recordings.** Anthropic's help page says that by default it doesn't keep the audio from voice mode or dictated prompts: the speech becomes text, the recording is deleted and the text stays in your chat history. Sharing recordings is opt-in and only on Claude for iOS and Android; on the web and in Claude Desktop the page says it keeps none.
 
-The language is set in a different place for each option, and the lists differ. macOS Dictation: System Settings > Keyboard > Dictation, then Edit next to Languages; Apple's availability page has a Dictation list and a shorter on-device one, and Ukrainian is on the first only. Claude for iOS and Android asks for a language the first time you dictate and lists 12. Claude Code's `/voice` follows its `language` setting, 20 in all, and voice mode has its own language setting under Settings > Capabilities > Voice.
+The language is set in a different place for each option, and the lists differ. macOS Dictation: System Settings > Keyboard > Dictation, then Edit next to Languages; Apple's availability page has a Dictation list and a shorter on-device one, and Ukrainian is on the first only. Claude for iOS and Android asks for a language the first time you dictate and lists 12. Voice mode has its own language setting under Settings > Capabilities > Voice.
 
 ## The mic button in cl_quick's chat
 
@@ -180,17 +161,36 @@ The button follows macOS's Dictation. It says "Starting…" until Dictation is r
 
 What lands in the field is text you can edit before you send it. Return while dictating stops Dictation and shows the text, and Return again sends it. **Settings ▸ General ▸ App ▸ Dictation** can make the first Return send at once instead: **Shows text first** is the default, **Sends at once** the other choice. The field grows with what you dictate. The text is then your message to Claude Code. cl_quick's quick chats are incognito: nothing is saved on this Mac. Your messages still go to Anthropic under the profile's account. How Dictation handles the audio is Apple's side, and Keyboard settings say where it's processed. For the other direction, the speaker button at the end of a finished answer reads it aloud in the Mac's own voice, on the device.
 
-## Claude dictation not working on Mac: what to check
+## When Claude voice input on a Mac doesn't work
 
 These are only the causes a source names, grouped by where you're dictating.
 
-**macOS Dictation**, which is also what cl_quick's mic button uses. Apple's troubleshooting page lists: Dictation turned on in Keyboard settings; the right language and region; the right Dictation shortcut; an external microphone connected and selected in Sound or Keyboard settings, with enough input volume; nothing covering the microphone; speaking at a normal volume; less background noise, or a headset; and an internet connection, which Dictation may need.
+### macOS Dictation and cl_quick
 
-**Quick Entry voice.** Anthropic's page names three requirements. The voice shortcut is off by default, so turn it on. You need macOS 14 or later. And it needs the Speech recognition permission in System Settings > Privacy & Security. Claude Desktop must also be installed and running.
+Dictation is also what cl_quick's mic button uses, and the README names one cause for it: Dictation off in macOS, which cl_quick points out once. Apple's troubleshooting page lists: Dictation turned on in Keyboard settings; the right language and region; the right Dictation shortcut; an external microphone connected and selected in Sound or Keyboard settings, with enough input volume; nothing covering the microphone; speaking at a normal volume; less background noise, or a headset; and an internet connection, which Dictation may need.
 
-**Claude Code's `/voice`** and **voice mode** have their own checks, in the two sections above.
+### Quick Entry
 
-**cl_quick.** The README names one cause: Dictation off in macOS, which cl_quick points out once.
+Anthropic's page names three requirements. The voice shortcut is off by default, so turn it on. You need macOS 14 or later. And it needs the Speech recognition permission in System Settings > Privacy & Security. Claude Desktop must also be installed and running.
+
+### Claude Code's /voice
+
+If `/voice` won't start or record, the messages on Anthropic's troubleshooting list point at a few causes:
+
+- **No claude.ai sign-in in use** (`/voice needs a Claude subscription`, `/voice isn't available with <provider>`). An `ANTHROPIC_API_KEY`, an `apiKeyHelper` setting or a third-party provider takes precedence: remove it, restart Claude Code, run `/login`.
+- **An organization policy** that turns dictation off. Ask your administrator.
+- **`Microphone access is denied`**: System Settings → Privacy & Security → Microphone, turn on your terminal app, run `/voice` again. If the terminal isn't in that list, reset its permission with `tccutil reset Microphone <bundle-id>` (`com.apple.Terminal` or `com.googlecode.iterm2`), quit it with Cmd+Q and run `/voice` again. Without a bundle ID the command takes the microphone from every app on your Mac, Zoom and Slack included.
+- **`No audio detected`**: make the right microphone the default input in System Settings → Sound → Input and check its level.
+- **Holding Space only types spaces**: dictation is off, so run `/voice hold`. If one or two spaces appear and then nothing, hold detection can't see the key-repeat; `/voice tap` avoids that.
+
+### Voice mode
+
+Voice mode starts in Claude Desktop from a new chat: click the sound wave symbol in the lower right corner, talk, and click **Stop** to leave. Anthropic's help page, read on 30 November 2026, has no macOS-specific steps and nothing about a missing sound wave symbol. The causes it does name, cheapest first:
+
+1. **The microphone permission for Claude.** Apple puts it in System Settings > Privacy & Security > Microphone, where you turn access on or off for each app.
+2. **Where you start it.** There's no voice mode in Claude Cowork or Claude Code, only dictation.
+3. **Your organization.** The page tells an Enterprise owner who wants voice mode off to contact Support, so on a work account it may be off for everyone.
+4. **Recognition and connection.** Try a quieter place, push-to-talk and a normal pace; for choppy speech check the connection; if Claude stops answering, check whether you've reached your usage limits, then leave voice mode and go back in.
 
 ## When each kind of Claude voice input on a Mac fits
 
