@@ -79,7 +79,7 @@ sources:
   - title: "cl_quick README"
     url: "https://github.com/n-uf/cl_quick/blob/v26.11.2/README.md"
     checked: 2026-12-01
-    supports: "The chat > Files: drop files from Finder on the bar or the chat window, or copy them in Finder and press ⌘V; a PDF up to 15 MB and 100 pages, text and code files up to 400 KB in UTF-8; 5 attachments a message with pictures; a file it can't read (Word, Excel, zip, binaries, text that isn't UTF-8, a password-protected PDF) is refused with a muted line over the field (\"cl_quick can't read .docx files yet.\"); Claude gets no access to files or folders. Images: text on the clipboard always pastes as text. A chat that outgrows the model (\"Prompt is too long\") ends with a line saying so, and Retry asks again in a new one. Ask about the selected text in any app: right-click > Services > Ask cl_quick, the selection in the field as a quote, not sent; over 20,000 characters is cut, with a line saying so. What it keeps, and what it sends: attached files go to Claude Code inside the message, kept in memory only, nothing copied to a temporary file, a cache or the app's folder, under the same account. Install: Apple silicon, macOS 13 or later, Claude Code signed in."
+    supports: "The chat > Files: drop files from Finder on the bar or the chat window, or copy them in Finder and press ⌘V; a PDF up to 15 MB and 100 pages, text and code files up to 400 KB in UTF-8; 5 attachments a message with pictures; a file it can't read (Word, Excel, zip, binaries, text that isn't UTF-8, a password-protected PDF) is refused with a muted line over the field (\"cl_quick can't read .docx files yet.\"); a file over a limit says by how much (\"too long: 140 pages, up to 100\"); Claude Code has no file tools and no code runs; Claude gets no access to files or folders. Images: text on the clipboard always pastes as text. A chat that outgrows the model (\"Prompt is too long\") ends with a line saying so, and Retry asks again in a new one. Ask about the selected text in any app: right-click > Services > Ask cl_quick, the selection in the field as a quote, not sent; over 20,000 characters is cut, with a line saying so. What it keeps, and what it sends: attached files go to Claude Code inside the message, kept in memory only, nothing copied to a temporary file, a cache or the app's folder, under the same account. Install: Apple silicon, macOS 13 or later, Claude Code signed in."
     quote: "cl_quick can't read .docx files yet."
 related:
   - /
@@ -88,7 +88,7 @@ related:
   - /use-cases/claude-code-floating-window/
 ---
 
-Can Claude read Word documents? Yes, as text. Anthropic's help page for the Claude app lists DOCX among the document types it accepts, and says that from non-PDF files like it Claude extracts text only. Pictures inside the file aren't read. The page says nothing about comments or tracked changes, so this article doesn't claim Claude sees them. Below is what Anthropic's pages say, what they leave out, and how to ask about a Word file on a Mac, including in cl_quick, which is independent and not affiliated with Anthropic or Microsoft, and which refuses Word files itself.
+Can Claude read Word documents? Yes, as text. Anthropic's help page for the Claude app lists DOCX among the document types it accepts, and says that from non-PDF files like it Claude extracts text only. Pictures inside the file aren't read. The page says nothing about comments or tracked changes, so this article doesn't claim Claude sees them. Below is what Anthropic's pages say, what they leave out, and how to ask about a Word file on a Mac, including in cl_quick, which is independent and not affiliated with Anthropic or Microsoft, and which refuses Word files itself. Excel and PowerPoint files get the same treatment further down.
 
 ## What Claude takes from a Word file
 
@@ -156,6 +156,20 @@ macOS has its own route too. Apple's page: File ▸ Print, click the PDF button 
 
 For a short letter or a page of notes, paste. For a long report, or anything with pictures and tables, export a PDF. And when you'd rather keep the file as it is, the Claude app takes the .docx directly.
 
+## Why cl_quick says it can't read .docx files
+
+cl_quick takes files by dropping them from Finder on the bar or the chat window, or by copying them in Finder and pressing ⌘V.
+
+It reads a narrow set: a PDF up to 15 MB and 100 pages, and text or code files up to 400 KB in UTF-8, with at most 5 attachments a message, pictures included. Its README lists what it refuses: Word, Excel, zip, binaries, text that isn't UTF-8 and password-protected PDFs. Drop a .docx and a muted line appears over the field: "cl_quick can't read .docx files yet."
+
+That wording is the app's, and it isn't a promise of Word support. To ask cl_quick about a Word file, use one of the two ways above: drop the PDF, or paste the text.
+
+Claude Code in cl_quick has no access to your files or folders, so it sees only what you attach. Attached files go to Claude Code inside the message and are kept in memory only: nothing is copied to a temporary file, a cache or the app's folder. Like any message, they still go to Anthropic under the profile's account.
+
+For a few paragraphs there can be a shorter way: select the text, then right-click ▸ Services ▸ **Ask cl_quick**. The bar opens with your selection in the field as a quote, not sent, and you type your question under it. A selection over 20,000 characters is cut, with a line saying so. The README says this works in any app, but whether a given app lists the item, Word included, is up to that app. If you don't see it, copy the text and paste it into the bar.
+
+cl_quick needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in. [The install page](/install/) has the steps, the [Claude Code floating window](/use-cases/claude-code-floating-window/) page shows the chat itself, and the [FAQ](/faq/) covers what the app keeps and sends. For a quick question about a PDF or a pasted paragraph, the [Claude quick chat](/) opens over whatever you're working in.
+
 ## Can Claude read Excel files?
 
 In the Claude app, yes, with one condition. Anthropic's upload page lists XLSX among the documents Claude works with, and adds that you must enable code execution and file creation in your account to upload one. The setting is on by default for Free, Pro, Max and Ultra, and for Team and new Enterprise organizations, whose owners can turn it off; look under Settings > Capabilities (Create and edit files, in the updated layout) if an upload fails. The page doesn't say how Claude treats formulas, values, other sheets or charts. A cell can show 1,250 while it holds `=B4*C4`, so test on your own file: ask Claude to quote one formula back, to name the sheets it found, and to repeat a total you already know.
@@ -173,20 +187,6 @@ Anthropic's pages don't say it can. The upload page lists PDF, DOCX, CSV, TXT, H
 Microsoft's PDF page says that on Windows you use File > Export > Create PDF/XPS Document, with options for a slide range, comments and hidden slides. On a Mac it's File > Save As or File > Export with PDF in the File Format menu, and Microsoft is plain about what's missing: saving notes, saving slides as handouts and including hidden slides aren't available. For the notes, Microsoft's print page has File > Print, then Notes in the Layout drop-down, which shows each slide with its speaker notes below. Neither Microsoft page puts that together with saving a PDF on a Mac, so open the first page of the result and check that it shows a slide and its notes; if it doesn't, copy the notes into your message. Whether Claude sees speaker notes, comments or hidden slides isn't stated by Anthropic either, so count the pages of your PDF against the slides you expect.
 
 cl_quick takes a PDF up to 15 MB and 100 pages, so export the deck first. A longer one is refused with a line that says by how much, such as "too long: 140 pages, up to 100". Notes or slide titles you copy paste into the field as text.
-
-## Why cl_quick says it can't read .docx files
-
-cl_quick takes files by dropping them from Finder on the bar or the chat window, or by copying them in Finder and pressing ⌘V.
-
-It reads a narrow set: a PDF up to 15 MB and 100 pages, and text or code files up to 400 KB in UTF-8, with at most 5 attachments a message, pictures included. Its README lists what it refuses: Word, Excel, zip, binaries, text that isn't UTF-8 and password-protected PDFs. Drop a .docx and a muted line appears over the field: "cl_quick can't read .docx files yet."
-
-That wording is the app's, and it isn't a promise of Word support. To ask cl_quick about a Word file, use one of the two ways above: drop the PDF, or paste the text.
-
-Claude Code in cl_quick has no access to your files or folders, so it sees only what you attach. Attached files go to Claude Code inside the message and are kept in memory only: nothing is copied to a temporary file, a cache or the app's folder. Like any message, they still go to Anthropic under the profile's account.
-
-For a few paragraphs there can be a shorter way: select the text, then right-click ▸ Services ▸ **Ask cl_quick**. The bar opens with your selection in the field as a quote, not sent, and you type your question under it. A selection over 20,000 characters is cut, with a line saying so. The README says this works in any app, but whether a given app lists the item, Word included, is up to that app. If you don't see it, copy the text and paste it into the bar.
-
-cl_quick needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in. [The install page](/install/) has the steps, the [Claude Code floating window](/use-cases/claude-code-floating-window/) page shows the chat itself, and the [FAQ](/faq/) covers what the app keeps and sends. For a quick question about a PDF or a pasted paragraph, the [Claude quick chat](/) opens over whatever you're working in.
 
 ## What isn't known
 
