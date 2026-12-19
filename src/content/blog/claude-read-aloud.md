@@ -93,7 +93,7 @@ So the speech comes as part of a conversation you start. The page doesn't descri
 - Voice conversations count toward your regular usage limits.
 - The transcript is saved in your chat history. By default the audio isn't kept.
 
-Claude Code has no voice mode at all: the help page says that in Claude Cowork and Claude Code, dictation is available but voice mode isn't. Claude Code's own `/voice` is that dictation. You hold Space and speak your prompt, and its docs say the audio goes to Anthropic's servers for transcription. That's speech going in, not answers coming out. {{live:/blog/claude-voice-mode-mac/}}The page on [Claude voice mode on a Mac](/blog/claude-voice-mode-mac/) covers where voice mode runs and what to check when it won't start.{{/live}}
+Claude Code has no voice mode at all: the help page says that in Claude Cowork and Claude Code, dictation is available but voice mode isn't. Claude Code's own `/voice` is that dictation. You hold Space and speak your prompt, and its docs say the audio goes to Anthropic's servers for transcription. That's speech going in, not answers coming out. The page on [Claude voice input on a Mac](/use-cases/claude-voice-input-mac/) covers where voice mode runs and what to check when it won't start.
 
 On the API side, Anthropic's models overview lists text output for its current models and no audio output, and its prompting guide has an example instruction for answers that a text-to-speech engine will read: never use ellipses, because the engine won't know how to say them.
 
