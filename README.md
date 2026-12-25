@@ -9,6 +9,7 @@ Facts on the site come only from cl_quick's `README.md` and `CHANGELOG.md`; ther
 | Home | `/` | the product working: a Mac desktop with another app open, and cl_quick opening over it (bar, typed bar, chat window, full-week notice, ended chat), one step per scroll; then a sheet of what it is |
 | Install | `/install/` | requirements, "the first release isn't out yet", how it works with Claude Code |
 | FAQ | `/faq/` | questions and answers from the README (also as FAQPage data) |
+| About | `/about/` | who makes cl_quick, what it keeps and sends, and how to report a problem; linked from the foot of every page and the home page |
 | Use cases, Blog | `/use-cases/`, `/blog/` | collections, empty for now: neither the pages nor the menu bar links exist until a first live entry does |
 
 Built with [Astro](https://astro.build), copied in machinery (not content) from cl_audit_home: the zod content schema, the draft
@@ -35,7 +36,7 @@ npm test         # {{live:}} blocks and the link checker
   macOS, Pillow and `cwebp`). Each is under 100 KB. Check every picture for real addresses, names and ids before shipping.
 - **Icons:** `public/favicon.svg` is the one vector mark (a chat bar); `scripts/render-favicons.py` draws the ICO, 96 and 192 px
   PNGs and the 180 px touch icon from it (needs `rsvg-convert` and Pillow).
-- **Share images:** `scripts/render-og.py --font <Inter variable ttf>` (home, Install, FAQ) and `render-og-pages.py` (use cases and
+- **Share images:** `scripts/render-og.py --font <Inter variable ttf>` (home, Install, FAQ, About) and `render-og-pages.py` (use cases and
   articles, once there are any). The font stays out of the repo.
 
 ## Checks

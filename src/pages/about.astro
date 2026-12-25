@@ -1,0 +1,57 @@
+---
+import Desktop from "../layouts/Desktop.astro";
+import ExtLink from "site_kit/content/ExtLink.astro";
+import { pageOf } from "../data/pages";
+import { orgNode, webPage, breadcrumbs } from "../data/schema";
+import { release } from "../data/site";
+
+const page = pageOf("/about/");
+const jsonLd = [
+  { ...webPage({ path: "/about/", name: page.title, description: page.description, updated: new Date(page.updated) }), "@type": "AboutPage" },
+  breadcrumbs([{ name: "Home", path: "/" }, { name: "About", path: "/about/" }]),
+  orgNode,
+];
+---
+<Desktop title={page.title} description={page.description} page="about" headline="About cl_quick" jsonLd={jsonLd} ogImage="/og/about.png">
+  <p class="lede">cl_quick is a small chat window for asking Claude something without leaving the app you're in. Denis Metelin makes it, and it's published as n-uf.</p>
+
+  <div class="cols about">
+    <div class="col-stack">
+      <div class="card">
+        <h2 class="cap">The idea</h2>
+        <p class="t">Press a shortcut and a bar opens over whatever you're doing. Send a message, and the bar becomes a chat window that floats on every Space until you hide it with Esc.</p>
+        <p class="t">Your own Claude Code answers, on the account you've picked, and the chat counts against that account's limits.</p>
+      </div>
+
+      <div class="card">
+        <h2 class="cap">What stays on your Mac and what doesn't</h2>
+        <p class="t">Quick chats are incognito: cl_quick saves no chat on your Mac. A chat ends after 15 minutes idle, when you start a new one or switch profile or account, or when cl_quick quits. You can't reopen it.</p>
+        <p class="t">Your messages still go to Anthropic, under the account in use. cl_quick does keep its settings and a few small files, including your accounts' addresses but never their sign-in tokens. The <ExtLink href={`${release.repoUrl}#readme`}>README</ExtLink> names the files one by one. Besides your messages, cl_quick itself sends only an update check to GitHub, about once a day. To answer you, Claude Code can also open a link you paste or search the web. You can turn both off.</p>
+      </div>
+    </div>
+
+    <div class="col-stack">
+      <div class="card">
+        <h2 class="cap">How we write these pages</h2>
+        <p class="t">We describe cl_quick from the README and changelog of the released version. For anything about Claude itself, such as its file limits or keyboard shortcuts, we use Anthropic's pages and link to them.</p>
+        <p class="t">Claude changes often. If a page here is out of date, tell us.</p>
+      </div>
+
+      <div class="card">
+        <h2 class="cap">Still young</h2>
+        <p class="t">cl_quick isn't stable yet, and a newer Claude Code can stop parts of it working until we update it. It also has no Apple Developer ID signature yet, so the first time you have to allow it in System Settings ▸ Privacy &amp; Security. <a href="/install/">Installing cl_quick</a> covers that step.</p>
+        <p class="t">You'll find the source on GitHub, and you can compile it yourself. cl_quick is source-available: the <ExtLink href={`${release.repoUrl}/blob/main/LICENSE`}>PolyForm Perimeter 1.0.1 licence</ExtLink> lets you use, change and share it, but not build a product that competes with it.</p>
+      </div>
+
+      <div class="card">
+        <h2 class="cap">Contact</h2>
+        <p class="t">Report a bug or an out-of-date page in <ExtLink href={`${release.repoUrl}/issues`}>cl_quick's issues on GitHub</ExtLink>. Everything else we make is under <ExtLink href="https://github.com/n-uf">n-uf</ExtLink>. If you keep several Claude accounts signed in, <ExtLink href="https://cl-audit.n-uf.com/">cl_audit</ExtLink> shows how much of each one's limits is used.</p>
+        <p class="t">cl_quick is independent and not affiliated with Anthropic.</p>
+      </div>
+    </div>
+  </div>
+</Desktop>
+
+<style>
+  .about .cap { white-space: normal; }   /* the longer headings wrap on a narrow card instead of widening the page */
+</style>

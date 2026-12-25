@@ -12,6 +12,8 @@ export const pages: PageInfo[] = [
     description: "Download cl_quick.dmg, open it and drag cl_quick to Applications. It needs an Apple silicon Mac, macOS 13 or later and Claude Code, signed in." },
   { path: "/faq/", updated: updated["/faq/"], title: "cl_quick FAQ: incognito, accounts, what it sends",
     description: "What cl_quick keeps and sends, what incognito means, how accounts switch, and how the model, shortcut, voice, screenshots, links and files work." },
+  { path: "/about/", updated: updated["/about/"], title: "About cl_quick: who makes it and what it keeps",
+    description: "cl_quick is a floating Claude chat for the Mac, made by n-uf. See who is behind it, what it stores on your Mac, what goes to Anthropic and how to reach us." },
 ];
 export const pageOf = (path: string): PageInfo => {
   const p = pages.find((x) => x.path === path);
