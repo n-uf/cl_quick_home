@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Renders the share images (og:image, 1200x630) of the fixed pages: public/og.png (home), public/og/install.png and
-public/og/faq.png. Inter on the dark scene with the warm glow, a picture of the app on the right (the site's own
+"""Renders the share images (og:image, 1200x630) of the fixed pages: public/og.png (home), public/og/install.png,
+public/og/faq.png and public/og/about.png. Inter on the dark scene with the warm glow, a picture of the app on the right (the site's own
 sample-data pictures in public/img). No browser needed.
 
   python3 scripts/render-og.py --font /path/to/Inter-variable.ttf   (needs Pillow with raqm, and numpy)
@@ -20,6 +20,7 @@ CARDS = [
     ("public/og.png", "cl_quick", "A Claude quick chat for your Mac", "Press Control + Shift + Space over any app", "qc-answer.webp", (500, 500)),
     ("public/og/install.png", "cl_quick · Install", "Install cl_quick", "Apple silicon · macOS 13 or later · Claude Code, signed in", "qc-bar.webp", (520, 120)),
     ("public/og/faq.png", "cl_quick · FAQ", "Questions about cl_quick", "Incognito, accounts, limits, model and thinking", "qc-full.webp", (520, 228)),
+    ("public/og/about.png", "cl_quick · About", "About cl_quick", "Who makes it and what it keeps", "qc-answer.webp", (500, 500)),
 ]
 
 ap = argparse.ArgumentParser()
